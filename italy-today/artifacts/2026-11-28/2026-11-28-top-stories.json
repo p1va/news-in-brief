@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generated_at": "Sat 28 Nov 22:33",
+  "generated_at": "Sat 28 Nov 23:41",
   "stories": [
     {
       "rank": 1,
@@ -24,44 +24,6 @@
     },
     {
       "rank": 2,
-      "title": "Legge elettorale, Schlein contro La Russa: “Inaccettabile intimidazione alla Consulta”",
-      "source_count": 4,
-      "article_count": 7,
-      "source_domains": [
-        "ansa.it",
-        "repubblica.it",
-        "lastampa.it",
-        "ilmanifesto.it"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/politica/2026/11/28/schlein-attacca-la-russa-inaccettabile-intimidazione-basta-affronti-ai-giudici_e6901f62-1455-4688-8e67-f225f4840ba2.html",
-        "https://www.ansa.it/sito/notizie/politica/2026/11/28/schlein-inaccettabile-intimidazione-la-russa-piantatela-con-attacchi-ai-giudici_e6901f62-1455-4688-8e67-f225f4840ba2.html",
-        "https://www.repubblica.it/politica/2026/11/28/news/schlein_la_russa_intimidazione_consulta-425756691/",
-        "https://www.lastampa.it/politica/2026/11/28/news/legge_elettorale_schlein_contro_la_russa_inaccettabile_intimidazione_alla_consulta-15812390/",
-        "https://www.repubblica.it/politica/2026/11/28/news/legge_elettorale_la_russa_shock_consulta-425755736/"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Italia-Spagna di Coppa Davis, il paradosso di Cobolli e la tentazione Berrettini: così Volandri potrebbe cambiare per fermare Alcaraz",
-      "source_count": 4,
-      "article_count": 7,
-      "source_domains": [
-        "ansa.it",
-        "ilmessaggero.it",
-        "repubblica.it",
-        "lastampa.it"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/sport/tennis/speciali/coppa-davis/2026/11/28/coppa-davis-e-la-spagna-lavversaria-dellitalia-in-finale-gran-bretagna-battuta-2-0_b239243e-8abc-4125-8061-02d44f921f41.html",
-        "https://www.ilmessaggero.it/sport/tennis/italia_spagna_finale_coppa_davis_chi_gioca_berrettini_musetti_cobolli_scelte-9918914.html",
-        "https://www.ilmessaggero.it/sport/tennis/italia_spagna_coppa_davis_chi_gioca_dove_vederla_rai1_berrettini_musetti_cobolli_scelte-9918914.html",
-        "https://www.repubblica.it/sport/tennis/2026/11/28/news/alcaraz_jodar_spagna_coppa_davis-425757213/",
-        "https://www.lastampa.it/sport/2026/11/28/news/coppa_davis_finale_italia-spagna_l_effetto_alcaraz_e_perche_musetti_puo_essere_decisivo-15812461/"
-      ]
-    },
-    {
-      "rank": 4,
       "title": "MotoGp: a Valencia la moto di Marc Marquez a fuoco prima del via. Al via della sprint l'incidente sulla pista",
       "source_count": 4,
       "article_count": 7,
@@ -80,10 +42,68 @@
       ]
     },
     {
+      "rank": 3,
+      "title": "Cori choc al corteo femminista contro ministra Roccella sulla morte del marito. Meloni: \"Gesto incivile e inumano\"",
+      "source_count": 5,
+      "article_count": 6,
+      "source_domains": [
+        "ansa.it",
+        "ilmessaggero.it",
+        "repubblica.it",
+        "ilfattoquotidiano.it",
+        "adnkronos.com"
+      ],
+      "links": [
+        "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/frasi-shock-su-marito-di-roccella-e-bufera-sul-corteo-femminista_545a55d2-603f-4aa4-bef5-baed169341da.html",
+        "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/non-una-di-meno-in-piazza.-polemica-per-il-coro-sul-marito-di-roccella._545a55d2-603f-4aa4-bef5-baed169341da.html",
+        "https://www.ilmessaggero.it/roma/centro_storico/cori_marito_roccella_meloni_cosa_dice-9919369.html",
+        "https://www.repubblica.it/cronaca/2026/11/28/news/oltraggio_in_corteo_alla_tragedia_di_roccella_i_centri_antiviolenza_parole_che_respingiamo-425758073/",
+        "https://www.ilfattoquotidiano.it/2026/11/28/roma-cori-contro-il-marito-di-roccella-al-corteo-sulla-violenza-di-genere-solidarieta-del-governo-superato-ogni-limite/8587004/"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Italia-Spagna di Coppa Davis, il paradosso di Cobolli e la tentazione Berrettini: così Volandri potrebbe cambiare per fermare Alcaraz",
+      "source_count": 4,
+      "article_count": 6,
+      "source_domains": [
+        "ansa.it",
+        "ilmessaggero.it",
+        "repubblica.it",
+        "lastampa.it"
+      ],
+      "links": [
+        "https://www.ansa.it/sito/notizie/sport/tennis/speciali/coppa-davis/2026/11/28/coppa-davis-e-la-spagna-lavversaria-dellitalia-in-finale-gran-bretagna-battuta-2-0_b239243e-8abc-4125-8061-02d44f921f41.html",
+        "https://www.ilmessaggero.it/sport/tennis/italia_spagna_finale_coppa_davis_chi_gioca_berrettini_musetti_cobolli_scelte-9918914.html",
+        "https://www.ilmessaggero.it/sport/tennis/italia_spagna_coppa_davis_chi_gioca_dove_vederla_rai1_berrettini_musetti_cobolli_scelte-9918914.html",
+        "https://www.repubblica.it/sport/tennis/2026/11/28/news/alcaraz_jodar_spagna_coppa_davis-425757213/",
+        "https://www.lastampa.it/sport/2026/11/28/news/coppa_davis_finale_italia-spagna_l_effetto_alcaraz_e_perche_musetti_puo_essere_decisivo-15812461/"
+      ]
+    },
+    {
       "rank": 5,
+      "title": "Legge elettorale, Schlein contro La Russa: “Inaccettabile intimidazione alla Consulta”",
+      "source_count": 4,
+      "article_count": 6,
+      "source_domains": [
+        "ilmessaggero.it",
+        "ansa.it",
+        "repubblica.it",
+        "lastampa.it"
+      ],
+      "links": [
+        "https://www.ilmessaggero.it/politica/legge_elettorale_la_russa_schlein_conte_cosa_e_successo-9919347.html",
+        "https://www.ansa.it/sito/notizie/politica/2026/11/28/schlein-attacca-la-russa-inaccettabile-intimidazione-basta-affronti-ai-giudici_e6901f62-1455-4688-8e67-f225f4840ba2.html",
+        "https://www.ansa.it/sito/notizie/politica/2026/11/28/schlein-inaccettabile-intimidazione-la-russa-piantatela-con-attacchi-ai-giudici_e6901f62-1455-4688-8e67-f225f4840ba2.html",
+        "https://www.repubblica.it/politica/2026/11/28/news/schlein_la_russa_intimidazione_consulta-425756691/",
+        "https://www.lastampa.it/politica/2026/11/28/news/legge_elettorale_schlein_contro_la_russa_inaccettabile_intimidazione_alla_consulta-15812390/"
+      ]
+    },
+    {
+      "rank": 6,
       "title": "Nordio: 'Stiamo superando i dissidi, completa sintonia con Meloni. I magistrati accettino di rateizzare gli stipendi arretrati'",
       "source_count": 4,
-      "article_count": 5,
+      "article_count": 6,
       "source_domains": [
         "ilmessaggero.it",
         "ansa.it",
@@ -91,53 +111,15 @@
         "lastampa.it"
       ],
       "links": [
+        "https://www.ilmessaggero.it/politica/stipendi_magistrati_no_aumenti_meloni-9919325.html",
         "https://www.ilmessaggero.it/politica/aumenti_stipendi_magistrati_meloni_nordio_cosa_ha_detto_aumenti_ultime_notizie-9919151.html",
         "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-allanm-stiamo-superando-i-dissidi-lavoriamo-insieme_af50b19d-d167-46af-aa7b-f48854eaa83f.html",
         "https://www.ilmessaggero.it/politica/stipendi_magistrati_arretrati_nordio_cosa_ha_detto-9918653.html",
-        "https://napoli.repubblica.it/cronaca/2026/11/28/news/congresso_anm_nordio_magistrati_stiamo_superando_i_dissidi_lavoriamo_insieme-425756143/",
-        "https://www.lastampa.it/politica/2026/11/28/news/nordio_prova_a_ricucire_con_i_magistrati_stiamo_superando_i_dissidi_dobbiamo_lavorare_insieme-15812275/"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Colpo mortale di Kiev all'unità di droni russa, '30 uccisi a Berdyansk'",
-      "source_count": 4,
-      "article_count": 5,
-      "source_domains": [
-        "repubblica.it",
-        "ansa.it",
-        "laverita.info",
-        "lastampa.it"
-      ],
-      "links": [
-        "https://www.repubblica.it/esteri/2026/11/28/news/kiev_colpisce_centro_elite_droni_mosca_base_rubikon_berdyansk-425758066/",
-        "https://www.ansa.it/sito/notizie/mondo/2026/11/28/kiev-colpita-ununita-di-elite-russa-a-berdyansk-30-morti-e-70-feriti_6d0d4f1f-9046-4db7-abeb-242f01753138.html",
-        "https://www.laverita.info/mondo/ponte-crimea-zelensky-distrutto",
-        "https://www.repubblica.it/esteri/2026/11/28/diretta/guerra_ucraina_russia_news_oggi-425755769/",
-        "https://www.lastampa.it/esteri/2026/11/28/diretta/guerra_russia_ucraina_news_oggi-15812160/"
+        "https://napoli.repubblica.it/cronaca/2026/11/28/news/congresso_anm_nordio_magistrati_stiamo_superando_i_dissidi_lavoriamo_insieme-425756143/"
       ]
     },
     {
       "rank": 7,
-      "title": "L'ultima mossa di Netanyahu, apre a Eisenkot premier a rotazione",
-      "source_count": 4,
-      "article_count": 5,
-      "source_domains": [
-        "ansa.it",
-        "ilfattoquotidiano.it",
-        "laverita.info",
-        "lastampa.it"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/mondo/2026/11/28/netanyahu-accetto-che-eisenkot-sia-primo-premier-in-governo-di-unita-a-rotazione_f66fb446-f34a-4fca-b267-58afa8d2a79d.html",
-        "https://www.ilfattoquotidiano.it/2026/11/28/israele-netanyahu-eisenkot-governo-notizie/8586918/",
-        "https://www.laverita.info/mondo/netanyahu-eisenkot-premier",
-        "https://www.lastampa.it/esteri/2026/11/28/news/cosa_cambia_per_il_mondo_con_eisenkot_premier-15812673/",
-        "https://www.lastampa.it/esteri/2026/11/28/news/netanyahu_accetto_eisenkot_premier_io_vice-15812555/"
-      ]
-    },
-    {
-      "rank": 8,
       "title": "Raid ucraino in Libia, Meloni a Zelensky: “Così difficile aiutarti”. L’irritazione con gli alleati",
       "source_count": 4,
       "article_count": 4,
@@ -155,7 +137,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "Spagna al voto, domani le elezioni: sfida Sanchez-Feijòo, il premier cerca il 'miracolo'",
       "source_count": 4,
       "article_count": 4,
@@ -173,7 +155,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "Tre cacciatori morti durante una battuta nel bosco, il primo sparo per errore poi la vendetta: la svolta e l'arresto",
       "source_count": 4,
       "article_count": 4,
@@ -188,6 +170,24 @@
         "https://www.lastampa.it/cronaca/2026/11/28/news/svolta_nel_giallo_dei_tre_cacciatori_uccisi_a_messina_dopo_10_mesi_arrestato_l_unico_superstite-15812214/",
         "https://www.ilmessaggero.it/italia/cacciatori_morti_messinese_arresto_oggi_agostino_segreto_cosa_e_successo-9918486.html",
         "https://www.agi.it/cronaca/news/2026-11-28/cacciatori-messinese-superstite-40222664/"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Colpita a Berdyansk la base dell’unità russa per i droni “Rubicon”. Gli ucraini: oltre 30 morti",
+      "source_count": 4,
+      "article_count": 4,
+      "source_domains": [
+        "lastampa.it",
+        "repubblica.it",
+        "ansa.it",
+        "laverita.info"
+      ],
+      "links": [
+        "https://www.lastampa.it/esteri/2026/11/29/diretta/guerra_russia_ucraina_news_oggi-15812975/",
+        "https://www.repubblica.it/esteri/2026/11/28/news/kiev_colpisce_centro_elite_droni_mosca_base_rubikon_berdyansk-425758066/",
+        "https://www.ansa.it/sito/notizie/mondo/2026/11/28/kiev-colpita-ununita-di-elite-russa-a-berdyansk-30-morti-e-70-feriti_6d0d4f1f-9046-4db7-abeb-242f01753138.html",
+        "https://www.laverita.info/mondo/ponte-crimea-zelensky-distrutto"
       ]
     }
   ]
