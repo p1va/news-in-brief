@@ -1,30 +1,52 @@
 {
   "date": "2026-12-02",
-  "generated_at": "Wed 02 Dec 06:49",
+  "generated_at": "Wed 02 Dec 15:08",
   "stories": [
     {
       "rank": 1,
       "title": "E' morto Warren Buffett, il guru degli investimenti aveva 96 anni",
       "source_count": 6,
-      "article_count": 7,
+      "article_count": 8,
       "source_domains": [
+        "ilmessaggero.it",
         "ansa.it",
         "laverita.info",
         "lastampa.it",
         "adnkronos.com",
-        "ilmessaggero.it",
         "repubblica.it"
       ],
       "links": [
+        "https://www.ilmessaggero.it/persone/warren_buffett_testamento_eredita_150_miliardi_a_chi_spettano_figli_beneficenza-9926558.html",
         "https://www.ansa.it/sito/notizie/mondo/2026/12/02/e-morto-warren-buffett-il-guru-degli-investimenti_7458ae8d-11b2-415d-a92a-fccb6fd17b0b.html",
         "https://www.laverita.info/mondo/morto-warren-buffett-oracolo-omaha",
         "https://www.lastampa.it/esteri/2026/12/02/news/warren-buffett-storia-patrimonio-segreto-ricchezza-eredita-15815747/",
-        "https://www.lastampa.it/esteri/2026/12/02/news/warren_buffett_morto_wall_street_guru-15815740/",
-        "https://www.adnkronos.com/economia/morto-warren-buffett-annuncio-storica-societa_2wgAqSAyW0TRDo00Pup15D"
+        "https://www.lastampa.it/esteri/2026/12/02/news/warren_buffett_morto_wall_street_guru-15815740/"
       ]
     },
     {
       "rank": 2,
+      "title": "Addio a Michael Caine, l’attore che portò Londra a Hollywood",
+      "source_count": 7,
+      "article_count": 7,
+      "source_domains": [
+        "laverita.info",
+        "ilmanifesto.it",
+        "ansa.it",
+        "ilfattoquotidiano.it",
+        "ilmessaggero.it",
+        "lastampa.it",
+        "news.google.com"
+      ],
+      "links": [
+        "https://www.laverita.info/video/michael-caine-omaggio-giornali",
+        "https://ilmanifesto.it/addio-michael-caine-un-cockney-tra-le-stelle",
+        "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/01/morto-sir-michael-caine-160-film-e-due-oscar_97f099c1-0550-4b56-add1-221810b2f254.html",
+        "https://www.ilfattoquotidiano.it/2026/12/01/morte-michael-caine-attore-notizie/8590051/",
+        "https://www.ilmessaggero.it/persone/michael_cane_morto_attore-9925023.html"
+      ]
+    },
+    {
+      "rank": 3,
       "title": "Pavard segna, Provedel para un rigore al 94’: Inter ai quarti di coppa Italia, 1-0 al Genoa",
       "source_count": 5,
       "article_count": 5,
@@ -44,129 +66,134 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "Meloni con Le Pen e Abascal ad Atreju, l’asse “latino” delle destre: “L’Ue cambierà direzione”",
-      "source_count": 5,
-      "article_count": 5,
-      "source_domains": [
-        "ilmessaggero.it",
-        "ansa.it",
-        "laverita.info",
-        "repubblica.it",
-        "lastampa.it"
-      ],
-      "links": [
-        "https://www.ilmessaggero.it/politica/atreju_programma_chi_va_meloni_abascal_le_pen_vannacci-9925332.html",
-        "https://www.ansa.it/sito/notizie/politica/2026/12/01/le-pen-e-abascal-ad-atreju-tra-gli-ospiti-internazionali-della-festa-di-fdi_a82742d7-7c6d-4e10-8032-b04d88dca2db.html",
-        "https://www.laverita.info/politica-e-affari/atreju-2026-programma",
-        "https://www.repubblica.it/politica/2026/12/01/news/atreju_programma_circo_massimo_meloni_le_pen_abascal-425763676/",
-        "https://www.lastampa.it/esteri/2026/12/01/news/atreju-le-pen-abascal-ospiti-internazionali-festa-fratelli-italia-15815100/"
-      ]
-    },
-    {
       "rank": 4,
-      "title": "Addio a Michael Caine, l’attore che portò Londra a Hollywood",
+      "title": "Huang 11 ore al Congresso, 'non ho fornito segreti alla Cina'",
       "source_count": 5,
       "article_count": 5,
       "source_domains": [
-        "ilmanifesto.it",
-        "ansa.it",
-        "ilfattoquotidiano.it",
+        "laverita.info",
         "ilmessaggero.it",
-        "lastampa.it"
+        "ansa.it",
+        "ilmanifesto.it",
+        "news.google.com"
       ],
       "links": [
-        "https://ilmanifesto.it/addio-michael-caine-un-cockney-tra-le-stelle",
-        "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/01/morto-sir-michael-caine-160-film-e-due-oscar_97f099c1-0550-4b56-add1-221810b2f254.html",
-        "https://www.ilfattoquotidiano.it/2026/12/01/morte-michael-caine-attore-notizie/8590051/",
-        "https://www.ilmessaggero.it/persone/michael_cane_morto_attore-9925023.html",
-        "https://www.lastampa.it/spettacoli/2026/12/01/news/addio_a_michael_caine_l_attore_che_porto_londra_a_hollywood-15815339/"
+        "https://www.laverita.info/mondo/jensen-huang-congresso-nvidia-donald-trump-partecipazione-governo",
+        "https://www.ilmessaggero.it/economia/news/jensen_huang_chip_venduti_cina_amante_alice_huang-9926624.html",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/01/huang-ho-commesso-errori-gravi-ma-non-ho-dato-nessuninformazione-segreta_53b82913-e3d5-4280-a413-e1661fea9497.html",
+        "https://ilmanifesto.it/huang-al-congresso-nvidia-non-ha-mai-violato-la-legge-usa",
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMGlRSzJEd1FwX3otQ3puWkdZTDlNaVNoa2tib1JyNjdBdDczMmw0MHVRRU5sMTdqc00yc2JuTlpVMDFYZmtKS3RMV3hXNEJRbEk2emhzSy0wTDI5SEIyZk1WVXlxT01VdE92VGxDdUZ6RVladDhhVG1BaU5xSk9Kc2VHanZMVDVLR0E?oc=5"
       ]
     },
     {
       "rank": 5,
-      "title": "Ipotesi Nuova stretta sui cortei, fino a 7 anni di pena per i violenti",
-      "source_count": 3,
-      "article_count": 3,
+      "title": "​Nordio: «Sovraffollamento carceri paradossalmente limita i suicidi». Ira opposizioni. Poi precisa: «Parole strumentalizzate»",
+      "source_count": 5,
+      "article_count": 5,
       "source_domains": [
-        "ilmanifesto.it",
         "ansa.it",
+        "ilmessaggero.it",
+        "repubblica.it",
+        "lastampa.it",
         "ilsole24ore.com"
       ],
       "links": [
-        "https://ilmanifesto.it/decreto-cortei-a-destra-ce-un-solo-accordo-inasprire-le-pene",
-        "https://www.ansa.it/sito/notizie/politica/2026/12/01/emendamento-relatori-al-decreto-sicurezzapene-fino-a-7-anni-per-i-violenti-nei-cortei_83b306b6-ff78-40b4-8b4b-547a4cc538fa.html",
-        "https://www.ilsole24ore.com/art/violenza-cortei-nuova-stretta-pena-fino-sette-anni-i-gruppi-organizzati-AJoa6MYC"
+        "https://www.ansa.it/sito/notizie/politica/2026/12/02/nordio-il-sovraffollamento-delle-carceri-paradossalmente-limita-i-suicidi-_893ff11e-77c5-4989-9522-ed0b2225737c.html",
+        "https://www.ilmessaggero.it/politica/nordio_suicidi_sovraffollamento_carceri_cosa_ha_detto-9926923.html",
+        "https://www.repubblica.it/politica/2026/12/02/news/nordio_frase_sovraffollamento_carceri_limita_suicidi_opposizione-425765812/",
+        "https://www.lastampa.it/cronaca/2026/12/02/news/nordio_sovraffollamento_carceri_suicidi_rivolte-15815989/",
+        "https://www.ilsole24ore.com/art/nordio-il-sovraffollamento-carceri-paradossalmente-limita-suicidi-AJ7BNSZC"
       ]
     },
     {
       "rank": 6,
-      "title": "De Gennaro, vertice in Dna tra tensioni e veleni sono tre i filoni di indagine",
-      "source_count": 2,
-      "article_count": 2,
+      "title": "Condono edilizio, verso l'intesa nella maggioranza: silenzio-assenso e pratiche chiuse entro il 2028",
+      "source_count": 5,
+      "article_count": 5,
       "source_domains": [
+        "ilmessaggero.it",
+        "ilfattoquotidiano.it",
+        "ansa.it",
         "repubblica.it",
-        "ilmessaggero.it"
+        "lastampa.it"
       ],
       "links": [
-        "https://www.repubblica.it/cronaca/2026/12/02/news/gianni_de_gennaro_vertice_procure_antimafia-425764718/",
-        "https://www.ilmessaggero.it/italia/de_gennaro_scontro_procure_hard_disk_ultime_notizie-9925312.html"
+        "https://www.ilmessaggero.it/economia/news/condono_come_sara_accordo_maggioranza-9927105.html",
+        "https://www.ilfattoquotidiano.it/2026/12/02/condono-edilizio-silenzio-assenso-manovra-notizie/8590901/",
+        "https://www.ansa.it/sito/notizie/politica/2026/12/02/manovra-verso-lintesa-in-maggioranza-sul-condono_b87587e7-c57b-4fb2-bb83-a61dee427ef9.html",
+        "https://www.repubblica.it/economia/2026/12/02/news/manovra_ecco_il_condono_del_governo_due_anni_ai_comuni_per_chiudere_le_vecchie_pratiche-425766118/",
+        "https://www.lastampa.it/economia/2026/12/02/news/la_maggioranza_trova_l_intesa_sul_condono_due_anni_di_silenzio-assenso-15816169/"
       ]
     },
     {
       "rank": 7,
-      "title": "Istanza di revisione per Stasi, 'logico il racconto sul ritrovamento del corpo'",
-      "source_count": 2,
-      "article_count": 2,
+      "title": "La classifica dei migliori ospedali italiani: su 21 strutture al top due sono in Piemonte",
+      "source_count": 4,
+      "article_count": 4,
       "source_domains": [
+        "ilmessaggero.it",
         "ansa.it",
-        "milano.repubblica.it"
+        "repubblica.it",
+        "lastampa.it"
       ],
       "links": [
-        "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/a-marzo-udienza-a-brescia-per-le-istanze-di-revisione-della-condanna-di-stasi_d99506bc-849f-462d-9304-51b541f94460.html",
-        "https://milano.repubblica.it/cronaca/2026/12/02/news/carte_nanni_omicidio_garlasco_istanza_revisione_processo-425764586/"
+        "https://www.ilmessaggero.it/salute/focus/ospedali_migliori_peggiori_italiani_classifica_agenas_ultime_notizie-9927140.html",
+        "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/02/agenas-848-ospedali-con-lacune-in-standard-qualita-18-a-livelli-piu-bassi_29a11547-a2ae-465f-b0a2-abc7eb358295.html",
+        "https://www.repubblica.it/cronaca/2026/12/02/news/agenas_migliori_peggiori_assistenza_ospedali_italiani-425765977/",
+        "https://www.lastampa.it/cronaca/2026/12/02/news/ospedali_cure_piu_rapide_ma_si_muore_ancora_per_lo_spezzatino_della_chirurgia-15815984/"
       ]
     },
     {
       "rank": 8,
-      "title": "Lotito: «Cinque punti alla salvezza, Gattuso è nel mio cuore. Spero che i tifosi non tornino per contestare»",
-      "source_count": 2,
-      "article_count": 2,
+      "title": "Attacco coloni Cisgiordania, Papa: “Garantire libertà religiosa e dignità a cristiani e palestinesi”",
+      "source_count": 4,
+      "article_count": 4,
       "source_domains": [
+        "laverita.info",
+        "ilmessaggero.it",
         "repubblica.it",
-        "ilmessaggero.it"
+        "lastampa.it"
       ],
       "links": [
-        "https://www.repubblica.it/sport/calcio/serie-a/2026/12/02/news/intervista_lotito_lazio_capolista-425764627/",
-        "https://www.ilmessaggero.it/sport/ss_lazio/lazio_lotito_punti_salvezza_gattuso_tifosi_curva_nord-9925340.html"
+        "https://www.laverita.info/chiesa-e-fede/papa-leone-cristiani-cisgiordania",
+        "https://www.ilmessaggero.it/mondo/cisgiordania_papa_leone_attacco_razzista_chiese-9926811.html",
+        "https://www.repubblica.it/esteri/2026/12/02/news/papa_attacco_coloni_cisgiordania_garantire_liberta_religiosa_dignita_cristiani_palestinesi-425765777/",
+        "https://www.lastampa.it/esteri/2026/12/02/news/cisgiordania_papa_leone_attacchi_razzisti-15816037/"
       ]
     },
     {
       "rank": 9,
-      "title": "Spagna, Pp e Vox si preparano al negoziato: primo scontro su Abascal al ministero dell’Interno",
-      "source_count": 2,
-      "article_count": 2,
+      "title": "Spagna, la Guardia Civil: “Bisogna indagare su Sanchez”",
+      "source_count": 4,
+      "article_count": 4,
       "source_domains": [
+        "adnkronos.com",
         "ansa.it",
-        "repubblica.it"
+        "ilfattoquotidiano.it",
+        "lastampa.it"
       ],
       "links": [
-        "https://www.ansa.it/sito/notizie/mondo/2026/12/01/spagna-feijoo-impegno-per-un-governo-stabile-non-per-resistere-a-ogni_88735f0d-8eab-4d2f-8d8d-22fa8460b0d4.html",
-        "https://www.repubblica.it/esteri/2026/12/01/news/spagna_pp_vox_preparano_negoziato_primo_scontro_abascal_ministero_interno-425764397/"
+        "https://www.adnkronos.com/internazionale/esteri/spagna-guardia-civil-indagine-pedro-sanchez_6lOOTNu8rI54g7oRHIJ5b7",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/02/la-guardia-civil-chiede-di-indagare-su-sanchez_ac0ccd61-43ea-4e63-86fa-befaf40b9f45.html",
+        "https://www.ilfattoquotidiano.it/2026/12/02/sanchez-incriminazione-guardia-civil-spagna/8590898/",
+        "https://www.lastampa.it/esteri/2026/12/02/news/spagna_guardia_civil_sanchez_indagine_leire_diez-15816209/"
       ]
     },
     {
       "rank": 10,
-      "title": "Tommaso Maestrelli, cinquant’anni senza il Maestro gentile che non alzava mai la voce",
-      "source_count": 2,
-      "article_count": 2,
+      "title": "Cisgiordania, operazione israeliana contro gli avamposti illegali dei coloni: 12 arresti",
+      "source_count": 3,
+      "article_count": 4,
       "source_domains": [
-        "ilmessaggero.it",
-        "repubblica.it"
+        "laverita.info",
+        "repubblica.it",
+        "ansa.it"
       ],
       "links": [
-        "https://www.ilmessaggero.it/sport/ss_lazio/maestrelli_figlio_massimo_babbo_scatenava_le_liti_vincere-9925257.html",
-        "https://www.repubblica.it/sport/calcio/serie-a/lazio/2026/12/01/news/tommaso_maestrelli_cinquanta_anni_morte_tecnico_lazio-425764039/"
+        "https://www.laverita.info/mondo/israele-blitz-idf-coloni-cisgiordania",
+        "https://www.repubblica.it/esteri/2026/12/02/news/cisgiordania_operazione_israeliana_contro_coloni-425765828/",
+        "https://www.repubblica.it/esteri/2026/12/02/diretta/israele_cisgiordania_iran_news_guerra_oggi-425765119/",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/02/medio-oriente-operazione-dellesercito-israeliano-contro-i-coloni-violenti-in-cisgiordania_38d340f6-4ed4-489f-8d62-b24f4c5dba45.html"
       ]
     }
   ]
