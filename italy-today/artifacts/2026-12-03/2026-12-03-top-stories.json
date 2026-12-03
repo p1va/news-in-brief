@@ -1,9 +1,71 @@
 {
   "date": "2026-12-03",
-  "generated_at": "Thu 03 Dec 08:58",
+  "generated_at": "Thu 03 Dec 19:35",
   "stories": [
     {
       "rank": 1,
+      "title": "Nvidia, Jensen Huang riconosce il contrabbando di chip in Cina e poi ammette: «Ho violato codice condotta dell'azienda»",
+      "source_count": 6,
+      "article_count": 8,
+      "source_domains": [
+        "ansa.it",
+        "ilfattoquotidiano.it",
+        "adnkronos.com",
+        "laverita.info",
+        "ilmessaggero.it",
+        "lastampa.it"
+      ],
+      "links": [
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/03/huang-ammette-credo-che-computer-con-i-chip-nvidia-vengano-contrabbandati_83439fea-4ebc-4350-844b-9cb6c13714ee.html",
+        "https://www.ilfattoquotidiano.it/2026/12/03/chip-nvidia-contrabbandati-cina-senato-notizie/8592293/",
+        "https://www.adnkronos.com/finanza/huang-audizione-senato-analisi_CJ9GZRPmKrIMJabt2W469",
+        "https://www.laverita.info/mondo/nvidia-huang-cina",
+        "https://www.ilmessaggero.it/persone/nvidia_huang_audizione_spionaggio_ultime_notizie-9929493.html"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Sciopero generale 4 dicembre: treni fermi 24 ore, stop a bus, aerei e scuola. Le fasce garantite",
+      "source_count": 6,
+      "article_count": 7,
+      "source_domains": [
+        "laverita.info",
+        "ansa.it",
+        "ilfattoquotidiano.it",
+        "lastampa.it",
+        "ilmessaggero.it",
+        "ilsole24ore.com"
+      ],
+      "links": [
+        "https://www.laverita.info/politica-e-affari/sciopero-venerdi-trasporti-scuole",
+        "https://www.ansa.it/sito/notizie/economia/2026/12/03/sciopero-di-24-ore-dei-sindacati-di-base-da-stasera-al-via-per-i-treni_bb99e888-040b-42e5-9421-a132b6ec6bbc.html",
+        "https://www.ilfattoquotidiano.it/2026/12/03/sciopero-generale-4-dicembre-trasporti-notizie-2/8591840/",
+        "https://www.lastampa.it/cronaca/2026/12/03/news/sciopero_4_dicembre_2026_treni_bus_metro_aerei_fasce_garantite-15816997/",
+        "https://www.ilmessaggero.it/economia/schede/sciopero_4_dicembre_2026_bus_metro_treni_aerei_roma_milano_bologna_torino_napoli_orari_fasce_garanzie-9928945.html"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Stragi russe a Kiev, colpito anche un centro commerciale. Altri 4 civili morti e 14 ieri",
+      "source_count": 5,
+      "article_count": 6,
+      "source_domains": [
+        "ansa.it",
+        "ilmanifesto.it",
+        "repubblica.it",
+        "lastampa.it",
+        "news.google.com"
+      ],
+      "links": [
+        "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/03/mosca-rappresaglia-contro-la-polonia-se-droni-verranno-abbattuti-sullucraina_1a04dd47-8911-43d6-8642-5728529c1aa5.html",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/03/kiev-raid-russo-su-centro-commerciale-della-capitale-4-morti_bf5952b3-aada-4317-88b0-9ca35ffd7e0c.html",
+        "https://ilmanifesto.it/raid-di-droni-sulle-citta-otto-vittime-a-kiev-e-6-a-kharkiv",
+        "https://www.repubblica.it/esteri/2026/12/03/diretta/guerra_ucraina_russia_news_oggi-425767824/",
+        "https://www.lastampa.it/esteri/2026/12/03/diretta/guerra_russia_ucraina_news_oggi-15816765/"
+      ]
+    },
+    {
+      "rank": 4,
       "title": "Eduscopio 2026, la classifica delle migliori scuole d'Italia: primo posto per il Da Vinci di Jesi. Da Roma a Milano e Torino, ecco i licei premiati",
       "source_count": 5,
       "article_count": 5,
@@ -23,46 +85,102 @@
       ]
     },
     {
-      "rank": 2,
-      "title": "La maggioranza lima l'intesa sul condono, più tempo ai comuni",
+      "rank": 5,
+      "title": "Auto tampona un Tir, quattro morti sull'autostrada Torino-Trieste",
       "source_count": 5,
       "article_count": 5,
       "source_domains": [
         "ansa.it",
-        "adnkronos.com",
-        "ilmanifesto.it",
         "repubblica.it",
-        "lastampa.it"
+        "ilmessaggero.it",
+        "lastampa.it",
+        "agi.it"
       ],
       "links": [
-        "https://www.ansa.it/sito/notizie/politica/2026/12/03/la-maggioranza-lima-lintesa-sul-condono-piu-tempo-ai-comuni-_b87587e7-c57b-4fb2-bb83-a61dee427ef9.html",
-        "https://www.adnkronos.com/economia/condono-governo-ipotesi-iter-tappe-silenzio-assenso_2Z3Qyw05jD3A7hdfTYEVSB",
-        "https://ilmanifesto.it/un-condono-sotto-lalbero-il-regalo-del-silenzio-assenso",
-        "https://www.repubblica.it/economia/2026/12/02/news/manovra_ecco_il_condono_del_governo_due_anni_ai_comuni_per_chiudere_le_vecchie_pratiche-425766118/",
-        "https://www.lastampa.it/economia/2026/12/02/news/la_maggioranza_trova_l_intesa_sul_condono_due_anni_di_silenzio-assenso-15816169/"
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/03/auto-tampona-un-tir-quattro-morti-sullautostrada-torino-trieste_46b0364d-703e-4496-ad41-d20d0a25798f.html",
+        "https://www.repubblica.it/cronaca/2026/12/03/news/incidente_a4_torino_trieste_quattro_morti-425769397/",
+        "https://www.ilmessaggero.it/italia/incidente_quattro_morti_tir_trieste_ultima_ora-9929402.html",
+        "https://www.lastampa.it/cronaca/2026/12/03/news/incidente_a4_torino_trieste_cessalto_san_stino_morti_chiusura-15817403/",
+        "https://www.agi.it/cronaca/news/2026-12-03/incidente-autostrada-torino-trieste-40292049/"
       ]
     },
     {
-      "rank": 3,
+      "rank": 6,
+      "title": "Tumore al pancreas, dall’Aifa via libera al farmaco daraxonrasib a carico del Ssn",
+      "source_count": 5,
+      "article_count": 5,
+      "source_domains": [
+        "ansa.it",
+        "laverita.info",
+        "ilmessaggero.it",
+        "lastampa.it",
+        "agi.it"
+      ],
+      "links": [
+        "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/03/via-libera-dellaifa-il-daraxonrasib-per-il-tumore-al-pancreas-sara-gratuito_4855107c-d3c2-4da4-a7ab-2832e3cab7a5.html",
+        "https://www.laverita.info/salute/tumore-pancreas-aifa-daraxonrasib-ssn",
+        "https://www.ilmessaggero.it/salute/focus/daraxonrasib_tumore_pancreas_gratis_nuovo_farmaco_approvato_aifa_come_funziona-9929134.html",
+        "https://www.lastampa.it/cronaca/2026/12/03/news/tumore_pancreas_daraxonrasib_aifa_ssn-15817153/",
+        "https://www.agi.it/cronaca/news/2026-12-03/tumore-pacreas-farmaco-daraxonrasib-ssn-40288500/"
+      ]
+    },
+    {
+      "rank": 7,
       "title": "Cisgiordania, il Papa condanna il blitz dei coloni. «Contro le chiese razzismo anti cristiano»",
       "source_count": 4,
       "article_count": 5,
       "source_domains": [
+        "ilmessaggero.it",
         "laverita.info",
         "lastampa.it",
-        "ansa.it",
-        "ilmessaggero.it"
+        "ansa.it"
       ],
       "links": [
+        "https://www.ilmessaggero.it/vaticano/papa_leone_ebrei_ebraismo_collaborazione_su_intelligenza_artificiale_israele_gaza-9929203.html",
         "https://www.laverita.info/chiesa-e-fede/papa-leone-xiv-coloni-ebrei",
         "https://www.lastampa.it/esteri/2026/12/03/news/cisgiordania_idf_demolisce_avamposti_coloni_papa_leone-15816851/",
         "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/02/tre-soldati-israeliani-arrestati-per-le-violenze-in-cisgiordania_51b023b9-bfdd-4f9e-bc6d-76bce9706dd3.html",
-        "https://www.ilmessaggero.it/vaticano/cisgiordania_papa_leone_condanna_blitz_coloni_arresti-9927627.html",
-        "https://www.ilmessaggero.it/mondo/cisgiordania_papa_leone_attacco_razzista_chiese-9926811.html"
+        "https://www.ilmessaggero.it/vaticano/cisgiordania_papa_leone_condanna_blitz_coloni_arresti-9927627.html"
       ]
     },
     {
-      "rank": 4,
+      "rank": 8,
+      "title": "Von der Leyen da Meloni: i nodi sul tavolo, dal bilancio al futuro della maggioranza Ursula",
+      "source_count": 4,
+      "article_count": 4,
+      "source_domains": [
+        "lastampa.it",
+        "repubblica.it",
+        "ilmanifesto.it",
+        "ilsole24ore.com"
+      ],
+      "links": [
+        "https://www.lastampa.it/esteri/2026/12/03/news/von_der_leyen_meloni_roma_vertice_bilancio_ue-15816999/",
+        "https://www.repubblica.it/politica/2026/12/03/news/meloni_von_der_leyen_incarico_ue_vox-425767674/",
+        "https://ilmanifesto.it/green-svolte-a-destra-e-bilancio-ue-meloni-riceve-von-der-leyen",
+        "https://www.ilsole24ore.com/art/von-der-leyen-meloni-nodi-tavolo-bilancio-futuro-maggioranza-ursula-AJMcRnZC"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Sara Curtis record del mondo nei 50 dorso",
+      "source_count": 3,
+      "article_count": 5,
+      "source_domains": [
+        "repubblica.it",
+        "lastampa.it",
+        "adnkronos.com"
+      ],
+      "links": [
+        "https://www.repubblica.it/sport/vari/2026/12/03/news/curtis_curzan_record_mondo_50_dorso_mondiali_vasca_corta-425769006/",
+        "https://www.lastampa.it/cuneo/2026/12/03/news/sara_curtis_mondiale_nuoto_vasca_corta_pechino-15816970/",
+        "https://www.adnkronos.com/sport/sara-curtis-record-mondo-50-dorso_376cgcyFsavQamY63dsigX",
+        "https://www.repubblica.it/sport/vari/2026/12/03/diretta/mondiali_nuoto_vasca_corta_sara_curtis_news-425767978/",
+        "https://www.lastampa.it/cuneo/2026/12/03/news/sara_curtis_a_pechino-15816577/"
+      ]
+    },
+    {
+      "rank": 10,
       "title": "De Gennaro, Firenze e Caltanissetta lavoreranno insieme",
       "source_count": 4,
       "article_count": 4,
@@ -77,102 +195,6 @@
         "https://www.lastampa.it/cronaca/2026/12/03/news/de_gennaro_e_via_d_amelio_vertice_tra_procure_impegno_comune_per_verita_tempestiva-15816741/",
         "https://ilmanifesto.it/unindagine-su-de-gennaro-non-si-nega-a-nessuno",
         "https://www.ansa.it/sito/notizie/cronaca/2026/12/02/de-gennaro-firenze-e-caltanissetta-lavoreranno-insieme_cdea51a0-bcf6-4c13-991f-b33d0a69fcb0.html"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Von der Leyen da Meloni: i nodi sul tavolo, dal bilancio al futuro della maggioranza Ursula",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
-        "repubblica.it",
-        "ilmanifesto.it",
-        "ilsole24ore.com"
-      ],
-      "links": [
-        "https://www.repubblica.it/politica/2026/12/03/news/meloni_von_der_leyen_incarico_ue_vox-425767674/",
-        "https://ilmanifesto.it/green-svolte-a-destra-e-bilancio-ue-meloni-riceve-von-der-leyen",
-        "https://www.ilsole24ore.com/art/von-der-leyen-meloni-nodi-tavolo-bilancio-futuro-maggioranza-ursula-AJMcRnZC"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Sara Curtis record del mondo nei 50 dorso",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
-        "adnkronos.com",
-        "repubblica.it",
-        "lastampa.it"
-      ],
-      "links": [
-        "https://www.adnkronos.com/sport/sara-curtis-record-mondo-50-dorso_376cgcyFsavQamY63dsigX",
-        "https://www.repubblica.it/sport/vari/2026/12/03/diretta/mondiali_nuoto_vasca_corta_sara_curtis_news-425767978/",
-        "https://www.lastampa.it/cuneo/2026/12/03/news/sara_curtis_a_pechino-15816577/"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Nordio contro Nordio sulle carceri sovraffolate",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
-        "lastampa.it",
-        "ilmanifesto.it",
-        "ansa.it"
-      ],
-      "links": [
-        "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/03/news/nordio_contro_nordio-15816721/",
-        "https://ilmanifesto.it/suicidi-in-cella-nordio-insiste-sono-meno-in-carceri-affollate",
-        "https://www.ansa.it/sito/notizie/politica/2026/12/02/nordio-il-sovraffollamento-delle-carceri-paradossalmente-limita-i-suicidi-_893ff11e-77c5-4989-9522-ed0b2225737c.html"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Agguati con i van in autostrada, l’ultima follia degli ultrà violenti. Scatta lo stop alle trasferte",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
-        "lastampa.it",
-        "ilmessaggero.it",
-        "ansa.it"
-      ],
-      "links": [
-        "https://www.lastampa.it/cronaca/2026/12/03/news/agguati_van_autostrada_follia_ultra_violenti_stop_trasferte-15816669/",
-        "https://www.ilmessaggero.it/sport/calcio/scontri_a1_trasferte_vietate_napoli_fiorentina_roma_torino-9927225.html",
-        "https://www.ansa.it/sito/notizie/sport/2026/12/02/scontri-in-a1-stop-trasferte-per-tifosi-di-fiorentina-e-napoli_3f416104-4b9b-43d1-8bd5-7657dfeb77c2.html"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Kiev: 'Raid russo su centro commerciale della capitale, 4 morti'",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
-        "ansa.it",
-        "ilmanifesto.it",
-        "lastampa.it"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/mondo/2026/12/03/kiev-raid-russo-su-centro-commerciale-della-capitale-4-morti_bf5952b3-aada-4317-88b0-9ca35ffd7e0c.html",
-        "https://ilmanifesto.it/raid-di-droni-sulle-citta-otto-vittime-a-kiev-e-6-a-kharkiv",
-        "https://www.lastampa.it/esteri/2026/12/03/diretta/guerra_russia_ucraina_news_oggi-15816765/"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Incendio in un ex stabilimento a Genova, senzatetto morto carbonizzato",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
-        "ilfattoquotidiano.it",
-        "ansa.it",
-        "adnkronos.com"
-      ],
-      "links": [
-        "https://www.ilfattoquotidiano.it/2026/12/03/incendio-boccadasse-genova-senza-fissa-dimora-notizie/8591546/",
-        "https://www.ansa.it/sito/notizie/cronaca/2026/12/03/uomo-trovato-carbonizzato-in-ex-stabilimento-balneare-a-genova_cc0465da-460e-4b0d-943e-da7264f626c4.html",
-        "https://www.adnkronos.com/cronaca/genova-senzatetto-morto-incendio_7JwXGulG5rqfyq5VKdJlUD"
       ]
     }
   ]
