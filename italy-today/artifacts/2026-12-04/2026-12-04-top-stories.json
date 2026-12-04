@@ -1,54 +1,55 @@
 {
   "date": "2026-12-04",
-  "generated_at": "Fri 04 Dec 07:04",
+  "generated_at": "Fri 04 Dec 15:56",
   "stories": [
     {
       "rank": 1,
-      "title": "Sciopero generale oggi: trasporti, scuole e sanità a rischio. Ecco i servizi minimi garantiti",
-      "source_count": 6,
-      "article_count": 6,
+      "title": "Russia, grave incidente in un laboratorio nucleare di Sarov. Cinque morti, Ue: «Non ci sono radiazioni elevate». Mosca: emergenza risolta",
+      "source_count": 7,
+      "article_count": 8,
       "source_domains": [
         "ansa.it",
-        "adnkronos.com",
+        "laverita.info",
         "lastampa.it",
         "ilmessaggero.it",
+        "repubblica.it",
         "ilsole24ore.com",
-        "agi.it"
+        "news.google.com"
       ],
       "links": [
-        "https://www.ansa.it/sito/notizie/economia/2026/12/04/sciopero-di-24-ore-dei-sindacati-di-base-disagi-per-bus-e-metro_bb99e888-040b-42e5-9421-a132b6ec6bbc.html",
-        "https://www.adnkronos.com/economia/sciopero-4-dicembre-2026-treni-aerei-garantiti_1dnwjAGeoRlh0BmeSxb7Xv",
-        "https://www.lastampa.it/cronaca/2026/12/03/news/sciopero_4_dicembre_2026_treni_bus_metro_aerei_fasce_garantite-15816997/",
-        "https://www.ilmessaggero.it/economia/schede/sciopero_4_dicembre_2026_bus_metro_treni_aerei_roma_milano_bologna_torino_napoli_orari_fasce_garanzie-9928945.html",
-        "https://www.ilsole24ore.com/art/sciopero-generale-4-dicembre-trasporti-scuole-e-sanita-rischio-ecco-servizi-minimi-garantiti-AJL5d6aC"
+        "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/04/incidente-al-centro-nucleare-di-sarov-almeno-5-morti-nello-staff.-lue-monitoriamo_82847e36-d60e-4565-af03-2e7f164ea46c.html",
+        "https://www.laverita.info/mondo/incendio-morti-nucleare-sarov",
+        "https://www.lastampa.it/esteri/2026/12/04/news/sarov_citta_segreta_russa_bomba_atomica_sovietica-15818346/",
+        "https://www.ilmessaggero.it/mondo/russia_incidente_laboratorio_nucleare_sarov_cosa_e_successo_ultime_notizie-9931175.html",
+        "https://www.repubblica.it/esteri/2026/12/04/news/russia_grave_incidente_laboratorio_nucleare-425771131/"
       ]
     },
     {
       "rank": 2,
       "title": "Nvidia, Huang pressato in Senato ammette: “Chip finiti in Cina”. E anche i repubblicani sono scettici",
       "source_count": 6,
-      "article_count": 6,
+      "article_count": 8,
       "source_domains": [
+        "repubblica.it",
+        "ansa.it",
         "lastampa.it",
         "adnkronos.com",
         "ilmanifesto.it",
-        "ilmessaggero.it",
-        "repubblica.it",
-        "ansa.it"
+        "ilmessaggero.it"
       ],
       "links": [
+        "https://www.repubblica.it/esteri/2026/12/04/news/nvidia_huang_ebbe_accesso_segreti_nucleari_sostegno_trump_inizia_a_vacillare-425771797/",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/04/a-jenseng-huang-il-nulla-osta-di-sicurezza-piu-alto-poteva-accedere-anche_b393f035-b73f-4489-bfe9-d977bb620366.html",
         "https://www.lastampa.it/esteri/2026/12/04/news/nvidia_huang_sotto_torchio_al_senato_usa_i_chip_alla_cina_la_relazione_segreta_e_i_sospetti_di_spionaggio-15817792/",
         "https://www.adnkronos.com/internazionale/esteri/nvidia-huang-audizione-senato-rivelazioni_55f7yGQWu75Ub6LJShDyj3",
-        "https://ilmanifesto.it/huang-ammette-i-suoi-chip-venduti-a-pechino",
-        "https://www.ilmessaggero.it/economia/huang_ammette_chip_cina_incubo_crittografia_bigtech-9929829.html",
-        "https://www.repubblica.it/esteri/2026/12/03/news/nvidia_huang_senato_audizione-425770358/"
+        "https://ilmanifesto.it/huang-ammette-i-suoi-chip-venduti-a-pechino"
       ]
     },
     {
       "rank": 3,
       "title": "X Factor 2026, vince Alex Fontana: dalla strada al trionfo con “Vivian”",
       "source_count": 5,
-      "article_count": 6,
+      "article_count": 7,
       "source_domains": [
         "adnkronos.com",
         "ansa.it",
@@ -58,14 +59,33 @@
       ],
       "links": [
         "https://www.adnkronos.com/spettacoli/alex-fontana-vince-x-factor-vivian_75DYTadga0r2PCwScg8DjY",
+        "https://www.ansa.it/sito/notizie/cultura/2026/12/04/alex-fontana-ha-vinto-x-factor-2026-_7b2247d1-310c-49fb-a985-0b2f1407a806.html",
         "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/04/alex-fontana-ha-vinto-x-factor-2026_b021d164-4d91-4f6b-86b9-9f82cef56e7d.html",
         "https://www.ilmessaggero.it/schede/alex_fontana_x_factor_eta_dove_vive_lavoro_canzone_inedito_vivian-9929886.html",
-        "https://www.adnkronos.com/spettacoli/x-factor-2026-vince-alex-fontana_1lpgUczNklcQOZsJ2bh5ZM",
-        "https://www.ilfattoquotidiano.it/2026/12/03/x-factor-2026-vince-alex-fontana-io-vengo-dalla-strada-facevo-il-corriere-e-trovarmi-qui-e-una-cosa-proprio-fuori-dal-mondo-per-me-e-tutto-assurdo/8592079/"
+        "https://www.adnkronos.com/spettacoli/x-factor-2026-vince-alex-fontana_1lpgUczNklcQOZsJ2bh5ZM"
       ]
     },
     {
       "rank": 4,
+      "title": "L’allarme dell’intelligence Usa: “Dati online vulnerabili dall’Ai. Serve una nuova crittografia”",
+      "source_count": 4,
+      "article_count": 7,
+      "source_domains": [
+        "lastampa.it",
+        "repubblica.it",
+        "ilmanifesto.it",
+        "ilmessaggero.it"
+      ],
+      "links": [
+        "https://www.lastampa.it/tech/2026/12/04/news/crittografia_cos_e_rischi_ia_computer_quantistici-15818353/",
+        "https://www.lastampa.it/esteri/2026/12/04/news/allarme_ai_intelligence_usa_password-15817814/",
+        "https://www.repubblica.it/economia/2026/12/04/news/crittografia_ia_chat_conti_sistemi_informatici-425770558/",
+        "https://www.repubblica.it/economia/2026/12/04/news/allarme_cyber_intelligenza_artificiale_computer_quantistici_intelligence-425770547/",
+        "https://ilmanifesto.it/crittografie-lallarme-della-nsa-e-di-big-tech-scuote-le-criptovalute"
+      ]
+    },
+    {
+      "rank": 5,
       "title": "Addio a Raffaele Della Valle, fu avvocato di Tortora e tra fondatori di Forza Italia",
       "source_count": 5,
       "article_count": 5,
@@ -85,26 +105,27 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "“L’IA può bucare i nostri dati, serve maggiore sicurezza”: l’allarme di Usa e Big Tech",
-      "source_count": 4,
+      "rank": 6,
+      "title": "Garlasco, indagato il colonnello del Ris Alberto Marino: «Dichiarazioni false al pm». Perquisita l'abitazione",
+      "source_count": 5,
       "article_count": 5,
       "source_domains": [
+        "ansa.it",
+        "ilmessaggero.it",
+        "milano.repubblica.it",
         "lastampa.it",
-        "repubblica.it",
-        "ilmanifesto.it",
-        "ilmessaggero.it"
+        "ilsole24ore.com"
       ],
       "links": [
-        "https://www.lastampa.it/esteri/2026/12/04/news/allarme_ai_intelligence_usa_password-15817814/",
-        "https://www.repubblica.it/economia/2026/12/04/news/crittografia_ia_chat_conti_sistemi_informatici-425770558/",
-        "https://ilmanifesto.it/crittografie-lallarme-della-nsa-e-di-big-tech-scuote-le-criptovalute",
-        "https://www.repubblica.it/economia/2026/12/03/news/allarme_sicurezza_informatica_dati_crittografia_ia_big_tech-425770483/",
-        "https://www.ilmessaggero.it/schede/password_quali_sono_pericoli_intelligenza_artificiale-9929828.html"
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/garlasco-indagato-il-tenente-colonnello-del-ris-dei-carabinieri-marino-_a9bebcab-6e60-4165-9b7e-4955ef519541.html",
+        "https://www.ilmessaggero.it/persone/alberto_marino_indagato_garlasco_ris_chiara_poggi_cosa_e_successo-9931413.html",
+        "https://milano.repubblica.it/cronaca/2026/12/04/news/garlasco_marino_carabinieri_ris_perquisizione-425771993/",
+        "https://www.lastampa.it/cronaca/2026/12/04/news/garlasco_perquisizione_comandante_sezione_biologia_ris_parma-15818472/",
+        "https://www.ilsole24ore.com/art/garlasco-indagato-colonnello-ris-marino-AJTXGDcC"
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "Meloni riceve Von der Leyen: sul bilancio Ue niente fretta, la priorità è «un accordo equilibrato»",
       "source_count": 4,
       "article_count": 4,
@@ -122,7 +143,25 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
+      "title": "Sciopero generale oggi: trasporti, scuole e sanità a rischio. Ecco i servizi minimi garantiti",
+      "source_count": 4,
+      "article_count": 4,
+      "source_domains": [
+        "ansa.it",
+        "adnkronos.com",
+        "ilsole24ore.com",
+        "agi.it"
+      ],
+      "links": [
+        "https://www.ansa.it/sito/notizie/economia/2026/12/04/sciopero-di-24-ore-dei-sindacati-di-base-disagi-per-bus-e-metro_bb99e888-040b-42e5-9421-a132b6ec6bbc.html",
+        "https://www.adnkronos.com/economia/sciopero-4-dicembre-2026-treni-aerei-garantiti_1dnwjAGeoRlh0BmeSxb7Xv",
+        "https://www.ilsole24ore.com/art/sciopero-generale-4-dicembre-trasporti-scuole-e-sanita-rischio-ecco-servizi-minimi-garantiti-AJL5d6aC",
+        "https://www.agi.it/cronaca/news/2026-12-04/sciopero-generale-oggi-treni-scuola-bus-40296695/"
+      ]
+    },
+    {
+      "rank": 9,
       "title": "Coppa Italia: riscatto Juve, Luiz e Kolo Muani firmano il pass per i quarti",
       "source_count": 4,
       "article_count": 4,
@@ -140,51 +179,21 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "Eisenkot, il governo è più vicino: Bennett scaricato dal suo partito, accordo con gli ortodossi",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
-        "laverita.info",
-        "ilmanifesto.it",
-        "repubblica.it"
-      ],
-      "links": [
-        "https://www.laverita.info/mondo/eisenkot-israele-nuovo-governo",
-        "https://ilmanifesto.it/eisenkot-si-libera-di-bennett-ora-vuole-la-spallata-a-netanyahu",
-        "https://www.repubblica.it/esteri/2026/12/03/news/israele_eisenkot_nuovo_governo_accordo-425770197/"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Ecco la nuova segreteria della Lega",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
-        "lastampa.it",
-        "laverita.info",
-        "ilfattoquotidiano.it"
-      ],
-      "links": [
-        "https://www.lastampa.it/politica/2026/12/04/news/lega_nuovi_vice_segretari_salvini-15817840/",
-        "https://www.laverita.info/governo/lega-segreteria-fontana-giorgetti",
-        "https://www.ilfattoquotidiano.it/2026/12/03/segreteria-lega-salvini-giorgetti-notizie/8592517/"
-      ]
-    },
-    {
       "rank": 10,
-      "title": "Garlasco, consulenti difesa Stasi: «Su alcuni reperti il Ris non cercò il Dna». Tutti i dati nascosti: i pm sospettano anomalie dolose",
-      "source_count": 3,
-      "article_count": 3,
+      "title": "La 'falsa' telefonata Macron-Burnham, scontro aperto tra l'Europa e Mosca",
+      "source_count": 4,
+      "article_count": 4,
       "source_domains": [
-        "adnkronos.com",
         "ansa.it",
-        "ilmessaggero.it"
+        "lastampa.it",
+        "repubblica.it",
+        "adnkronos.com"
       ],
       "links": [
-        "https://www.adnkronos.com/cronaca/garlasco-stasi-revisione-consulenti-difesa-tracce-dna_jTnHbsc58pgW7ukK3CcPP",
-        "https://www.ansa.it/sito/notizie/cronaca/2026/12/03/scambio-di-provette-e-manomissioni-lombra-del-dolo-sul-caso-garlasco_d99506bc-849f-462d-9304-51b541f94460.html",
-        "https://www.ilmessaggero.it/italia/garlasco_stasi_dna_ultime_notizie-9929582.html"
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/04/la-falsa-telefonata-macron-burnham-parigi-convoca-lincaricato-daffari-russo-_088d888d-2e73-4adc-921d-d5279c852ff0.html",
+        "https://www.lastampa.it/esteri/2026/12/04/news/macron_burnham_falsa_telefonata_disinformazione_russa-15818509/",
+        "https://www.repubblica.it/esteri/2026/12/04/news/bufala_mosca_telefonata_macron-burnham_diventata_caso_diplomatico-425771527/",
+        "https://www.adnkronos.com/internazionale/esteri/russia-accuse-gb-francia-guerra-nucleare_pHR2VgnxUMBdgtLP68H9z"
       ]
     }
   ]
