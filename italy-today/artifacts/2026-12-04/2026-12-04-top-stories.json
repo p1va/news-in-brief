@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "Fri 04 Dec 15:56",
+  "generated_at": "Fri 04 Dec 23:11",
   "stories": [
     {
       "rank": 1,
@@ -8,192 +8,194 @@
       "source_count": 7,
       "article_count": 8,
       "source_domains": [
+        "ilmanifesto.it",
         "ansa.it",
         "laverita.info",
-        "lastampa.it",
         "ilmessaggero.it",
         "repubblica.it",
         "ilsole24ore.com",
         "news.google.com"
       ],
       "links": [
+        "https://ilmanifesto.it/servono-dei-dati-radiologici-controllabili-e-tanta-cautela",
+        "https://ilmanifesto.it/la-partita-in-cui-tutti-perdono",
         "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/04/incidente-al-centro-nucleare-di-sarov-almeno-5-morti-nello-staff.-lue-monitoriamo_82847e36-d60e-4565-af03-2e7f164ea46c.html",
         "https://www.laverita.info/mondo/incendio-morti-nucleare-sarov",
-        "https://www.lastampa.it/esteri/2026/12/04/news/sarov_citta_segreta_russa_bomba_atomica_sovietica-15818346/",
-        "https://www.ilmessaggero.it/mondo/russia_incidente_laboratorio_nucleare_sarov_cosa_e_successo_ultime_notizie-9931175.html",
-        "https://www.repubblica.it/esteri/2026/12/04/news/russia_grave_incidente_laboratorio_nucleare-425771131/"
+        "https://www.ilmessaggero.it/mondo/russia_incidente_laboratorio_nucleare_sarov_cosa_e_successo_ultime_notizie-9931175.html"
       ]
     },
     {
       "rank": 2,
-      "title": "Nvidia, Huang pressato in Senato ammette: “Chip finiti in Cina”. E anche i repubblicani sono scettici",
+      "title": "Garlasco, indagato il colonnello del Ris dei Carabinieri Marino",
+      "source_count": 5,
+      "article_count": 7,
+      "source_domains": [
+        "ilmessaggero.it",
+        "ansa.it",
+        "milano.repubblica.it",
+        "lastampa.it",
+        "ilsole24ore.com"
+      ],
+      "links": [
+        "https://www.ilmessaggero.it/italia/garlasco_alberto_marino_indagato_colonnello_ultime_notizie-9932072.html",
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/garlasco-indagato-il-colonnello-del-ris-dei-carabinieri-marino-_a9bebcab-6e60-4165-9b7e-4955ef519541.html",
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/garlasco-indagato-il-tenente-colonnello-del-ris-dei-carabinieri-marino-_a9bebcab-6e60-4165-9b7e-4955ef519541.html",
+        "https://www.ilmessaggero.it/persone/alberto_marino_indagato_garlasco_ris_chiara_poggi_cosa_e_successo-9931413.html",
+        "https://milano.repubblica.it/cronaca/2026/12/04/news/garlasco_marino_carabinieri_ris_perquisizione-425771993/"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Camilla non c’è più: morta la ragazzina malata di tumore che era entrata al Foro Italico con Sinner",
       "source_count": 6,
-      "article_count": 8,
+      "article_count": 6,
+      "source_domains": [
+        "ansa.it",
+        "ilfattoquotidiano.it",
+        "ilmessaggero.it",
+        "repubblica.it",
+        "lastampa.it",
+        "agi.it"
+      ],
+      "links": [
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/lancio-la-monetina-con-sinner-camilla-morta-di-tumore-a-14-anni_865a6f9d-4bfb-4efe-beed-50be2ebdc43d.html",
+        "https://www.ilfattoquotidiano.it/2026/12/04/addio-a-camilla-ritelli-la-14enne-che-lancio-la-monetina-sul-centrale-di-roma-accanto-a-jannik-sinner/8593463/",
+        "https://www.ilmessaggero.it/persone/camilla_ritelli_morta_ragazza_sinner_tumore_finale_internazionali_tennis_roma-9931839.html",
+        "https://www.repubblica.it/cronaca/2026/12/04/news/camilla_ritelli_morta_sinner_foro_italico-425772984/",
+        "https://www.lastampa.it/cronaca/2026/12/04/news/morta_camilla_14enne_malata_di_tumore_sinner_roma-15818876/"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Alex Fontana vince X Factor 2026, la storia del rocker di Secondigliano e dell'inedito 'Vivian'",
+      "source_count": 4,
+      "article_count": 6,
+      "source_domains": [
+        "lastampa.it",
+        "adnkronos.com",
+        "ansa.it",
+        "ilmessaggero.it"
+      ],
+      "links": [
+        "https://www.lastampa.it/spettacoli/2026/12/04/news/alex_fontana_x_factor_damiano_david_rock-15818505/",
+        "https://www.adnkronos.com/spettacoli/alex-fontana-vince-x-factor-vivian_75DYTadga0r2PCwScg8DjY",
+        "https://www.ansa.it/sito/notizie/cultura/2026/12/04/alex-fontana-ha-vinto-x-factor-2026-_7b2247d1-310c-49fb-a985-0b2f1407a806.html",
+        "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/04/alex-fontana-ha-vinto-x-factor-2026_b021d164-4d91-4f6b-86b9-9f82cef56e7d.html",
+        "https://www.ilmessaggero.it/schede/alex_fontana_x_factor_eta_dove_vive_lavoro_canzone_inedito_vivian-9929886.html"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Com’è nata la bufala di Mosca sulla telefonata Macron-Burnham che è diventata un caso diplomatico",
+      "source_count": 5,
+      "article_count": 5,
+      "source_domains": [
+        "laverita.info",
+        "ilfattoquotidiano.it",
+        "ansa.it",
+        "lastampa.it",
+        "repubblica.it"
+      ],
+      "links": [
+        "https://www.laverita.info/mondo/guerra-kaliningrad-macron-burnham",
+        "https://www.ilfattoquotidiano.it/2026/12/04/telefonata-macron-burnham-russia-negoziati-notizie/8593176/",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/04/la-falsa-telefonata-macron-burnham-parigi-convoca-lincaricato-daffari-russo-_088d888d-2e73-4adc-921d-d5279c852ff0.html",
+        "https://www.lastampa.it/esteri/2026/12/04/news/macron_burnham_falsa_telefonata_disinformazione_russa-15818509/",
+        "https://www.repubblica.it/esteri/2026/12/04/news/bufala_mosca_telefonata_macron-burnham_diventata_caso_diplomatico-425771527/"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Roma ko a Bologna 1-0, prima sconfitta in campionato: decide Pobega, Malen sbaglia un rigore",
+      "source_count": 5,
+      "article_count": 5,
+      "source_domains": [
+        "ansa.it",
+        "adnkronos.com",
+        "repubblica.it",
+        "ilmessaggero.it",
+        "lastampa.it"
+      ],
+      "links": [
+        "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/04/serie-a-a-bologna-il-primo-tonfo-della-roma-in-campionato-decide-pobega_a985800e-ce7e-421f-9afe-da432a06d09f.html",
+        "https://www.adnkronos.com/sport/roma-gasperini-bologna-partita-dybala_4aw0ix9iXpMHD7JyVB5Ga",
+        "https://www.repubblica.it/sport/calcio/serie-a/2026/12/04/news/bologna_roma_malen_rigore_sbagliato-425773501/",
+        "https://www.ilmessaggero.it/sport/schede/bologna_roma_pagelle_malen_skorupski_pobega_dybala_classifica_serie_a-9932066.html",
+        "https://www.lastampa.it/sport/2026/12/04/news/bologna_roma_gol_highlights-15819100/"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "«L'ultimo colpo contro Chiara Poggi fu sferrato un'ora dopo il primo, quando Stasi era davanti al pc». La nuova prova prodotta dalla difesa",
+      "source_count": 4,
+      "article_count": 5,
+      "source_domains": [
+        "ilmessaggero.it",
+        "ilfattoquotidiano.it",
+        "lastampa.it",
+        "milano.repubblica.it"
+      ],
+      "links": [
+        "https://www.ilmessaggero.it/italia/garlasco_nuova_ricostruzione_delitto_chiara_poggi_orario_stasi_sempio-9932075.html",
+        "https://www.ilfattoquotidiano.it/2026/12/04/delitto-garlasco-stasi-morte-notizie/8593141/",
+        "https://www.ilmessaggero.it/persone/stasi_nuova_prova_revisione_processo_orario_morte_chiara_poggi_cosa_cambia-9931512.html",
+        "https://www.lastampa.it/cronaca/2026/12/04/news/garlasco_l_appello_di_stasi_ai_giudici_io_in_equilibrio_precario_non_ho_perso_la_speranza-15817835/",
+        "https://milano.repubblica.it/cronaca/2026/12/04/news/stasi_richiesta_revisione_omicidio_garlasco-425770207/"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Nvidia, Huang sotto torchio al Senato Usa: i chip alla Cina, la relazione segreta e i sospetti di spionaggio",
+      "source_count": 4,
+      "article_count": 5,
       "source_domains": [
         "repubblica.it",
         "ansa.it",
         "lastampa.it",
-        "adnkronos.com",
-        "ilmanifesto.it",
-        "ilmessaggero.it"
+        "adnkronos.com"
       ],
       "links": [
         "https://www.repubblica.it/esteri/2026/12/04/news/nvidia_huang_ebbe_accesso_segreti_nucleari_sostegno_trump_inizia_a_vacillare-425771797/",
         "https://www.ansa.it/sito/notizie/mondo/2026/12/04/a-jenseng-huang-il-nulla-osta-di-sicurezza-piu-alto-poteva-accedere-anche_b393f035-b73f-4489-bfe9-d977bb620366.html",
         "https://www.lastampa.it/esteri/2026/12/04/news/nvidia_huang_sotto_torchio_al_senato_usa_i_chip_alla_cina_la_relazione_segreta_e_i_sospetti_di_spionaggio-15817792/",
         "https://www.adnkronos.com/internazionale/esteri/nvidia-huang-audizione-senato-rivelazioni_55f7yGQWu75Ub6LJShDyj3",
-        "https://ilmanifesto.it/huang-ammette-i-suoi-chip-venduti-a-pechino"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "X Factor 2026, vince Alex Fontana: dalla strada al trionfo con “Vivian”",
-      "source_count": 5,
-      "article_count": 7,
-      "source_domains": [
-        "adnkronos.com",
-        "ansa.it",
-        "ilmessaggero.it",
-        "ilfattoquotidiano.it",
-        "lastampa.it"
-      ],
-      "links": [
-        "https://www.adnkronos.com/spettacoli/alex-fontana-vince-x-factor-vivian_75DYTadga0r2PCwScg8DjY",
-        "https://www.ansa.it/sito/notizie/cultura/2026/12/04/alex-fontana-ha-vinto-x-factor-2026-_7b2247d1-310c-49fb-a985-0b2f1407a806.html",
-        "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/04/alex-fontana-ha-vinto-x-factor-2026_b021d164-4d91-4f6b-86b9-9f82cef56e7d.html",
-        "https://www.ilmessaggero.it/schede/alex_fontana_x_factor_eta_dove_vive_lavoro_canzone_inedito_vivian-9929886.html",
-        "https://www.adnkronos.com/spettacoli/x-factor-2026-vince-alex-fontana_1lpgUczNklcQOZsJ2bh5ZM"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "L’allarme dell’intelligence Usa: “Dati online vulnerabili dall’Ai. Serve una nuova crittografia”",
-      "source_count": 4,
-      "article_count": 7,
-      "source_domains": [
-        "lastampa.it",
-        "repubblica.it",
-        "ilmanifesto.it",
-        "ilmessaggero.it"
-      ],
-      "links": [
-        "https://www.lastampa.it/tech/2026/12/04/news/crittografia_cos_e_rischi_ia_computer_quantistici-15818353/",
-        "https://www.lastampa.it/esteri/2026/12/04/news/allarme_ai_intelligence_usa_password-15817814/",
-        "https://www.repubblica.it/economia/2026/12/04/news/crittografia_ia_chat_conti_sistemi_informatici-425770558/",
-        "https://www.repubblica.it/economia/2026/12/04/news/allarme_cyber_intelligenza_artificiale_computer_quantistici_intelligence-425770547/",
-        "https://ilmanifesto.it/crittografie-lallarme-della-nsa-e-di-big-tech-scuote-le-criptovalute"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Addio a Raffaele Della Valle, fu avvocato di Tortora e tra fondatori di Forza Italia",
-      "source_count": 5,
-      "article_count": 5,
-      "source_domains": [
-        "adnkronos.com",
-        "ilfattoquotidiano.it",
-        "ilmessaggero.it",
-        "lastampa.it",
-        "ilsole24ore.com"
-      ],
-      "links": [
-        "https://www.adnkronos.com/politica/raffaele-della-valle-avvocato-morto-87-anni_4A5nmxvBXaaGrooZsux6lT",
-        "https://www.ilfattoquotidiano.it/2026/12/03/morto-raffaele-della-valle-lavvocato-di-enzo-tortora-e-silvio-berlusconi-aveva-87-anni/8592525/",
-        "https://www.ilmessaggero.it/persone/raffaele_della_valle_morto_avvocato_enzo_tortora_silvio_berlusconi-9929761.html",
-        "https://www.lastampa.it/cronaca/2026/12/03/news/morto_raffaele_della_valle_storico_avvocato_di_tortora_e_tra_i_fondatori_di_forza_italia-15817760/",
-        "https://www.ilsole24ore.com/art/addio-raffaele-valle-fu-avvocato-tortora-e-fondatori-forza-italia-AJMHZbbC"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Garlasco, indagato il colonnello del Ris Alberto Marino: «Dichiarazioni false al pm». Perquisita l'abitazione",
-      "source_count": 5,
-      "article_count": 5,
-      "source_domains": [
-        "ansa.it",
-        "ilmessaggero.it",
-        "milano.repubblica.it",
-        "lastampa.it",
-        "ilsole24ore.com"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/garlasco-indagato-il-tenente-colonnello-del-ris-dei-carabinieri-marino-_a9bebcab-6e60-4165-9b7e-4955ef519541.html",
-        "https://www.ilmessaggero.it/persone/alberto_marino_indagato_garlasco_ris_chiara_poggi_cosa_e_successo-9931413.html",
-        "https://milano.repubblica.it/cronaca/2026/12/04/news/garlasco_marino_carabinieri_ris_perquisizione-425771993/",
-        "https://www.lastampa.it/cronaca/2026/12/04/news/garlasco_perquisizione_comandante_sezione_biologia_ris_parma-15818472/",
-        "https://www.ilsole24ore.com/art/garlasco-indagato-colonnello-ris-marino-AJTXGDcC"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Meloni riceve Von der Leyen: sul bilancio Ue niente fretta, la priorità è «un accordo equilibrato»",
-      "source_count": 4,
-      "article_count": 4,
-      "source_domains": [
-        "ansa.it",
-        "ilmanifesto.it",
-        "ilmessaggero.it",
-        "ilsole24ore.com"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/politica/2026/12/03/meloni-riceve-von-der-leyen-serve-un-accordo-equilibrato-sul-bilancio_4aa4e48f-5900-4697-8e4f-874439aee3d7.html",
-        "https://ilmanifesto.it/meloni-detta-le-sue-linee-rosse-stallo-con-von-der-leyen",
-        "https://www.ilmessaggero.it/politica/meloni_von_der_leyen_stallo_bilancio_ue_frizioni_salvini-9929860.html",
-        "https://www.ilsole24ore.com/art/meloni-riceve-von-der-leyen-bilancio-ue-niente-fretta-priorita-e-un-accordo-equilibrato-AJlyvObC"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Sciopero generale oggi: trasporti, scuole e sanità a rischio. Ecco i servizi minimi garantiti",
-      "source_count": 4,
-      "article_count": 4,
-      "source_domains": [
-        "ansa.it",
-        "adnkronos.com",
-        "ilsole24ore.com",
-        "agi.it"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/economia/2026/12/04/sciopero-di-24-ore-dei-sindacati-di-base-disagi-per-bus-e-metro_bb99e888-040b-42e5-9421-a132b6ec6bbc.html",
-        "https://www.adnkronos.com/economia/sciopero-4-dicembre-2026-treni-aerei-garantiti_1dnwjAGeoRlh0BmeSxb7Xv",
-        "https://www.ilsole24ore.com/art/sciopero-generale-4-dicembre-trasporti-scuole-e-sanita-rischio-ecco-servizi-minimi-garantiti-AJL5d6aC",
-        "https://www.agi.it/cronaca/news/2026-12-04/sciopero-generale-oggi-treni-scuola-bus-40296695/"
+        "https://www.ansa.it/sito/notizie/speciali/ansa-newsroom/2026/12/02/ansa-newsroom-ritorno-a-nvidia-la-parabola-di-jensen-huang_8692a8b1-9914-4299-acee-7a9bc9717301.html"
       ]
     },
     {
       "rank": 9,
-      "title": "Coppa Italia: riscatto Juve, Luiz e Kolo Muani firmano il pass per i quarti",
-      "source_count": 4,
-      "article_count": 4,
+      "title": "Domande e risposte: cosa è la crittografia che difende conti, chat e sistemi informatici",
+      "source_count": 3,
+      "article_count": 5,
       "source_domains": [
         "ansa.it",
         "lastampa.it",
-        "adnkronos.com",
-        "ilmessaggero.it"
+        "repubblica.it"
       ],
       "links": [
-        "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/03/coppa-italia-riscatto-juve-luiz-e-kolo-muani-firmano-il-pass-per_7797fbb5-81b6-4ebe-abda-bd1c979d28ab.html",
-        "https://www.lastampa.it/sport/2026/12/03/news/coppia_italia_juve_a_fatica_col_sassuolo_vince_ma_non_convince-15817855/",
-        "https://www.adnkronos.com/sport/turati-ekhator-colpito-testa-barella-juventus-sassuolo_76nidoN29EhZ02V01Pn6hA",
-        "https://www.ilmessaggero.it/sport/schede/juventus_sassuolo_pagelle_douglas_luiz_kolo_muani_milik_coppa_italia-9929776.html"
+        "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/04/lindustria-cripto-sullallarme-crittografia-per-bitcoin-rischio-esistenziale_7b6bb9b1-0869-4f0b-8264-b7a35931cafe.html",
+        "https://www.lastampa.it/tech/2026/12/04/news/crittografia_cos_e_rischi_ia_computer_quantistici-15818353/",
+        "https://www.lastampa.it/esteri/2026/12/04/news/allarme_ai_intelligence_usa_password-15817814/",
+        "https://www.repubblica.it/economia/2026/12/04/news/crittografia_ia_chat_conti_sistemi_informatici-425770558/",
+        "https://www.repubblica.it/economia/2026/12/04/news/allarme_cyber_intelligenza_artificiale_computer_quantistici_intelligence-425770547/"
       ]
     },
     {
       "rank": 10,
-      "title": "La 'falsa' telefonata Macron-Burnham, scontro aperto tra l'Europa e Mosca",
+      "title": "Atreju 2026 al via, oggi il taglio del nastro della kermesse FdI: gli appuntamenti e gli ospiti",
       "source_count": 4,
       "article_count": 4,
       "source_domains": [
-        "ansa.it",
-        "lastampa.it",
-        "repubblica.it",
-        "adnkronos.com"
+        "ilmanifesto.it",
+        "laverita.info",
+        "adnkronos.com",
+        "ilsole24ore.com"
       ],
       "links": [
-        "https://www.ansa.it/sito/notizie/mondo/2026/12/04/la-falsa-telefonata-macron-burnham-parigi-convoca-lincaricato-daffari-russo-_088d888d-2e73-4adc-921d-d5279c852ff0.html",
-        "https://www.lastampa.it/esteri/2026/12/04/news/macron_burnham_falsa_telefonata_disinformazione_russa-15818509/",
-        "https://www.repubblica.it/esteri/2026/12/04/news/bufala_mosca_telefonata_macron-burnham_diventata_caso_diplomatico-425771527/",
-        "https://www.adnkronos.com/internazionale/esteri/russia-accuse-gb-francia-guerra-nucleare_pHR2VgnxUMBdgtLP68H9z"
+        "https://ilmanifesto.it/atreju-al-via-con-vista-sulle-urne-meloni-oggi-apre-le-danze",
+        "https://www.laverita.info/governo/la-russa-atreju-meloni",
+        "https://www.adnkronos.com/politica/atreju-2026-oggi-meloni-fdi-ospiti-appuntamenti_cXt87mBITseLCuPQQl4xn",
+        "https://www.ilsole24ore.com/art/al-via-atreju-attesa-meloni-e-pen-debutta-l-asse-eurodestre-AJAv9EcC"
       ]
     }
   ]
