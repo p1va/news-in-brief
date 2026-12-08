@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "Tue 08 Dec 06:11",
+  "generated_at": "Tue 08 Dec 06:31",
   "stories": [
     {
       "rank": 1,
@@ -65,6 +65,46 @@
     },
     {
       "rank": 4,
+      "title": "La fronda tiene in bilico Eisenkot, la fiducia entro la settimana",
+      "source_count": 5,
+      "article_count": 5,
+      "source_domains": [
+        "lastampa.it",
+        "repubblica.it",
+        "adnkronos.com",
+        "ilmanifesto.it",
+        "ansa.it"
+      ],
+      "links": [
+        "https://www.lastampa.it/esteri/2026/12/08/news/eisenkot_ora_prepara_la_sua_squadra_pronto_a_silurare_i_vertici_dei_servizi-15821388/",
+        "https://www.repubblica.it/esteri/2026/12/08/news/eisenkot_si_prepara_a_fiducia_caccia_ai_deputati_indecisi_per_archiviare_era_netanyahu_israele-425779469/",
+        "https://www.adnkronos.com/internazionale/esteri/israele-eisenkot-governo-dossier-caldi_1lMJbLvRhJhFX6aMRW34CE",
+        "https://ilmanifesto.it/eisenkot-a-un-passo-dal-governo-ma-il-nemico-e-in-casa",
+        "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/07/lo-speaker-della-knesset-annuncera-oggi-il-nuovo-governo-israeliano-la-fiducia-entro_e5d53e8d-b7b4-4bef-8fd6-3c1a4044e4d0.html"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Sul condono FdI punta i piedi: “La bozza Salvini non va bene”",
+      "source_count": 5,
+      "article_count": 5,
+      "source_domains": [
+        "lastampa.it",
+        "ilmanifesto.it",
+        "ilmessaggero.it",
+        "ansa.it",
+        "repubblica.it"
+      ],
+      "links": [
+        "https://www.lastampa.it/economia/2026/12/08/news/condono_fdi_bozza_salvini-15821330/",
+        "https://ilmanifesto.it/condono-senza-fine-scontro-lega-fdi-vincoli",
+        "https://www.ilmessaggero.it/economia/condono_edilizio_maggioranza_intesa_silenzio_assenso-9937609.html",
+        "https://www.ansa.it/sito/notizie/politica/2026/12/07/tensione-nella-maggioranza-si-cerca-lintesa-sul-condono_ccfeaab6-6029-4d85-af9f-f34640d9bd6e.html",
+        "https://www.repubblica.it/economia/2026/12/07/news/manovra_la_maggioranza_si_spacca_sul_condono_fdi_respinge_l_ultima_bozza_di_salvini-425778500/"
+      ]
+    },
+    {
+      "rank": 6,
       "title": "Marine Le Pen divide il centrodestra in Italia",
       "source_count": 4,
       "article_count": 4,
@@ -82,25 +122,25 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "La fronda tiene in bilico Eisenkot, la fiducia entro la settimana",
+      "rank": 7,
+      "title": "Il tau di Patti Smith, i guanti di Bolle. Alla Scala le new entry sono gli influencer",
       "source_count": 4,
       "article_count": 4,
       "source_domains": [
+        "lastampa.it",
         "repubblica.it",
         "adnkronos.com",
-        "ilmanifesto.it",
-        "ansa.it"
+        "laverita.info"
       ],
       "links": [
-        "https://www.repubblica.it/esteri/2026/12/08/news/eisenkot_si_prepara_a_fiducia_caccia_ai_deputati_indecisi_per_archiviare_era_netanyahu_israele-425779469/",
-        "https://www.adnkronos.com/internazionale/esteri/israele-eisenkot-governo-dossier-caldi_1lMJbLvRhJhFX6aMRW34CE",
-        "https://ilmanifesto.it/eisenkot-a-un-passo-dal-governo-ma-il-nemico-e-in-casa",
-        "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/07/lo-speaker-della-knesset-annuncera-oggi-il-nuovo-governo-israeliano-la-fiducia-entro_e5d53e8d-b7b4-4bef-8fd6-3c1a4044e4d0.html"
+        "https://www.lastampa.it/spettacoli/2026/12/08/news/il_tau_di_patti_smith_i_guanti_di_bolle_alla_scala_le_new_entry_sono_gli_influencer-15821369/",
+        "https://www.repubblica.it/cronaca/2026/12/08/news/scala_foyer_nostalgia_milano_scomparsa-425779480/",
+        "https://www.adnkronos.com/spettacoli/prima-scala-look_sPrVQRTdq5uIPWbxEsxPS",
+        "https://www.laverita.info/video/prima-scala-vip-2026"
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "Scala, applausi e “buu”. Segre contestata dai pro Pal all’esterno",
       "source_count": 4,
       "article_count": 4,
@@ -118,25 +158,7 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "Condono senza fine, scontro Lega-Fratelli d’Italia per allargare i vincoli",
-      "source_count": 4,
-      "article_count": 4,
-      "source_domains": [
-        "ilmanifesto.it",
-        "ilmessaggero.it",
-        "ansa.it",
-        "repubblica.it"
-      ],
-      "links": [
-        "https://ilmanifesto.it/condono-senza-fine-scontro-lega-fdi-vincoli",
-        "https://www.ilmessaggero.it/economia/condono_edilizio_maggioranza_intesa_silenzio_assenso-9937609.html",
-        "https://www.ansa.it/sito/notizie/politica/2026/12/07/tensione-nella-maggioranza-si-cerca-lintesa-sul-condono_ccfeaab6-6029-4d85-af9f-f34640d9bd6e.html",
-        "https://www.repubblica.it/economia/2026/12/07/news/manovra_la_maggioranza_si_spacca_sul_condono_fdi_respinge_l_ultima_bozza_di_salvini-425778500/"
-      ]
-    },
-    {
-      "rank": 8,
+      "rank": 9,
       "title": "Meteo Immacolata, resiste l'alta pressione: ma dal weekend torna il freddo",
       "source_count": 3,
       "article_count": 3,
@@ -152,35 +174,19 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "Reagisce a un tentativo di rapina: 61enne ucciso a colpi di pistola nel Napoletano",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
-        "lastampa.it",
-        "ilfattoquotidiano.it",
-        "agi.it"
-      ],
-      "links": [
-        "https://www.lastampa.it/cronaca/2026/12/07/news/reagisce_a_una_rapina_in_auto_e_viene_ucciso_nelle_campagne_del_napoletano-15821104/",
-        "https://www.ilfattoquotidiano.it/2026/12/07/omicidio-marigliano-rapina-sparatoria-notizie/8595637/",
-        "https://www.agi.it/cronaca/news/2026-12-07/rapina-napoli-ucciso-61enne-40340524/"
-      ]
-    },
-    {
       "rank": 10,
-      "title": "Enrico Mentana conferma: “Sarò il direttore del nuovo tg di Tv8”",
+      "title": "Lo Shutdown minaccia gli aiuti all’Ucraina",
       "source_count": 3,
       "article_count": 3,
       "source_domains": [
-        "ilmanifesto.it",
-        "ansa.it",
-        "lastampa.it"
+        "adnkronos.com",
+        "lastampa.it",
+        "repubblica.it"
       ],
       "links": [
-        "https://ilmanifesto.it/girandola-nei-tg-floris-a-la7-mentana-a-tv8",
-        "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/07/mentana-sono-felice-di-annunciare-la-mia-decisione-di-entrare-nel-gruppo-sky_661e65a7-1493-46de-82e9-71d8743a5797.html",
-        "https://www.lastampa.it/spettacoli/2026/12/07/news/enrico_mentana_direttore_tg_tv8-15820869/"
+        "https://www.adnkronos.com/internazionale/esteri/guerra-russia-ucraina-zelensky-finlandia-hegseth-ultime-news_4X0LvAmVXxL7FbDP4DSCdG",
+        "https://www.lastampa.it/esteri/2026/12/08/news/usa_rischio_shutdown_minaccia_aiuti_ucraina-15821451/",
+        "https://www.repubblica.it/esteri/2026/12/07/news/trump_shutdown_minaccia_ritiro_esercito-425779316/"
       ]
     }
   ]
