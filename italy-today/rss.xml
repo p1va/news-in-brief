@@ -12,7 +12,7 @@
       <link>https://briefings.my/italy-today</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:13:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:43:36 +0000</lastBuildDate>
     <itunes:image href="https://briefings.my/italy-today/cover.png"/>
     <item>
       <title>Italy Today - 2025-12-15</title>
@@ -6554,6 +6554,25 @@ I will see you tomorrow.</description>
       <enclosure url="https://briefings.my/italy-today/artifacts/2026-12-08/2026-12-08-audio.mp3" length="4483628" type="audio/mpeg"/>
       <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
       <itunes:duration>280</itunes:duration>
+    </item>
+    <item>
+      <title>Italy Today - 2026-12-09</title>
+      <link>https://briefings.my/italy-today/artifacts/2026-12-09/2026-12-09-audio.mp3</link>
+      <description>View all sources: https://briefings.my/italy-today/artifacts/2026-12-09/2026-12-09-sources-view.html
+---
+Welcome to another episode of &quot;Italy Today&quot;, today is Wednesday 09 and this episode was curated by Gemini 3.1 Pro.
+Let's start with a rapid-fire look at today's top stories. In Eastern Europe, Ukrainian President Volodymyr Zelensky is pushing back hard against US President Donald Trump's threats to cut off aid during a potential American government shutdown, publicly demanding that Trump force concessions from Russia instead. Meanwhile in Germany, a historic political earthquake: the far-right Alternative for Germany party has just elected its first-ever regional governor in Saxony-Anhalt, shattering the long-standing &quot;cordon sanitaire&quot; and rattling Chancellor Friedrich Merz. Looking up, Prime Minister Giorgia Meloni is celebrating a major strategic victory as the Italian Space Agency signs a pact with NASA to build the first human habitation module for the Moon right here in Turin. Back on earth, the Italian government is frantically searching for 2.5 billion euros to keep energy bill subsidies afloat, with Il Sole 24 Ore reporting that ministers are looking to squeeze grid operators Snam and Terna to foot the bill. And speaking of the Prime Minister, Giorgia Meloni has just been ranked the third most powerful woman in the world by Forbes, placing right behind Japanese Prime Minister Sanae Takaichi and the EU's Ursula von der Leyen.
+For our main story, we follow up on yesterday's report regarding the government's desperate search for fast cash through a real estate amnesty. What started as a quiet budget maneuver has now escalated into an unprecedented legislative shortcut. According to the latest drafts of the budget law pushed by Matteo Salvini's infrastructure ministry, the new &quot;condono edilizio&quot;—or building amnesty—will include a &quot;self-certification&quot; clause. This means that if a citizen requests to legalize an abusive building modification and the local municipality does not respond within thirty days, the citizen can simply write their own certificate giving themselves legal approval. 
+The framing of this mechanism is deeply polarized across the Italian press. The opposition media, spearheaded by Il Fatto Quotidiano and Il Manifesto, are sounding the alarm. They label this a &quot;do-it-yourself&quot; amnesty and a direct attack on public safety, arguing that the government is essentially bypassing local mayors and allowing structurally unsound buildings to be legalized by default. On the flip side, conservative outlets like Il Messaggero and government allies defend the move as a necessary blow against bureaucratic paralysis. They argue that municipalities are chronically understaffed and use &quot;silent refusal&quot; to block legitimate economic activity, framing the self-certification as a triumph for homeowners tied up in endless red tape.
+The core takeaway here is that Rome's urgent need to hit its expected 8.6 billion euro revenue target from this amnesty is overriding local governance. To get the cash flowing quickly, the state is effectively stripping zoning enforcement away from city halls, transferring the legal and physical risk of building safety directly onto self-certifying citizens.
+Moving from real estate to the financial markets, there is a sleeper story developing in the pages of Il Sole 24 Ore that will hit traders hard. The Italian treasury is quietly doubling down on the so-called &quot;Tobin Tax&quot;—the levy on financial transactions. After the government doubled the tax rate in the previous budget, revenues vastly exceeded expectations over the first ten months of the year. Now, desperate to plug the massive debt-servicing holes flagged by Economy Minister Giancarlo Giorgetti yesterday, the government is moving to double the tax yet again. It is a highly consequential pivot: a right-wing government, traditionally allied with wealth creation, is increasingly relying on aggressively taxing financial speculation to keep the state's lights on.
+Turning to the tech sector, today marks a massive shift in consumer rights across Italy and the European Union. As of today, December 9th, a sweeping update to the defective products directive officially goes into effect. The crucial update is that liability rules have now been explicitly extended to software and Artificial Intelligence. This means that if a consumer or business is harmed by a malfunctioning algorithm or an AI hallucination, tech developers can now be held strictly liable for damages in Italian courts, fundamentally altering the legal risk model for the booming AI industry. 
+But before we go, we bid farewell to a titan of modern storytelling. American comic book legend Frank Miller has passed away at the age of 69 due to cardiovascular disease. While not strictly an Italian political story, his death is dominating the cultural pages of nearly every major Italian newspaper today, from La Repubblica to La Verità. From the gritty, noir-soaked alleys of &quot;Sin City&quot; to redefining Batman as a brooding, aging vigilante in &quot;The Dark Knight Returns,&quot; Miller revolutionized graphic novels worldwide. He pulled the medium out of its colorful innocence and into the cinematic, complex shadows that dominate global pop culture today.
+I will see you tomorrow.</description>
+      <guid isPermaLink="false">https://briefings.my/italy-today/artifacts/2026-12-09</guid>
+      <enclosure url="https://briefings.my/italy-today/artifacts/2026-12-09/2026-12-09-audio.mp3" length="4359212" type="audio/mpeg"/>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>272</itunes:duration>
     </item>
   </channel>
 </rss>
