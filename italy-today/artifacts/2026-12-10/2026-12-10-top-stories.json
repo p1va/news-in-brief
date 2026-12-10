@@ -1,29 +1,89 @@
 {
   "date": "2026-12-10",
-  "generated_at": "Thu 10 Dec 07:37",
+  "generated_at": "Thu 10 Dec 09:24",
   "stories": [
     {
       "rank": 1,
       "title": "Ue, c’è l’accordo sull’euro digitale: che cos’è e come funziona",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 6,
+      "article_count": 7,
       "source_domains": [
+        "repubblica.it",
+        "ilfattoquotidiano.it",
         "adnkronos.com",
         "ansa.it",
-        "repubblica.it",
         "lastampa.it",
         "ilmessaggero.it"
       ],
       "links": [
+        "https://www.repubblica.it/economia/2026/12/10/news/euro_digitale_cosa_e_quando_come_funziona-425784691/",
+        "https://www.ilfattoquotidiano.it/2026/12/10/euro-digitale-accordo-consiglio-parlamento-ue-cosa-e-dipendenza-visa-mastercard/8597987/",
         "https://www.adnkronos.com/economia/euro-digitale-accordo-ue_2gPV69U5CEFQcSBAaG1Ts8",
         "https://www.ansa.it/sito/notizie/mondo/2026/12/10/accordo-tra-parlamento-europeo-e-consiglio-ue-ok-alleuro-digitale_05177592-ccea-4551-a6bf-eb27ff6d6447.html",
-        "https://www.repubblica.it/economia/2026/12/10/news/ue_accordo_tra_europarlamento_e_consiglio_europeo_via_libera_all_euro_digitale-425784321/",
-        "https://www.lastampa.it/economia/2026/12/10/news/ue_c_e_l_accordo_sull_euro_digitale_che_cos_e_e_come_funziona-15823334/",
-        "https://www.ilmessaggero.it/economia/news/euro_digitale_accordo_europa_cosa_cambia_soldi_contanti-9942661.html"
+        "https://www.repubblica.it/economia/2026/12/10/news/ue_accordo_tra_europarlamento_e_consiglio_europeo_via_libera_all_euro_digitale-425784321/"
       ]
     },
     {
       "rank": 2,
+      "title": "Riccardo Argint ucciso a 16 anni a coltellate in un parco a Milano, in casa hashish e contanti: caccia al killer",
+      "source_count": 5,
+      "article_count": 6,
+      "source_domains": [
+        "ilmessaggero.it",
+        "ilfattoquotidiano.it",
+        "ansa.it",
+        "lastampa.it",
+        "milano.repubblica.it"
+      ],
+      "links": [
+        "https://www.ilmessaggero.it/persone/riccardo_argint_testimone_visto_chi_l_ha_ucciso_milano-9942817.html",
+        "https://www.ilfattoquotidiano.it/2026/12/10/riccardo-argint-accoltellamento-milano-notizie/8598072/",
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/09/16enne-ucciso-a-coltellate-nel-parco-a-milano_3e3f35f0-6a81-4840-a70c-7f3474570e2f.html",
+        "https://www.lastampa.it/cronaca/2026/12/10/news/ucciso_con_una_coltellata_a_sedici_anni_l_ombra_di_una_vendetta_per_lo_spaccio-15823200/",
+        "https://milano.repubblica.it/cronaca/2026/12/10/news/omicidio_riccardo_argint_sentiti_amici_compagni_indagini_cellulare_milano-425784147/"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Napoli, bimba di 10 anni morta nell'incendio della sua casa: gravemente ustionata la madre",
+      "source_count": 5,
+      "article_count": 5,
+      "source_domains": [
+        "ansa.it",
+        "ilfattoquotidiano.it",
+        "ilmessaggero.it",
+        "adnkronos.com",
+        "agi.it"
+      ],
+      "links": [
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/10/bambina-di-10-anni-morta-nellincendio-della-sua-abitazione-_0baef94b-5485-4fb9-b1c8-91b0526ccaee.html",
+        "https://www.ilfattoquotidiano.it/2026/12/10/incendio-secondigliano-bambina-morta-notizie/8598032/",
+        "https://www.ilmessaggero.it/italia/bimba_morta_incendio_napoli_cause_mamma_ustionata-9942742.html",
+        "https://www.adnkronos.com/cronaca/incendio-napoli-morta-bimba-10-ani-secondigliano_4cUjIf8NGYrNMjLPC3Rs7P",
+        "https://www.agi.it/cronaca/news/2026-12-10/rogo-in-appartamento-a-napoli-muore-a-10-anni-40368587/"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Israele, oggi voto di fiducia sul governo Eisenkot. Dagli ultraortodossi ai coloni, l'accordo di coalizione",
+      "source_count": 4,
+      "article_count": 5,
+      "source_domains": [
+        "repubblica.it",
+        "laverita.info",
+        "adnkronos.com",
+        "ansa.it"
+      ],
+      "links": [
+        "https://www.repubblica.it/esteri/2026/12/10/news/israele_governo_eisenkot_fiducia_netanyahu-425784505/",
+        "https://www.laverita.info/mondo/israele-eisenkot-fiducia-utj",
+        "https://www.adnkronos.com/internazionale/esteri/israele-governo-eisenkot-voto-oggi-knesset_1J8T1QwtEHsQjZ366QA1sE",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/09/-al-via-il-governo-eisenkot-netanyahu-capo-dellopposizione-_da09447c-1bd3-42aa-974e-07f1f45e1941.html",
+        "https://www.repubblica.it/esteri/2026/12/09/news/israele_governo_eisenkot_accordo_ortodossi-425782604/"
+      ]
+    },
+    {
+      "rank": 5,
       "title": "Condono, fuori le aree a rischio idrogeologico. Maggioranza verso l’intesa",
       "source_count": 4,
       "article_count": 4,
@@ -41,43 +101,25 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "Israele, firmato l’accordo con gli ortodossi, Eisenkot domani al voto di fiducia: “Saremo degni”",
+      "rank": 6,
+      "title": "Nvidia, Huang avrà uno stipendio da un dollaro. E rinuncia a 189 milioni in azioni",
       "source_count": 4,
       "article_count": 4,
       "source_domains": [
-        "laverita.info",
-        "adnkronos.com",
+        "ilfattoquotidiano.it",
+        "repubblica.it",
         "ansa.it",
-        "repubblica.it"
+        "lastampa.it"
       ],
       "links": [
-        "https://www.laverita.info/mondo/israele-eisenkot-fiducia-utj",
-        "https://www.adnkronos.com/internazionale/esteri/israele-governo-eisenkot-voto-oggi-knesset_1J8T1QwtEHsQjZ366QA1sE",
-        "https://www.ansa.it/sito/notizie/mondo/2026/12/09/-al-via-il-governo-eisenkot-netanyahu-capo-dellopposizione-_da09447c-1bd3-42aa-974e-07f1f45e1941.html",
-        "https://www.repubblica.it/esteri/2026/12/09/news/israele_governo_eisenkot_accordo_ortodossi-425782604/"
+        "https://www.ilfattoquotidiano.it/2026/12/10/jensen-huang-nvidia-stipendio-1-dollaro-anno-rinuncia-189-milioni-azioni/8598039/",
+        "https://www.repubblica.it/esteri/2026/12/10/news/nvidia_huang_avra_uno_stipendio_da_un_dollaro_e_rinuncia_a_189_milioni_in_azioni-425784255/",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/09/nvidia-jensen-huang-accetta-uno-stipendio-annuo-di-1-dollaro_e4e36b9f-06f6-4c2c-baf1-a7ee3c95c64b.html",
+        "https://www.lastampa.it/economia/2026/12/10/news/nvidia_jensen_huang_stipendio_1_dollaro-15823309/"
       ]
     },
     {
-      "rank": 4,
-      "title": "Ragazzo di 16 anni ucciso a coltellate nel parco a Milano",
-      "source_count": 4,
-      "article_count": 4,
-      "source_domains": [
-        "ansa.it",
-        "lastampa.it",
-        "ilmessaggero.it",
-        "agi.it"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/cronaca/2026/12/09/16enne-ucciso-a-coltellate-nel-parco-a-milano_3e3f35f0-6a81-4840-a70c-7f3474570e2f.html",
-        "https://www.lastampa.it/cronaca/2026/12/10/news/ucciso_con_una_coltellata_a_sedici_anni_l_ombra_di_una_vendetta_per_lo_spaccio-15823200/",
-        "https://www.ilmessaggero.it/italia/riccardo_argint_ucciso_milano_perche_chi_e_stato-9941432.html",
-        "https://www.agi.it/cronaca/news/2026-12-09/accoltellato-16-anni-milano-40356191/"
-      ]
-    },
-    {
-      "rank": 5,
+      "rank": 7,
       "title": "La Fed ignora la pressioni di Trump: tassi su dello 0,25% e altri due aumenti nel 2027",
       "source_count": 4,
       "article_count": 4,
@@ -95,7 +137,25 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
+      "title": "Consiglio europeo del 17 e 18 dicembre, le Comunicazioni del Presidente Meloni in Parlamento",
+      "source_count": 4,
+      "article_count": 4,
+      "source_domains": [
+        "ansa.it",
+        "ilfattoquotidiano.it",
+        "repubblica.it",
+        "governo.it"
+      ],
+      "links": [
+        "https://www.ansa.it/sito/notizie/politica/2026/12/10/consiglio-europeo-del-17-e-18-dicembre-le-comunicazioni-di-meloni-alla-camera_0f648fb0-4efb-4396-8562-b1b5285d6fe5.html",
+        "https://www.ilfattoquotidiano.it/2026/12/10/meloni-consiglio-europeo-camera-diretta/8598004/",
+        "https://www.repubblica.it/politica/2026/12/10/diretta/meloni_camera_diretta_oggi-425784513/",
+        "https://www.governo.it/it/articolo/consiglio-europeo-del-17-e-18-dicembre-le-comunicazioni-del-presidente-meloni-parlamento"
+      ]
+    },
+    {
+      "rank": 9,
       "title": "Nuovo botta e risposta tra Mentana e La7: che cosa si sono detti",
       "source_count": 3,
       "article_count": 4,
@@ -112,67 +172,19 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "Nvidia, Jensen Huang accetta uno stipendio annuo di 1 dollaro",
-      "source_count": 3,
-      "article_count": 3,
+      "rank": 10,
+      "title": "Ucraina, la Lega tenta lo strappo. Meloni sente i vice: serve l’intesa",
+      "source_count": 2,
+      "article_count": 4,
       "source_domains": [
         "repubblica.it",
-        "ansa.it",
         "lastampa.it"
       ],
       "links": [
-        "https://www.repubblica.it/esteri/2026/12/10/news/nvidia_huang_avra_uno_stipendio_da_un_dollaro_e_rinuncia_a_189_milioni_in_azioni-425784255/",
-        "https://www.ansa.it/sito/notizie/mondo/2026/12/09/nvidia-jensen-huang-accetta-uno-stipendio-annuo-di-1-dollaro_e4e36b9f-06f6-4c2c-baf1-a7ee3c95c64b.html",
-        "https://www.lastampa.it/economia/2026/12/10/news/nvidia_jensen_huang_stipendio_1_dollaro-15823309/"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Ucraina, la Lega tenta lo strappo. Meloni sente i vice: serve l’intesa",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
-        "lastampa.it",
-        "repubblica.it",
-        "ilmanifesto.it"
-      ],
-      "links": [
+        "https://www.repubblica.it/politica/2026/12/10/news/ucraina_risoluzione_destra_consiglio_europeo_lega_fi_fdi-425784608/",
+        "https://www.lastampa.it/politica/2026/12/10/diretta/meloni_camera_consiglio_europeo_news_oggi-15823378/",
         "https://www.lastampa.it/politica/2026/12/09/news/la_mossa_di_meloni_su_kiev_critiche_all_attacco_in_libia_e_salta_il_sostegno_per_il_2027-15823235/",
-        "https://www.repubblica.it/politica/2026/12/10/news/ucraina_risoluzione_maggioranza_meloni_vicepremier-425784003/",
-        "https://ilmanifesto.it/la-destra-divisa-frena-sui-prestiti-allucraina"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Medicina, oggi via agli esami per oltre 62.000 candidati dopo il semestre aperto. Come funzionano",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
-        "adnkronos.com",
-        "lastampa.it",
-        "ilmessaggero.it"
-      ],
-      "links": [
-        "https://www.adnkronos.com/cronaca/medicina-test-oggi-semestre-filtro-domande-voti-graduatoria_yD1w1KpH5cZjXsKNMpxyI",
-        "https://www.lastampa.it/cronaca/2026/12/10/news/medicina_esami_semestre_aperto_come_funzionano-15822864/",
-        "https://www.ilmessaggero.it/italia/medicina_test_2026_semestre_filtro_dicembre_ultime_notizie-9941032.html"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Ucraina, Rubio avverte Zelensky: \"Da lui parole ingrate, Kiev senza gli Usa non esisterebbe più\"",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
-        "lastampa.it",
-        "adnkronos.com",
-        "ansa.it"
-      ],
-      "links": [
-        "https://www.lastampa.it/esteri/2026/12/09/news/rubio_il_conflitto_russia-ucraina_non_puo_finire_in_tre_settimane-15823213/",
-        "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-botta-risposta-zelensky-rubio_6sB6DNdjTRcT2MGR4WJy8k",
-        "https://www.ansa.it/sito/notizie/mondo/2026/12/09/nuovo-round-di-colloqui-sullucraina-zelensky-allattacco-di-trump_0810f8c1-57c9-4712-b0d7-5e479be31e1d.html"
+        "https://www.repubblica.it/politica/2026/12/10/news/ucraina_risoluzione_maggioranza_meloni_vicepremier-425784003/"
       ]
     }
   ]
