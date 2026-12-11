@@ -1,52 +1,74 @@
 {
   "date": "2026-12-11",
-  "generated_at": "Fri 11 Dec 03:15",
+  "generated_at": "Fri 11 Dec 09:13",
   "stories": [
     {
       "rank": 1,
       "title": "Israele, nasce il governo Eisenkot. Ma Netanyahu promette battaglia",
-      "source_count": 7,
-      "article_count": 9,
+      "source_count": 8,
+      "article_count": 12,
       "source_domains": [
+        "adnkronos.com",
+        "lastampa.it",
         "repubblica.it",
         "ansa.it",
-        "lastampa.it",
         "ilmessaggero.it",
         "ilfattoquotidiano.it",
-        "adnkronos.com",
-        "laverita.info"
+        "laverita.info",
+        "news.google.com"
       ],
       "links": [
+        "https://www.adnkronos.com/internazionale/esteri/israele-eisenkot-premier-news-oggi_3wiezsVjjbDHnr0zaKXbHS",
+        "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/11/news/un_nuovo_paese_alla_prova_della_pace-15824457/",
         "https://www.repubblica.it/esteri/2026/12/11/news/eisenkot_donne_ministri_nuovo_governo_israele_analisi-425786784/",
         "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/10/svolta-in-israele-nasce-il-fragile-governo-di-eisenkot_1c837db4-252a-4c07-9319-defd4a7518ec.html",
-        "https://www.lastampa.it/esteri/2026/12/10/news/israele_eisenkot_premier-15824482/",
-        "https://www.ilmessaggero.it/mondo/israele_governo_eisenkot_netanyahu_cosa_fa-9943621.html",
-        "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/"
+        "https://www.lastampa.it/esteri/2026/12/10/news/israele_eisenkot_premier-15824482/"
       ]
     },
     {
       "rank": 2,
       "title": "Manovra, retromarcia sul Superbonus: cambia ancora il condono, ecco come funziona",
-      "source_count": 6,
-      "article_count": 6,
+      "source_count": 7,
+      "article_count": 8,
       "source_domains": [
+        "adnkronos.com",
+        "lastampa.it",
         "repubblica.it",
         "ilmanifesto.it",
         "ilmessaggero.it",
         "ansa.it",
-        "lastampa.it",
         "ilsole24ore.com"
       ],
       "links": [
+        "https://www.adnkronos.com/economia/manovra-condono-spalmacrediti-superbonus_72QbfmF9G0xwaMcvlMxr3m",
+        "https://www.lastampa.it/economia/2026/12/11/news/condono_piu_tempo_per_le_pratiche_e_sanzioni_ai_dirigenti_in_ritardo-15824369/",
         "https://www.repubblica.it/economia/2026/12/11/news/condono_edilizio_vincoli_paesaggistici_governo-425786855/",
         "https://ilmanifesto.it/manovra-dietrofront-sui-crediti-del-superbonus",
-        "https://www.ilmessaggero.it/economia/news/manovra_ultime_modifiche_superbonus_bollo_auto_suv_cosa_cambia-9943632.html",
-        "https://www.ansa.it/sito/notizie/politica/2026/12/10/nuova-bozza-condono-tutto-il-2027-per-riattivare-le-vecchie-pratiche_d451cd7c-dabf-440a-86b3-d97594dc863d.html",
-        "https://www.lastampa.it/economia/2026/12/10/news/retromarcia_sul_superbonus_cambia_ancora_il_condono-15823897/"
+        "https://www.ilmessaggero.it/economia/news/manovra_ultime_modifiche_superbonus_bollo_auto_suv_cosa_cambia-9943632.html"
       ]
     },
     {
       "rank": 3,
+      "title": "'Sono stato io', confessa il ragazzo che ha ucciso Riccardo Argint",
+      "source_count": 5,
+      "article_count": 8,
+      "source_domains": [
+        "ilfattoquotidiano.it",
+        "lastampa.it",
+        "milano.repubblica.it",
+        "ilmessaggero.it",
+        "ansa.it"
+      ],
+      "links": [
+        "https://www.ilfattoquotidiano.it/2026/12/11/omicidio-riccardo-argint-david-gatti-milano-notizie/8599336/",
+        "https://www.lastampa.it/cronaca/2026/12/11/news/david-gatti-chi-e-omicidio-riccardo-argint-milano-precedenti-spaccio-15824623/",
+        "https://www.lastampa.it/cronaca/2026/12/11/news/riccardo_ucciso_a_16_anni_per_500_euro_di_hashish_le_minacce_la_trappola_e_la_confessione-15824476/",
+        "https://milano.repubblica.it/cronaca/2026/12/11/news/trappola_droga_coltellate_confessione_assassino_riccardo_argint-425786813/",
+        "https://www.ilmessaggero.it/italia/riccardo_argint_trappola_killer_david_gatti_spaccio_movente_cosa_sappiamo-9943588.html"
+      ]
+    },
+    {
+      "rank": 4,
       "title": "Sofia Stefani, ergastolo confermato per Gualandi: “Le volevo bene, non le avrei mai fatto del male”",
       "source_count": 6,
       "article_count": 6,
@@ -67,27 +89,28 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "'Sono stato io', confessa il ragazzo che ha ucciso Riccardo Argint",
-      "source_count": 5,
+      "rank": 5,
+      "title": "Tragedia a Pavia, neonato trovato morto vicino a stufa spenta: ipotesi decesso per freddo",
+      "source_count": 6,
       "article_count": 6,
       "source_domains": [
-        "milano.repubblica.it",
-        "ilmessaggero.it",
         "ansa.it",
+        "adnkronos.com",
+        "ilmessaggero.it",
+        "ilfattoquotidiano.it",
         "lastampa.it",
-        "ilsole24ore.com"
+        "agi.it"
       ],
       "links": [
-        "https://milano.repubblica.it/cronaca/2026/12/11/news/trappola_droga_coltellate_confessione_assassino_riccardo_argint-425786813/",
-        "https://www.ilmessaggero.it/italia/riccardo_argint_trappola_killer_david_gatti_spaccio_movente_cosa_sappiamo-9943588.html",
-        "https://www.ansa.it/sito/notizie/cronaca/2026/12/10/sedicenne-ucciso-a-milano-confessa-un-21enne-sono-stato-io_053f489b-2e05-4d17-a01c-ef813dec05a8.html",
-        "https://milano.repubblica.it/cronaca/2026/12/10/news/omicidio_riccardo_argint_indagini_ragazzi_in_caserma-425785560/",
-        "https://www.lastampa.it/cronaca/2026/12/10/news/riccardo_argint_svolta_nelle_indagini_sull_omicidio_del_16enne_sotto_accusa_due_giovani-15823756/"
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/11/neonato-muore-in-casa-lipotesi-che-sia-stato-il-freddo_7b105602-3041-47d0-8e7f-3ce1ddbf4a30.html",
+        "https://www.adnkronos.com/cronaca/pavia-neonato-morto-freddo_6ub3rtrU9XNtM0plzu4vrK",
+        "https://www.ilmessaggero.it/italia/neonato_morto_freddo_pavia_bastida_pancarana_mamma-9944910.html",
+        "https://www.ilfattoquotidiano.it/2026/12/11/neonato-morto-bastida-pavia-ipotermia-notizie/8599328/",
+        "https://www.lastampa.it/cronaca/2026/12/11/news/pavia_neonato_due_mesi_morto_freddo_stufa_pellet-15824666/"
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "Milan, facile 3-0 al Sunderland. Gli ottavi diretti sono ancora possibili",
       "source_count": 5,
       "article_count": 5,
@@ -107,36 +130,18 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "In Senato Meloni tira in ballo via D’Amelio e Mafia-Appalti e attacca M5s e Scarpinato: “Non avete autorevolezza morale”. Opposizioni in rivolta. L’ex pm: “Sciacquatevi la bocca, fascisti”",
-      "source_count": 4,
-      "article_count": 6,
-      "source_domains": [
-        "ilmessaggero.it",
-        "ansa.it",
-        "ilfattoquotidiano.it",
-        "lastampa.it"
-      ],
-      "links": [
-        "https://www.ilmessaggero.it/politica/meloni_scarpinato_scontro_mafia_stragi_m5s_cosa_e_successo-9943618.html",
-        "https://www.ansa.it/sito/notizie/politica/2026/12/09/meloni-alla-camera-per-le-comunicazioni-in-vista-del-consiglio-ue_c4f53b19-972b-4d18-b3c6-c647e6e36c63.html",
-        "https://www.ilfattoquotidiano.it/2026/12/10/scarpinato-meloni-stragi-92-notizie/8599016/",
-        "https://www.lastampa.it/politica/2026/12/10/video/scarpinato_replica_meloni_senato_stragi_fascisti_sciacquatevi_bocca-15824308/",
-        "https://www.ilfattoquotidiano.it/2026/12/10/pirondini-m5s-a-meloni-ha-attaccato-un-simbolo-dellantimafia-si-chiama-squadrismo-lei-e-una-fascista/8598990/"
-      ]
-    },
-    {
       "rank": 7,
-      "title": "Juve, tutto facile: 5-1 al Beer Sheva e ottavi in tasca. Doppiette di Ekhator e Kolo Muani",
+      "title": "Juventus, cinque gol all’Hapoel e ottavi a un passo: Ekhator e Kolo Muani lanciano un segnale a Spalletti",
       "source_count": 4,
-      "article_count": 4,
+      "article_count": 5,
       "source_domains": [
+        "lastampa.it",
         "adnkronos.com",
         "repubblica.it",
-        "ilmessaggero.it",
-        "lastampa.it"
+        "ilmessaggero.it"
       ],
       "links": [
+        "https://www.lastampa.it/sport/2026/12/11/news/juventus_hapoel_pagelle_kolo_muani_ekhator-15824727/",
         "https://www.adnkronos.com/sport/spalletti-juventus-europa-league_6U6fitxo7vRbSLFms843ic",
         "https://www.repubblica.it/sport/calcio/coppe/2026/12/10/news/hapoel_beer_sheva_juventus_gol_ekhator_kolo_muani-425786677/",
         "https://www.ilmessaggero.it/sport/schede/juventus_hapoel_beer_sheva_pagelle_ekhator_kolo_muani_europa_league-9943468.html",
@@ -145,50 +150,56 @@
     },
     {
       "rank": 8,
-      "title": "Ucraina, dopo la minaccia di Fi passa il sostegno a Kiev nel 2027. Decisivo l’intervento di Meloni",
-      "source_count": 3,
-      "article_count": 3,
+      "title": "La sfida di Conte al campo largo: “Basta con le armi a Zelensky”. Schlein: “Da noi sforzo unitario”",
+      "source_count": 4,
+      "article_count": 4,
       "source_domains": [
         "lastampa.it",
-        "repubblica.it",
-        "ilsole24ore.com"
-      ],
-      "links": [
-        "https://www.lastampa.it/politica/2026/12/10/news/ucraina_centrodestra_risoluzione_cambiata_ira_tajani_salvini-15823574/",
-        "https://www.repubblica.it/politica/2026/12/10/news/ucraina_risoluzione_destra_consiglio_europeo_lega_fi_fdi-425784608/",
-        "https://www.ilsole24ore.com/art/sul-prestito-all-ucraina-non-passa-tentativo-lega-eliminare-sostegno-finanziario-2027-AJFIm7hC"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "La sfida di Conte al campo largo: “Basta con le armi a Zelensky”. Schlein: “Da noi sforzo unitario”",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
         "repubblica.it",
         "adnkronos.com",
         "ilmessaggero.it"
       ],
       "links": [
+        "https://www.lastampa.it/politica/2026/12/11/news/basta_armi_avvisate_zelensky_conte_mette_la_pietra_tombale_all_accordo_con_il_pd_sull_ucraina-15824433/",
         "https://www.repubblica.it/politica/2026/12/11/news/conte_campo_largo_armi_ucraina-425786793/",
         "https://www.adnkronos.com/politica/ucraina-armi-opposizioni-meloni_7rPCVYy0VWNj4Ihav34iRS",
         "https://www.ilmessaggero.it/politica/conte_meloni_schlein_aiuti_ucraina_scontro_senato-9943619.html"
       ]
     },
     {
-      "rank": 10,
-      "title": "Meloni incassa rinvio su bilancio Ue e conferma sostegno all'Ucraina, bagarre con M5S al Senato su Scarpinato",
-      "source_count": 3,
-      "article_count": 3,
+      "rank": 9,
+      "title": "Euro digitale, dal caffè alla spesa, ecco come funzionerà",
+      "source_count": 4,
+      "article_count": 4,
       "source_domains": [
-        "adnkronos.com",
+        "ilfattoquotidiano.it",
+        "laverita.info",
         "ilmanifesto.it",
-        "repubblica.it"
+        "ansa.it"
       ],
       "links": [
-        "https://www.adnkronos.com/politica/meloni-ucraina-camere-m5s-bagarre_44d2BX3d3R2VobK6gyvYvW",
-        "https://ilmanifesto.it/meloni-boccia-il-bilancio-europeo-e-gli-aiuti-a-kiev",
-        "https://www.repubblica.it/politica/2026/12/10/news/meloni_fondi_kiev_bagarre_5s-425786848/"
+        "https://www.ilfattoquotidiano.it/2026/12/11/euro-digitale-pagamenti-offline-consumatori-notizie/8598766/",
+        "https://www.laverita.info/i-nostri-soldi/euro-digitale-ue",
+        "https://ilmanifesto.it/loccasione-persa-delleuro-digitale",
+        "https://www.ansa.it/sito/notizie/economia/2026/12/10/euro-digitale-dal-caffe-alla-spesa-ecco-come-funzionera_d9ceb783-933a-4fef-9649-37e85e8a33f2.html"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Vaticano, svolta sulla famiglia: «Le convivenze non sono più una contestazione del matrimonio»",
+      "source_count": 4,
+      "article_count": 4,
+      "source_domains": [
+        "laverita.info",
+        "ilfattoquotidiano.it",
+        "ansa.it",
+        "ilsole24ore.com"
+      ],
+      "links": [
+        "https://www.laverita.info/chiesa-e-fede/chiesa-tucho-cardinale",
+        "https://www.ilfattoquotidiano.it/2026/12/10/vaticano-svolta-convivenza-matrimonio-chiesa-notizie/8599009/",
+        "https://www.ansa.it/vaticano/notizie/2026/12/10/svolta-del-vaticano-su-convivenze-la-forma-piu-comune-di-famiglia_27d78c23-40ee-4598-af91-b1fc066c68ab.html",
+        "https://www.ilsole24ore.com/art/vaticano-svolta-famiglia-le-convivenze-non-sono-piu-contestazione-matrimonio-AJjduLiC"
       ]
     }
   ]
