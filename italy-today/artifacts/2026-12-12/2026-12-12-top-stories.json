@@ -1,74 +1,37 @@
 {
   "date": "2026-12-12",
-  "generated_at": "Sat 12 Dec 09:28",
+  "generated_at": "Sat 12 Dec 21:59",
   "stories": [
     {
       "rank": 1,
-      "title": "Manovra, arriva lo sconto al superbollo. Risparmi per Suv e auto potenti",
-      "source_count": 5,
-      "article_count": 5,
+      "title": "Serbia, serie di esplosioni in una fabbrica vicino Belgrado: almeno 700 feriti. \"Ci sono dei morti\"",
+      "source_count": 7,
+      "article_count": 10,
       "source_domains": [
-        "adnkronos.com",
-        "ilmanifesto.it",
+        "ansa.it",
+        "ilfattoquotidiano.it",
+        "laverita.info",
+        "repubblica.it",
         "ilmessaggero.it",
-        "lastampa.it",
-        "ilsole24ore.com"
+        "adnkronos.com",
+        "lastampa.it"
       ],
       "links": [
-        "https://www.adnkronos.com/economia/manovra-ipotesi-sconto-superbollo-aggiornamento_43Iprsf2wbEFRrrZEaKCQQ",
-        "https://ilmanifesto.it/manovra-salvini-la-spunta-torna-il-favore-sul-bollo-ai-suv",
-        "https://www.ilmessaggero.it/economia/esenzione_superbollo_suv_cosa_cambia_manovra_2027-9945774.html",
-        "https://www.lastampa.it/economia/2026/12/11/news/dall_imu_precompilata_al_taglio_del_super_bollo_ecco_le_modifiche_alla_manovra-15825337/",
-        "https://www.ilsole24ore.com/art/legge-bilancio-arriva-sconto-superbollo-risparmi-fino-300-euro-AJ3D7GjC"
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/12/esplode-una-fabbrica-di-ordigni-in-serbia-11-morti-e-oltre-1.600-feriti.-lazienda_8b231526-bc40-408b-a584-187187755992.html",
+        "https://www.ilfattoquotidiano.it/2026/12/12/la-fabbrica-di-esplosivi-saltata-in-aria-tra-incidente-e-sabotaggio-le-ombre-sulla-serbia-che-vende-armi-a-tutti/8601062/",
+        "https://www.laverita.info/mondo/esplosione-fabbrica-armi-serbia",
+        "https://www.repubblica.it/esteri/2026/12/12/news/serbia_incendio_fabbrica_prva_iskra_precedenti_baric-425790421/",
+        "https://www.ilmessaggero.it/mondo/serbia_esplosione_case_spazzate_via_come_terremoto-9946738.html"
       ]
     },
     {
       "rank": 2,
-      "title": "Serbia, serie di esplosioni in una fabbrica vicino Belgrado: almeno 700 feriti. \"Ci sono dei morti\"",
-      "source_count": 5,
-      "article_count": 5,
-      "source_domains": [
-        "ansa.it",
-        "ilfattoquotidiano.it",
-        "repubblica.it",
-        "adnkronos.com",
-        "lastampa.it"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/mondo/2026/12/12/esplosioni-in-una-fabbrica-a-belgrado-600-i-feriti-si-temono-morti_8b231526-bc40-408b-a584-187187755992.html",
-        "https://www.ilfattoquotidiano.it/2026/12/12/esplosione-baric-serbia-fabbrica-esplosivi-vittime-feriti-video/8600568/",
-        "https://www.repubblica.it/esteri/2026/12/12/news/serbia_esplosione_fabbrica_baric_vittime-425790049/",
-        "https://www.adnkronos.com/internazionale/esteri/serbia-esplosione-fabbrica-baric-belgrado_7E9SnwwxP6rZqXA382QzDm",
-        "https://www.lastampa.it/esteri/2026/12/12/news/serbia_serie_di_esplosioni_in_uno_stabilimento_chimico_vicino_a_belgrado_circa_300_i_feriti-15825741/"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Quindicenne accoltella il compagno e una prof: “Seguiva siti violenti”",
-      "source_count": 5,
-      "article_count": 5,
-      "source_domains": [
-        "laverita.info",
-        "repubblica.it",
-        "ilmessaggero.it",
-        "ansa.it",
-        "lastampa.it"
-      ],
-      "links": [
-        "https://www.laverita.info/inchieste/pesaro-accoltellanento-studente",
-        "https://www.repubblica.it/cronaca/2026/12/12/news/accoltellamento_urbania_compagno_ebrei_hitler-425789572/",
-        "https://www.ilmessaggero.it/italia/urbania_accoltella_compagno_scuola_mamma_aggressore_cosa_ha_detto-9945785.html",
-        "https://www.ansa.it/sito/notizie/cronaca/2026/12/11/studente-accoltella-un-compagno-di-scuola-e-ferisce-linsegnante-_72431098-d274-42fe-b43c-07f5f7791bf8.html",
-        "https://www.lastampa.it/cronaca/2026/12/11/news/urbania_studente_accoltella_compagno_ferisce_insegnante-15825206/"
-      ]
-    },
-    {
-      "rank": 4,
       "title": "Bisseck perde il controllo della Lamborghini e si schianta contro un palo: portato in ospedale a Milano, non è grave",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 6,
+      "article_count": 6,
       "source_domains": [
         "adnkronos.com",
+        "milano.repubblica.it",
         "ansa.it",
         "ilfattoquotidiano.it",
         "ilmessaggero.it",
@@ -76,114 +39,161 @@
       ],
       "links": [
         "https://www.adnkronos.com/cronaca/incidente-auto-bisseck-lamborghini_1vNIge34oaaE9C4YMHDhHT",
+        "https://milano.repubblica.it/cronaca/2026/12/12/news/incidente_bisseck_milano_giocatore_inter_contro_palo_lamborghini-425790140/",
         "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/incidente-dauto-a-milano-per-il-calciatore-dellinter-bisseck-non-e-grave_d9e93490-9420-4603-89b8-4a317cffc9c2.html",
         "https://www.ilfattoquotidiano.it/2026/12/12/incidente-bisseck-inter-milano-lamborghini-come-sta-condizioni/8600580/",
-        "https://www.ilmessaggero.it/sport/calcio/bisseck_incidente_lamborghini_milano_alcol_test_come_sta-9946594.html",
-        "https://www.lastampa.it/cronaca/2026/12/12/news/yann_aurel_bisseck_incidente_auto-15825777/"
+        "https://www.ilmessaggero.it/sport/calcio/bisseck_incidente_lamborghini_milano_alcol_test_come_sta-9946594.html"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Ventenne muore accoltellato nel Cuneese durante una rissa. L'omicidio nel centro di Bra nella notte",
+      "source_count": 5,
+      "article_count": 6,
+      "source_domains": [
+        "ansa.it",
+        "torino.repubblica.it",
+        "ilmessaggero.it",
+        "ilfattoquotidiano.it",
+        "lastampa.it"
+      ],
+      "links": [
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/ventenne-muore-accoltellato-nel-cuneese-durante-una-rissa_0b8dac22-c030-4b7a-aee2-7ca5f4606017.html",
+        "https://torino.repubblica.it/cronaca/2026/12/12/news/ventenne_muore_accoltellato_nel_cuneese_l_omicidio_nel_centro_di_bra_nella_notte-425790161/",
+        "https://www.ilmessaggero.it/italia/omicidio_bra_accoltellato_chi_e-9946639.html",
+        "https://www.ilfattoquotidiano.it/2026/12/12/accoltellamento-bra-ventenne-morto-notizie/8600594/",
+        "https://www.ansa.it/sito/notizie/flash/2026/12/12/-ventenne-muore-accoltellato-nel-cuneese-durante-una-rissa-_2e2d6a5e-0ec2-434c-9161-9eef4f9aa365.html"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "G20, ipotesi bilaterale Italia-Usa. Nodo Lavrov a Miami",
+      "source_count": 4,
+      "article_count": 6,
+      "source_domains": [
+        "ansa.it",
+        "repubblica.it",
+        "adnkronos.com",
+        "lastampa.it"
+      ],
+      "links": [
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/12/al-g20-bilaterale-per-ricucire-trump-vedra-meloni_96e9a842-5eca-40c8-ba25-a1c0ed29165d.html",
+        "https://www.repubblica.it/esteri/2026/12/12/news/g20_niente_invito_per_zelensky_trump_vada_a_mosca_a_trattare_con_putin-425791349/",
+        "https://www.adnkronos.com/internazionale/esteri/g20-miami-trump-meloni-bilaterale_4sv6biOPTjVVsuxCwhZA2w",
+        "https://www.lastampa.it/esteri/2026/12/12/news/i_punti_del_g20_di_miami_trump_parleremo_di_economia_bilaterale_con_erdogan_e_cena_solo_con_xi-15826217/",
+        "https://www.lastampa.it/esteri/2026/12/12/news/g20_miami_usa_italia_green_deal_zelensky-15825659/"
       ]
     },
     {
       "rank": 5,
-      "title": "Putin sente Trump, 'quattro giorni di tregua per le feste'. Ok di Zelensky",
+      "title": "Riccardo Argint, fermato per concorso in omicidio Gennaro Tufano: è l’amico di David Gatti",
       "source_count": 4,
-      "article_count": 4,
+      "article_count": 6,
       "source_domains": [
         "ansa.it",
-        "repubblica.it",
+        "ilfattoquotidiano.it",
         "lastampa.it",
-        "ilmessaggero.it"
+        "milano.repubblica.it"
       ],
       "links": [
-        "https://www.ansa.it/sito/notizie/mondo/2026/12/11/putin-sente-trump-quattro-giorni-di-tregua-per-le-feste.-ok-di-zelensky_0678f67b-52cb-4db5-8a82-a2377561b23e.html",
-        "https://www.repubblica.it/esteri/2026/12/12/news/telefonata_trump_putin_tregua_feste_scambio_prigionieri-425789516/",
-        "https://www.lastampa.it/esteri/2026/12/12/diretta/guerra_ucraina_russia_trump_putin_zelensky_tregua-15825699/",
-        "https://www.ilmessaggero.it/mondo/ucraina_russia_guerra_tregua_trump-9945756.html"
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/lomicidio-del-16enne-riccardo-argint-fermato-anche-il-secondo-ragazzo_bf4e574f-8b2d-4389-95bb-9d95a0663fb6.html",
+        "https://www.ilfattoquotidiano.it/2026/12/12/omicidio-argint-fermato-il-secondo-ragazzo-per-concorso-in-omicidio-e-rapina/8601007/",
+        "https://www.lastampa.it/cronaca/2026/12/12/news/omicidio_del_sedicenne_riccado_argint_dopo_gatti_finisce_in_carcere_anche_gennaro_tufano-15826150/",
+        "https://milano.repubblica.it/cronaca/2026/12/12/news/riccardo_argint_fermato_gennaro_tufano_concorso_omicidio-425790848/",
+        "https://www.lastampa.it/cronaca/2026/12/12/news/ragazzo_ucciso_s_indaga_sull_amico_dell_omicida-15825656/"
       ]
     },
     {
       "rank": 6,
-      "title": "Riccardo Argint temeva di essere ucciso, 'era già stato minacciato'",
-      "source_count": 4,
-      "article_count": 4,
+      "title": "Addio a Cino Ricci, il volto italiano della vela",
+      "source_count": 5,
+      "article_count": 5,
       "source_domains": [
-        "lastampa.it",
-        "milano.repubblica.it",
-        "ilmessaggero.it",
-        "ansa.it"
+        "ansa.it",
+        "adnkronos.com",
+        "ilfattoquotidiano.it",
+        "repubblica.it",
+        "lastampa.it"
       ],
       "links": [
-        "https://www.lastampa.it/cronaca/2026/12/12/news/ragazzo_ucciso_s_indaga_sull_amico_dell_omicida-15825656/",
-        "https://milano.repubblica.it/cronaca/2026/12/12/news/riccardo_argint_complice_omicidio_david_gatti_indagini-425789477/",
-        "https://www.ilmessaggero.it/italia/riccardo_argint_ucciso_david_gatti_minacce_milano-9945765.html",
-        "https://www.ansa.it/sito/notizie/cronaca/2026/12/11/16enne-ucciso-a-milano-pm-chiedono-la-custodia-in-carcere-per-gatti_26df228c-1631-4c55-932d-446292a1061d.html"
+        "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/12/morto-a-92-anni-cino-ricci-lo-skipper-di-azzurra_d9b4166e-6914-4b5d-a0a6-bfcae68f2e7b.html",
+        "https://www.adnkronos.com/sport/morto-cino-ricci-azzurra-92-anni_2xK0BQtOjoT7i2NnrZ8PBy",
+        "https://www.ilfattoquotidiano.it/2026/12/12/morto-cino-ricci-aveva-92-anni-simbolo-vela-italiana-messaggio-chat-azzurra-ragazzi-il-babbo-non-ce-piu/8600999/",
+        "https://www.repubblica.it/sport/vela/2026/12/12/news/cino_ricci_morto_mito_vela_skipper_azzurra_92_anni-425790854/",
+        "https://www.lastampa.it/mare/2026/12/12/news/addio_a_cino_ricci_il_volto_italiano_della_vela-15826056/"
       ]
     },
     {
       "rank": 7,
-      "title": "De Martino show, ecco i big in gara a Sanremo: Ghali, Lauro, Salmo e il ritorno dei Jalisse",
+      "title": "Sparatoria in moschea a Milwaukee, identificato il killer 19enne: è autore di un manifesto neonazista",
       "source_count": 4,
-      "article_count": 4,
+      "article_count": 5,
       "source_domains": [
         "ansa.it",
-        "ilmessaggero.it",
-        "repubblica.it",
-        "lastampa.it"
+        "ilfattoquotidiano.it",
+        "adnkronos.com",
+        "ilmessaggero.it"
       ],
       "links": [
-        "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/12/ghali-lauro-salmo-annalisa-berte-tra-i-big-di-sanremo.-tornano-i-jalisse_95acc344-dcb0-449c-855a-9414631282f3.html",
-        "https://www.ilmessaggero.it/televisione/sanremo_27_cantanti_chi_sono_canzoni_de_martino_date-9945812.html",
-        "https://www.repubblica.it/spettacoli/dossier/festival-di-sanremo/2026/12/12/news/de_martino_sanremo_big_gara_tv_ariston-425789761/",
-        "https://www.lastampa.it/spettacoli/2026/12/11/news/sanremo_stefano_de_martino_big_in_gara-15825543/"
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/12/massima-allerta-negli-usa-dopo-gli-spari-nella-moschea-di-milwaukee_c46d8c86-d841-4d66-8d49-b3b59099f707.html",
+        "https://www.ilfattoquotidiano.it/2026/12/12/sparatoria-milwaukee-moschea-kaiden-fitterer-chi-era-notizie/8600952/",
+        "https://www.adnkronos.com/internazionale/esteri/sparatoria-moschea-milwaukee-chi-e-il-killer_1YhIVbXZABaygywkOiLGWU",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/12/morto-lassalitore-della-moschea-di-milwaukee-una-svastica-sui-suoi-abiti_c46d8c86-d841-4d66-8d49-b3b59099f707.html",
+        "https://www.ilmessaggero.it/mondo/kaiden_fitterer_sparatoria_moschea_milwaukee_manifesto_suprematista_bianco_chi_era_eta-9946488.html"
       ]
     },
     {
       "rank": 8,
-      "title": "Omicidio nel Cuneese, ventenne muore accoltellato durante una rissa a Bra",
+      "title": "Joshua batte Fury, ma il derby infinito si spegne nei fischi: la \"Battaglia d'Inghilterra\" delude (e scoppia la polemica)",
       "source_count": 4,
       "article_count": 4,
       "source_domains": [
-        "ilmessaggero.it",
-        "ilfattoquotidiano.it",
-        "ansa.it",
-        "lastampa.it"
-      ],
-      "links": [
-        "https://www.ilmessaggero.it/italia/omicidio_bra_accoltellato_chi_e-9946639.html",
-        "https://www.ilfattoquotidiano.it/2026/12/12/accoltellamento-bra-ventenne-morto-notizie/8600594/",
-        "https://www.ansa.it/sito/notizie/flash/2026/12/12/-ventenne-muore-accoltellato-nel-cuneese-durante-una-rissa-_2e2d6a5e-0ec2-434c-9161-9eef4f9aa365.html",
-        "https://www.lastampa.it/cuneo/2026/12/12/news/bra_omicidio_coltellate_per_strada-15825762/"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Joshua batte Fury, ma il derby infinito si spegne nei fischi: la \"Battaglia d'Inghilterra\" delude (e scoppia la polemica)",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
         "ilfattoquotidiano.it",
         "ilmessaggero.it",
-        "repubblica.it"
+        "repubblica.it",
+        "news.google.com"
       ],
       "links": [
         "https://www.ilfattoquotidiano.it/2026/12/12/joshua-fury-boxe-cardiff-notizie/8600593/",
         "https://www.ilmessaggero.it/sport/altrisport/joshua_fury_pugilato_chi_ha_vinto_polemica_fischi-9946569.html",
-        "https://www.repubblica.it/sport/vari/2026/12/12/news/joshua_fury_risultato-425789815/"
+        "https://www.repubblica.it/sport/vari/2026/12/12/news/joshua_fury_risultato-425789815/",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWEtidjVINk5zUHVET0haaFN2YlBteDdXNGJ3c2FqcHJGMS12bWYxYi0xMkRlSlh1Y1NCSjV4ZXdBX01fQnQ0SzQ0TElhb3lVbER2czYwSk81ODhhU1dGZmZfSFExclU4MVJBYWFiaklpamNsWnU3ZndQMFVpdzVBV3R2LXo3Rjg?oc=5"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Centrosinistra, scoglio armi a Kiev: rottura al tavolo. Primarie in bilico",
+      "source_count": 4,
+      "article_count": 4,
+      "source_domains": [
+        "ilmessaggero.it",
+        "adnkronos.com",
+        "lastampa.it",
+        "repubblica.it"
+      ],
+      "links": [
+        "https://www.ilmessaggero.it/politica/centrosinistra_primarie_salta_tavolo_schlein_conte_kiev_cosa_succede_ora-9947311.html",
+        "https://www.adnkronos.com/politica/centrosinistra-conte-ucraina-alleati_6FYubulLlZbUVq9tZVXP7K",
+        "https://www.lastampa.it/politica/2026/12/12/news/kiev_schlein_vuole_trattare_a_oltranza_ma_primarie_anche_senza_accordo-15825574/",
+        "https://www.repubblica.it/politica/2026/12/12/news/ucraina_alleati_a_conte_no_primarie_senza_intesa-425789426/"
       ]
     },
     {
       "rank": 10,
-      "title": "Lazio-Roma, derby capitale con vista scudetto",
+      "title": "Telefonata Trump-Putin: “Tregua per le feste e scambio di prigionieri”",
       "source_count": 3,
-      "article_count": 3,
+      "article_count": 5,
       "source_domains": [
-        "ilfattoquotidiano.it",
+        "ansa.it",
         "repubblica.it",
-        "ilmessaggero.it"
+        "lastampa.it"
       ],
       "links": [
-        "https://www.ilfattoquotidiano.it/2026/12/12/roma-lazio-derby-primo-posto-in-palio-emergenza-gasperini-gattuso-idee-chiare/8600292/",
-        "https://www.repubblica.it/sport/calcio/serie-a/2026/12/12/news/lazio_roma_derby_capitale_scudetto-425789046/",
-        "https://www.ilmessaggero.it/sport/schede/lazio_roma_dove_vederla_gratis_dazn_come_fare_formazioni_derby_orario_serie_a_classifica-9945526.html"
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/12/trump-duro-con-zelensky-devi-andare-a-mosca-a-negoziare-con-putin_84f991ca-0502-4559-b3ba-ab3b829f2d19.html",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/11/putin-sente-trump-quattro-giorni-di-tregua-per-le-feste.-ok-di-zelensky_0678f67b-52cb-4db5-8a82-a2377561b23e.html",
+        "https://www.repubblica.it/esteri/2026/12/12/news/trump_armi_zelensky_fbi_putin-425789481/",
+        "https://www.repubblica.it/esteri/2026/12/12/news/telefonata_trump_putin_tregua_feste_scambio_prigionieri-425789516/",
+        "https://www.lastampa.it/esteri/2026/12/12/diretta/guerra_ucraina_russia_trump_putin_zelensky_tregua-15825699/"
       ]
     }
   ]
