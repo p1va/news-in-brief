@@ -1,103 +1,40 @@
 {
   "date": "2026-12-16",
-  "generated_at": "Wed 16 Dec 08:35",
+  "generated_at": "Wed 16 Dec 17:01",
   "stories": [
     {
       "rank": 1,
-      "title": "Trump scarica Zelensky: 'Non vuole l'accordo, deve dimettersi'",
-      "source_count": 7,
-      "article_count": 9,
+      "title": "Caso Garlasco, oggi a Pavia l'interrogatorio dell'ex generale del Ris Luciano Garofano",
+      "source_count": 6,
+      "article_count": 6,
       "source_domains": [
-        "ilfattoquotidiano.it",
-        "ansa.it",
-        "adnkronos.com",
         "ilmessaggero.it",
-        "lastampa.it",
-        "repubblica.it",
+        "adnkronos.com",
+        "milano.repubblica.it",
+        "laverita.info",
+        "ilfattoquotidiano.it",
         "news.google.com"
       ],
       "links": [
-        "https://www.ilfattoquotidiano.it/2026/12/16/g20-trump-zelensky-dimissioni-notizie/8604075/",
-        "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/16/prime-pagine-putin-divide-il-g20-per-trump-lostacolo-alla-pace_8d729b97-6139-4897-9026-d592b55b6cfb.html",
-        "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-trump-putin-zelensky-ultime-notizie_7LIgTsixHCJJSPrvimhjhO",
-        "https://www.ansa.it/sito/notizie/mondo/2026/12/16/trump-scarica-zelensky-non-vuole-laccordo-deve-dimettersi-_e4938f85-80bc-4843-9f91-d9fda72e50ca.html",
-        "https://www.ilmessaggero.it/politica/g20_duello_frecciata_trump_a_zelensky-9953625.html"
+        "https://www.ilmessaggero.it/persone/garlasco_francesco_avato_alberto_stasi_procura_chi_e-9954944.html",
+        "https://www.adnkronos.com/cronaca/caso-garlasco-news-oggi-16-dicembre-2026_3p4AQ4NR1gyJytsljP1I1h",
+        "https://milano.repubblica.it/cronaca/2026/12/16/news/garlasco_poggi_no_revisione_stasi-425798333/",
+        "https://www.laverita.info/inchieste/garlasco-dna-unghie-chiara-poggi-indagato-perito-de-stefano",
+        "https://www.ilfattoquotidiano.it/2026/12/15/garlasco-il-genetista-de-stefano-indagato-a-milano-per-falso-in-perizia/8603681/"
       ]
     },
     {
       "rank": 2,
-      "title": "Garlasco, indagato il perito De Stefano: esaminò il Dna sulle unghie di Chiara Poggi",
-      "source_count": 7,
-      "article_count": 8,
-      "source_domains": [
-        "adnkronos.com",
-        "milano.repubblica.it",
-        "laverita.info",
-        "ilfattoquotidiano.it",
-        "ilmessaggero.it",
-        "lastampa.it",
-        "news.google.com"
-      ],
-      "links": [
-        "https://www.adnkronos.com/cronaca/caso-garlasco-news-oggi-16-dicembre-2026_3p4AQ4NR1gyJytsljP1I1h",
-        "https://milano.repubblica.it/cronaca/2026/12/16/news/garlasco_poggi_no_revisione_stasi-425798333/",
-        "https://www.laverita.info/inchieste/garlasco-dna-unghie-chiara-poggi-indagato-perito-de-stefano",
-        "https://www.ilfattoquotidiano.it/2026/12/15/garlasco-il-genetista-de-stefano-indagato-a-milano-per-falso-in-perizia/8603681/",
-        "https://www.ilmessaggero.it/italia/garlasco_francesco_de_stefano_indagato_perito_dna_unghie_chiara_poggi_cosa_ha_fatto-9953287.html"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Violenta rapina in villa a Milano, la banda in fuga: sequestrati con un figlio e picchiati",
-      "source_count": 5,
-      "article_count": 8,
-      "source_domains": [
-        "laverita.info",
-        "milano.repubblica.it",
-        "ansa.it",
-        "lastampa.it",
-        "ilmessaggero.it"
-      ],
-      "links": [
-        "https://www.laverita.info/cronaca/rapina-villa-san-siro-milano",
-        "https://milano.repubblica.it/cronaca/2026/12/16/news/maria_sole_barbieri_andrea_ruscica_rapina_villa_milano-425798225/",
-        "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/coppia-di-imprenditori-sequestrata-e-rapinata-in-casa-a-milano_06a3a83a-797e-47d2-819a-0cbeb8dfc5c8.html",
-        "https://milano.repubblica.it/cronaca/2026/12/15/news/maria_sole_barbieri_andrea_ruscica_chi_sono_coppia_rapina_in_villa_milano-425797606/",
-        "https://www.lastampa.it/cronaca/2026/12/15/news/rapina_milano_chi_sono_andrea_ruscica_maria_sole_barbieri-15828464/"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Stragi del 1992, mafia e appalti tra i moventi. «Ex pm hanno ostacolato la verità»",
+      "title": "Deliveroo, l’Inps chiede 700 milioni alla società: non avrebbe mai versato i contributi ai fattorini",
       "source_count": 6,
       "article_count": 6,
       "source_domains": [
-        "laverita.info",
-        "ilmanifesto.it",
-        "ansa.it",
-        "ilfattoquotidiano.it",
-        "repubblica.it",
-        "ilsole24ore.com"
-      ],
-      "links": [
-        "https://www.laverita.info/inchieste/via-damelio-relazione-antimafia",
-        "https://ilmanifesto.it/le-verita-contraddittorie-di-colosimo-su-via-damelio",
-        "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/scontro-in-antimafia-sulle-stragi.-m5s-la-commissione-e-morta_fb9e8d87-f5ce-4d7f-a83b-b01159cefa8c.html",
-        "https://www.ilfattoquotidiano.it/2026/12/15/strage-via-damelio-bozza-colosimo-mafia-appalti-notizie/8603706/",
-        "https://www.repubblica.it/politica/2026/12/15/news/antimafia_colosimo_bozza_relazione_via_d_amelio_opposizioni-425797325/"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Deliveroo, l’Inps chiede 700 milioni alla società: non avrebbe mai versato i contributi ai fattorini",
-      "source_count": 5,
-      "article_count": 5,
-      "source_domains": [
         "ilmessaggero.it",
         "ansa.it",
         "ilfattoquotidiano.it",
         "lastampa.it",
-        "ilsole24ore.com"
+        "ilsole24ore.com",
+        "agi.it"
       ],
       "links": [
         "https://www.ilmessaggero.it/economia/news/deliveroo_inps_700_milioni_contributi_fattorini-9954833.html",
@@ -108,26 +45,105 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "G20, Meloni: “Io avrei invitato Zelensky. Convincerò Salvini sul dl aiuti”. E pungola l’opposizione",
+      "rank": 3,
+      "title": "Centrosinistra e nodo Ucraina, nuovo contatto tra Schlein e Conte: stallo sulle primarie",
       "source_count": 4,
-      "article_count": 5,
+      "article_count": 7,
       "source_domains": [
+        "ansa.it",
+        "repubblica.it",
         "adnkronos.com",
+        "ilmanifesto.it"
+      ],
+      "links": [
+        "https://www.ansa.it/sito/notizie/politica/2026/12/16/schlein-bene-che-conte-confermi-il-sostegno-a-kiev-nel-programma_21545cb7-ddcb-43fb-b112-ecea223771d8.html",
+        "https://www.repubblica.it/politica/2026/12/16/news/schlein_centrosinistra_conte_sostegno_kiev-425799535/",
+        "https://www.adnkronos.com/politica/schlein-conte-pd-m5s-ucraina-programma_2QhfSUw1NPMcFfqGclnInJ",
+        "https://www.repubblica.it/politica/2026/12/16/news/primarie_compromesso_conte_schlein_sostegno_kiev-425798541/",
+        "https://ilmanifesto.it/la-trappola-di-conte-primarie-sulle-armi-a-kiev-o-terzo-nome"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Trump scarica Zelensky: 'Non vuole l'accordo, deve dimettersi'",
+      "source_count": 5,
+      "article_count": 6,
+      "source_domains": [
+        "ilfattoquotidiano.it",
+        "adnkronos.com",
+        "ansa.it",
+        "ilmessaggero.it",
+        "lastampa.it"
+      ],
+      "links": [
+        "https://www.ilfattoquotidiano.it/2026/12/16/g20-trump-zelensky-dimissioni-notizie/8604075/",
+        "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-trump-putin-zelensky-ultime-notizie_7LIgTsixHCJJSPrvimhjhO",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/16/trump-scarica-zelensky-non-vuole-laccordo-deve-dimettersi-_e4938f85-80bc-4843-9f91-d9fda72e50ca.html",
+        "https://www.ilmessaggero.it/politica/g20_duello_frecciata_trump_a_zelensky-9953625.html",
+        "https://www.adnkronos.com/internazionale/esteri/ucraina-trump-contro-zelensky-guerra_5TkF90C3T5b0Er0YKFzxIz"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Salvini spacca la maggioranza: «Chiederò di non inviare più armi all’Ucraina»",
+      "source_count": 5,
+      "article_count": 6,
+      "source_domains": [
+        "ansa.it",
+        "ilmessaggero.it",
         "lastampa.it",
         "repubblica.it",
         "ilsole24ore.com"
       ],
       "links": [
-        "https://www.adnkronos.com/politica/meloni-chiude-g20-ucraina-putin-lavrov_3r9OHGIhUkYSDnIFsUmYmP",
-        "https://www.lastampa.it/esteri/2026/12/15/news/meloni_sconfessa_trump_e_putin_a_non_ballare_il_tango_della_pace_e_avrei_invitato_zelensky-15828912/",
-        "https://www.repubblica.it/politica/2026/12/15/news/g20_meloni_zelensky_salvini_dl_aiuti_opposizione-425798083/",
-        "https://www.lastampa.it/esteri/2026/12/15/video/g20_miami_meloni_putin_trump_ucraina_dazi-15828346/",
-        "https://www.ilsole24ore.com/art/meloni-al-g20-avrei-invitato-zelensky-ai-si-moratoria-alcuni-settori-come-difesa-AJrguCnC"
+        "https://www.ansa.it/sito/notizie/politica/2026/12/16/salvini-chiedero-di-non-inviare-piu-armi-allucraina_574cf5d3-1c19-4f65-95fc-b271d50c5aa4.html",
+        "https://www.ilmessaggero.it/politica/salvini_armi_kiev_meloni_conte_schlein-9954916.html",
+        "https://www.lastampa.it/politica/2026/12/16/news/crosetto_arma_cyber_attacchi_hacker_salvini_stop_armi_ucraina-15829264/",
+        "https://www.repubblica.it/politica/2026/12/16/news/programma_centrodestra_ucraina_lega_salvini_armi-425799290/",
+        "https://www.ansa.it/sito/notizie/flash/2026/12/16/-salvini-chiedero-di-non-inviare-piu-armi-allucraina-_8eb439b3-068a-49de-b293-7c2d6645829a.html"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Stragi del 1992, mafia e appalti tra i moventi. «Ex pm hanno ostacolato la verità»",
+      "source_count": 5,
+      "article_count": 5,
+      "source_domains": [
+        "laverita.info",
+        "ilmanifesto.it",
+        "ansa.it",
+        "ilfattoquotidiano.it",
+        "ilsole24ore.com"
+      ],
+      "links": [
+        "https://www.laverita.info/inchieste/via-damelio-relazione-antimafia",
+        "https://ilmanifesto.it/le-verita-contraddittorie-di-colosimo-su-via-damelio",
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/scontro-in-antimafia-sulle-stragi.-m5s-la-commissione-e-morta_fb9e8d87-f5ce-4d7f-a83b-b01159cefa8c.html",
+        "https://www.ilfattoquotidiano.it/2026/12/15/strage-via-damelio-bozza-colosimo-mafia-appalti-notizie/8603706/",
+        "https://www.ilsole24ore.com/art/stragi-1992-mafia-e-appalti-i-moventi-ex-pm-hanno-ostacolato-verita-AJ63gfnC"
       ]
     },
     {
       "rank": 7,
+      "title": "Manovra, il governo riscrive i pacchetti banche, pensioni, imprese e sanità: le novità degli emendamenti",
+      "source_count": 4,
+      "article_count": 5,
+      "source_domains": [
+        "adnkronos.com",
+        "ilmessaggero.it",
+        "repubblica.it",
+        "ilsole24ore.com"
+      ],
+      "links": [
+        "https://www.adnkronos.com/economia/manovra-emendamenti-governo-pensioni-banche-tfr_3kFJB0R4pupvetMxp9A3H1",
+        "https://www.ilmessaggero.it/economia/news/manovra_cosa_cambia_piu_risorse_sanita_ires_banche-9953583.html",
+        "https://www.repubblica.it/economia/2026/12/15/news/manovra_tagli_scuola_banche_sanita-425798505/",
+        "https://www.ilsole24ore.com/art/manovra-le-imprese-arrivano-proroga-dell-iperammortamento-e-bonus-aggregazioni-AJn4JCnC",
+        "https://www.ilsole24ore.com/art/banche-e-assicurazioni-salta-stretta-ires-e-deducibilita-irap-AJ1JyNnC"
+      ]
+    },
+    {
+      "rank": 8,
       "title": "Ragusa, 28enne uccisa a coltellate: fermato l’ex compagno",
       "source_count": 4,
       "article_count": 5,
@@ -146,57 +162,40 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "Manovra, il governo riscrive i pacchetti banche, pensioni, imprese e sanità: le novità degli emendamenti",
-      "source_count": 4,
-      "article_count": 4,
-      "source_domains": [
-        "adnkronos.com",
-        "ilmessaggero.it",
-        "repubblica.it",
-        "ilsole24ore.com"
-      ],
-      "links": [
-        "https://www.adnkronos.com/economia/manovra-emendamenti-governo-pensioni-banche-tfr_3kFJB0R4pupvetMxp9A3H1",
-        "https://www.ilmessaggero.it/economia/news/manovra_cosa_cambia_piu_risorse_sanita_ires_banche-9953583.html",
-        "https://www.repubblica.it/economia/2026/12/15/news/manovra_tagli_scuola_banche_sanita-425798505/",
-        "https://www.ilsole24ore.com/art/manovra-le-imprese-arrivano-proroga-dell-iperammortamento-e-bonus-aggregazioni-AJn4JCnC"
-      ]
-    },
-    {
       "rank": 9,
-      "title": "Cimici nell’ufficio di Malagò in Figc: la Procura di Roma indaga per intercettazioni illecite",
+      "title": "Maria Sole Barbieri: “Il video della rapina l’ho postato per esorcizzare, è fondamentale reagire”",
       "source_count": 4,
-      "article_count": 4,
+      "article_count": 5,
       "source_domains": [
-        "roma.repubblica.it",
-        "ilmessaggero.it",
+        "ilfattoquotidiano.it",
+        "milano.repubblica.it",
         "lastampa.it",
-        "ilsole24ore.com"
+        "ilmessaggero.it"
       ],
       "links": [
-        "https://roma.repubblica.it/cronaca/2026/12/16/news/malago_microspie_figc_cimici_ufficio_tramezzo_intercettazioni_illecite_indagine-425798186/",
-        "https://www.ilmessaggero.it/sport/calcio/cimici_malago_figc_intercettazioni_illecite_inchiesta_procura_roma-9952815.html",
-        "https://www.lastampa.it/sport/2026/12/15/news/figc_cimici_ufficio_malago_indagine_procura_roma-15828264/",
-        "https://www.ilsole24ore.com/art/microspie-nell-ufficio-malago-procura-roma-indaga-intercettazione-illecita-AJ7DgkmC"
+        "https://www.ilfattoquotidiano.it/2026/12/16/ho-una-costola-rotta-fatico-a-respirare-a-stare-in-piedi-e-a-camminare-le-mie-risate-non-sono-gioia-e-una-forma-di-black-humor-cosi-maria-sole-barbieri/8604659/",
+        "https://milano.repubblica.it/cronaca/2026/12/16/news/maria_sole_barbieri_rapina_casa_paramilitari_contanti_risposta-425799379/",
+        "https://www.lastampa.it/cronaca/2026/12/16/news/maria_sole_barbieri_rapina_milano_instagram_polemica-15829083/",
+        "https://www.ilmessaggero.it/persone/maria_sole_barbieri_eta_rapina_milano_chi_e_marito_andrea_ruscica_patrimonio_casa_dove_vive-9954732.html",
+        "https://milano.repubblica.it/cronaca/2026/12/15/news/maria_sole_barbieri_ruscica_rapina_milano_intervista-425798001/"
       ]
     },
     {
       "rank": 10,
-      "title": "Centrosinistra e nodo Ucraina, nuovo contatto tra Schlein e Conte: stallo sulle primarie",
-      "source_count": 3,
-      "article_count": 5,
+      "title": "G20, Meloni: “Io avrei invitato Zelensky. Convincerò Salvini sul dl aiuti”. E pungola l’opposizione",
+      "source_count": 4,
+      "article_count": 4,
       "source_domains": [
         "adnkronos.com",
+        "lastampa.it",
         "repubblica.it",
-        "ilmanifesto.it"
+        "ilsole24ore.com"
       ],
       "links": [
-        "https://www.adnkronos.com/politica/schlein-conte-pd-m5s-ucraina-programma_2QhfSUw1NPMcFfqGclnInJ",
-        "https://www.repubblica.it/politica/2026/12/16/news/primarie_compromesso_conte_schlein_sostegno_kiev-425798541/",
-        "https://ilmanifesto.it/la-trappola-di-conte-primarie-sulle-armi-a-kiev-o-terzo-nome",
-        "https://www.adnkronos.com/politica/conte-ucraina-m5s-russia-putin_2IbJKen0tBAdxv4DtXdWYL",
-        "https://www.adnkronos.com/politica/conte-schlein-ucraina-pd-m5s-news-15-dicembre_1nfpP751fyxjzoJfDg6GSr"
+        "https://www.adnkronos.com/politica/meloni-chiude-g20-ucraina-putin-lavrov_3r9OHGIhUkYSDnIFsUmYmP",
+        "https://www.lastampa.it/esteri/2026/12/15/news/meloni_sconfessa_trump_e_putin_a_non_ballare_il_tango_della_pace_e_avrei_invitato_zelensky-15828912/",
+        "https://www.repubblica.it/politica/2026/12/15/news/g20_meloni_zelensky_salvini_dl_aiuti_opposizione-425798083/",
+        "https://www.ilsole24ore.com/art/meloni-al-g20-avrei-invitato-zelensky-ai-si-moratoria-alcuni-settori-come-difesa-AJrguCnC"
       ]
     }
   ]
