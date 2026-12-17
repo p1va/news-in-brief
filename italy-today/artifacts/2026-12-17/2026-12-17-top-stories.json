@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated_at": "Thu 17 Dec 22:05",
+  "generated_at": "Thu 17 Dec 22:50",
   "stories": [
     {
       "rank": 1,
@@ -28,7 +28,7 @@
       "rank": 2,
       "title": "La BCE ha aumentato i tassi d’interesse per la terza volta in un anno",
       "source_count": 6,
-      "article_count": 6,
+      "article_count": 7,
       "source_domains": [
         "ansa.it",
         "laverita.info",
@@ -42,7 +42,7 @@
         "https://www.laverita.info/economia/tassi-bce-lagarde-imprese",
         "https://www.ilmessaggero.it/economia/schede/mutui_tassi_interesse_piu_alti_cosa_cambia_bce_fisso_variabile-9957532.html",
         "https://www.repubblica.it/economia/2026/12/17/news/bce_alza_tassi_mutuo_fed_inflazione_pil-425803497/",
-        "https://www.lastampa.it/economia/2026/12/17/news/bce_rialzo_tassi_mutui_2027_aumento_rate-15830385/"
+        "https://www.lastampa.it/economia/2026/12/17/news/bce_stretta_tassi_lagarde_inflazione_euro-15830415/"
       ]
     },
     {
@@ -108,25 +108,6 @@
     },
     {
       "rank": 6,
-      "title": "Aliscafo contro gli scogli a Ponza, quattro feriti",
-      "source_count": 4,
-      "article_count": 5,
-      "source_domains": [
-        "ansa.it",
-        "ilmessaggero.it",
-        "roma.repubblica.it",
-        "news.google.com"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/aliscafo-contro-gli-scogli-a-ponza.-rocca-in-arrivo-sommozzatori-e-un-elicottero_5ff413e7-ec0e-4331-a25d-befdbfd02568.html",
-        "https://www.ilmessaggero.it/latina/ponza_aliscafo_incidente_cosa_e_successo_perche_e_successo_scoglio_rosso_feriti_indagine-9957287.html",
-        "https://roma.repubblica.it/cronaca/2026/12/17/news/aliscafo_affondato_a_ponza_velocita_test_droga_alcol_equipaggio-425802285/",
-        "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/aliscafo-contro-gli-scogli-a-ponza-quattro-feriti_8e0c5419-fea4-49a2-bcf8-4044595c43b1.html",
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lQzBHX25Rd3VlNzlneWV4N0lQZm9RTVJHM2hjd1ZKbFAzcTF1UlktNE1aaE5UWV9DU0F4ekJhTVgtV25FOUtlOWFpMHZjZUlOVHNzNTBJZWlhTXBnMHJCeVpKLXNtcE1fWHc?oc=5"
-      ]
-    },
-    {
-      "rank": 7,
       "title": "Federica Sciarelli, nuova avventura tv con un progetto originale per Sky e Tv8",
       "source_count": 4,
       "article_count": 4,
@@ -141,6 +122,24 @@
         "https://www.ilfattoquotidiano.it/2026/12/17/federica-sciarelli-dopo-chi-lha-visto-torna-sul-campo-nel-2027-senza-di-me-su-tv8-e-sky-un-viaggio-nei-casi-che-hanno-segnato-litalia/8605717/",
         "https://www.repubblica.it/spettacoli/tv-radio/2026/12/17/news/sciarelli_a_tv_8_nuovo_programma_senza_di_me-425803017/",
         "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSFZ5amlMem93SmE3OWVHZ3FySzU1c09qX3ZLLWFkeTlDZnJSYUI2RmdZMHhLXzI3LTYxNEl4MzZYRndENUJBVWhONVBnSllRTDVCWUk0bFFySGRWMEJDLXc5NVJKSlp4QjZFMmI3TmVCbFkzTE44dU1ZRUQ0el81V2tB?oc=5"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "È affondato l’aliscafo che ha urtato uno scoglio a Ponza",
+      "source_count": 4,
+      "article_count": 4,
+      "source_domains": [
+        "ansa.it",
+        "ilmessaggero.it",
+        "roma.repubblica.it",
+        "news.google.com"
+      ],
+      "links": [
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/aliscafo-contro-gli-scogli-a-ponza.-rocca-in-arrivo-sommozzatori-e-un-elicottero_5ff413e7-ec0e-4331-a25d-befdbfd02568.html",
+        "https://www.ilmessaggero.it/latina/ponza_aliscafo_incidente_cosa_e_successo_perche_e_successo_scoglio_rosso_feriti_indagine-9957287.html",
+        "https://roma.repubblica.it/cronaca/2026/12/17/news/aliscafo_affondato_a_ponza_velocita_test_droga_alcol_equipaggio-425802285/",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lQzBHX25Rd3VlNzlneWV4N0lQZm9RTVJHM2hjd1ZKbFAzcTF1UlktNE1aaE5UWV9DU0F4ekJhTVgtV25FOUtlOWFpMHZjZUlOVHNzNTBJZWlhTXBnMHJCeVpKLXNtcE1fWHc?oc=5"
       ]
     },
     {
@@ -163,23 +162,6 @@
     },
     {
       "rank": 9,
-      "title": "\"Allegri out\", tifosi del Napoli chiedono l'esonero dopo l'eliminazione in Coppa Italia",
-      "source_count": 3,
-      "article_count": 4,
-      "source_domains": [
-        "repubblica.it",
-        "adnkronos.com",
-        "news.google.com"
-      ],
-      "links": [
-        "https://www.repubblica.it/sport/calcio/serie-a/napoli/2026/12/17/news/risse_sconfitte_de_laurentiis_dimissioni_allegri_esonero-425802404/",
-        "https://www.adnkronos.com/sport/napoli-allegri-parole-fiorentina-coppa-italia_5lvrjJA1GIKik8aFIc3UWw",
-        "https://www.adnkronos.com/sport/allegri-out-tifosi-napoli-esonero-eliminazione-coppa-italia_2qFI3OIlnpqUlPKCggQ6Da",
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOTNScEdxNllfLVdycW95ZnRaNzJ0a05BaGhUVWRmNlktcDhUQU1nbUhGYXpKdmgzSDl0WVo0cVE1WklVQnJuMlpBZW5TcGNnd2Y5NHpFT1ByOG94LVo4TDVqNEhzRk1GaG8yTVpvbS1QNGJ3NG40STc1akNydm1mcHhtaVRudS04?oc=5"
-      ]
-    },
-    {
-      "rank": 10,
       "title": "Sci: Paris vince la discesa della Val Gardena, Casse terzo",
       "source_count": 3,
       "article_count": 4,
@@ -193,6 +175,22 @@
         "https://www.ansa.it/sito/notizie/flash/2026/12/17/-sci-paris-vince-la-discesa-della-val-gardena-casse-terzo-_315c0b3c-b187-44f8-b419-a589e1971fa3.html",
         "https://www.repubblica.it/sport/sci/2026/12/17/news/paris_vince_discesa_val_gardena_battuto_odermatt_terzo_casse-425803209/",
         "https://www.lastampa.it/sport/2026/12/17/news/sci_val_gardena_dominik_paris_vince_odermatt_casse-15830380/"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Meteo, verso Natale con neve e temporali: in arrivo \"treno\" di perturbazioni nel weekend, le previsioni",
+      "source_count": 3,
+      "article_count": 3,
+      "source_domains": [
+        "ilmessaggero.it",
+        "adnkronos.com",
+        "ilsole24ore.com"
+      ],
+      "links": [
+        "https://www.ilmessaggero.it/schede/meteo_natale_pioggia_freddo_neve_previsioni-9957889.html",
+        "https://www.adnkronos.com/cronaca/previsioni-meteo-weekend-neve-temporali_4npPYRhzuVrdiRvW0kgT7C",
+        "https://www.ilsole24ore.com/art/meteo-arrivo-perturbazione-tutto-fine-settimana-AJSejkoC"
       ]
     }
   ]
