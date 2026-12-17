@@ -1,12 +1,12 @@
 {
   "date": "2026-12-17",
-  "generated_at": "Thu 17 Dec 12:48",
+  "generated_at": "Thu 17 Dec 18:25",
   "stories": [
     {
       "rank": 1,
       "title": "Aliscafo contro gli scogli a Ponza, quattro feriti",
-      "source_count": 7,
-      "article_count": 11,
+      "source_count": 8,
+      "article_count": 12,
       "source_domains": [
         "ansa.it",
         "lastampa.it",
@@ -14,7 +14,8 @@
         "roma.repubblica.it",
         "ilfattoquotidiano.it",
         "adnkronos.com",
-        "ilsole24ore.com"
+        "ilsole24ore.com",
+        "news.google.com"
       ],
       "links": [
         "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/aliscafo-contro-gli-scogli-a-ponza.-rocca-in-arrivo-sommozzatori-e-un-elicottero_5ff413e7-ec0e-4331-a25d-befdbfd02568.html",
@@ -26,6 +27,27 @@
     },
     {
       "rank": 2,
+      "title": "Epstein, Trump mette il veto alla legge sulla pubblicazione di nuovi file",
+      "source_count": 6,
+      "article_count": 8,
+      "source_domains": [
+        "repubblica.it",
+        "lastampa.it",
+        "ilfattoquotidiano.it",
+        "laverita.info",
+        "ansa.it",
+        "ilmessaggero.it"
+      ],
+      "links": [
+        "https://www.repubblica.it/esteri/2026/12/17/news/trump_voto_camera_caso_epstein_repubblicani-425804502/",
+        "https://www.lastampa.it/esteri/2026/12/17/video/epstein_files_la_camera_sfida_trump_415_voti_contro_il_veto_alla_legge_sulla_trasparenza-15830728/",
+        "https://www.ilfattoquotidiano.it/2026/12/17/epstein-files-camera-usa-veto-trump-notizie/8606117/",
+        "https://www.laverita.info/mondo/trump-veto-epstein-files-congresso",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/17/trump-pone-il-veto-alla-legge-per-la-trasparenza-nel-caso-epstein._2878a64e-2c82-47b7-b238-f0e139e645ca.html"
+      ]
+    },
+    {
+      "rank": 3,
       "title": "Napoli fuori dalla Coppa Italia, la Fiorentina passa ai rigori. Rissa tra McTominay e Viery nel finale",
       "source_count": 5,
       "article_count": 8,
@@ -45,101 +67,100 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "Epstein, Trump mette il veto alla legge sulla pubblicazione di nuovi file",
-      "source_count": 5,
-      "article_count": 5,
-      "source_domains": [
-        "laverita.info",
-        "ansa.it",
-        "ilmessaggero.it",
-        "lastampa.it",
-        "repubblica.it"
-      ],
-      "links": [
-        "https://www.laverita.info/mondo/trump-veto-epstein-files-congresso",
-        "https://www.ansa.it/sito/notizie/mondo/2026/12/17/trump-pone-il-veto-alla-legge-per-la-trasparenza-nel-caso-epstein._2878a64e-2c82-47b7-b238-f0e139e645ca.html",
-        "https://www.ilmessaggero.it/persone/epstein_trump_veto_pubblicazione_nuovi_file_cosa_e_successo-9957084.html",
-        "https://www.lastampa.it/esteri/2026/12/17/news/epstein_files_arriva_il_veto_di_trump_stop_in_extremis_alla_pubblicazione_di_milioni_di_carte-15830102/",
-        "https://www.repubblica.it/esteri/2026/12/17/news/epstein_trump_veto_legge_pubblicazione_nuovi_file-425801892/"
-      ]
-    },
-    {
       "rank": 4,
-      "title": "Garlasco, l’ex generale Garofano ai pm di Pavia: “Abbiamo sempre lavorato con onestà”",
-      "source_count": 4,
-      "article_count": 5,
+      "title": "TikTok, multa di 1,9 miliardi di euro. Commissione Ue: “Come una slot machine, crea dipendenza”",
+      "source_count": 5,
+      "article_count": 6,
       "source_domains": [
-        "milano.repubblica.it",
-        "ansa.it",
         "laverita.info",
-        "ilfattoquotidiano.it"
+        "lastampa.it",
+        "ilfattoquotidiano.it",
+        "ansa.it",
+        "ilmessaggero.it"
       ],
       "links": [
-        "https://milano.repubblica.it/cronaca/2026/12/16/news/garlasco_generale_garofano_pm_sentito_procura_pavia_lavorato_onesta-425801593/",
-        "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/garlasco-garofano-in-procura-io-e-miei-collaboratori-abbiamo-sempre-lavorato-onestamente_36ee7255-4d01-489d-a8fc-778506923b8a.html",
-        "https://www.laverita.info/video/cronaca-video/garlasco-garofano-attacca-giornalisti",
-        "https://www.laverita.info/cronaca/garlasco-garofano-procura-niente-interrogatorio",
-        "https://www.ilfattoquotidiano.it/2026/12/16/non-ce-ancora-unimputazione-provvisoria-salta-linterrogatorio-di-garofano-a-pavia-per-il-caso-garlasco-lex-generale-io-e-i-miei-collaboratori-sempre-onesti/8605026/"
+        "https://www.laverita.info/cronaca/tiktok-multa-ue-scroll-infinito-dipendenza",
+        "https://www.lastampa.it/rubriche/il-capitale/2026/12/17/news/l_intelligenza_perduta-15830563/",
+        "https://www.ilfattoquotidiano.it/2026/12/17/tiktok-multa-miliardi-ue-notizie/8605713/",
+        "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/17/maximulta-ue-da-19-miliardi-a-tik-tok-la-piattaforma-fa-ricorso-decisione-politica_889b1460-2ce4-47e4-89dd-22fe631a7726.html",
+        "https://www.ilmessaggero.it/social/tiktok_multa_ue_1_9_miliardi_perche-9957397.html"
       ]
     },
     {
       "rank": 5,
-      "title": "L’Idf colpisce una struttura Onu in Siria: morti 4 caschi blu, 12 feriti Video",
-      "source_count": 4,
+      "title": "Altra rapina a Milano, addetti di una gioielleria immobilizzati da una banda: bottino da un milione",
+      "source_count": 5,
       "article_count": 5,
       "source_domains": [
         "ansa.it",
-        "ilmanifesto.it",
-        "repubblica.it",
+        "laverita.info",
+        "milano.repubblica.it",
+        "ilmessaggero.it",
         "lastampa.it"
       ],
       "links": [
-        "https://www.ansa.it/sito/notizie/mondo/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_a47316b6-df4f-467b-8398-9fa66e69b50a.html",
-        "https://ilmanifesto.it/israele-spara-sulla-base-onu-uccisi-quattro-caschi-blu",
-        "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/lidf-colpisce-per-errore-una-struttura-onu-in-siria-morti-4-caschi_81a28ba2-9a0b-4b9b-bd78-1fe53f073fe7.html",
-        "https://www.repubblica.it/esteri/2026/12/16/news/israele_spari_su_missione_onu_siria_due_morti_quindici_feriti-425800522/",
-        "https://www.lastampa.it/esteri/2026/12/16/news/monte_hermon_israele_struttura_onu_due_morti-15829505/"
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/rapina-in-gioielleria-in-centro-a-milano-bottino-un-milione-di-euro_0f1299d8-5387-4fb5-b1e4-d20f9dbd5e47.html",
+        "https://www.laverita.info/video/cronaca-video/milano-rapina-gioielleria",
+        "https://milano.repubblica.it/cronaca/2026/12/17/news/rapina_gioielleria_milano_ostaggi_fuga_60_orologi_un_milione-425803479/",
+        "https://www.ilmessaggero.it/italia/rapina_gioielleria_milano_bottino_cosa_e_successo-9957517.html",
+        "https://www.lastampa.it/cronaca/2026/12/17/news/milano_rapina_gioielleria_centro_bottino_un_milione-15830442/"
       ]
     },
     {
       "rank": 6,
       "title": "Il M5S respinge la proposta di Avs, Conte: “Noi contro le armi a Kiev, è chiaro o no?”",
       "source_count": 3,
-      "article_count": 5,
+      "article_count": 6,
       "source_domains": [
         "ilmessaggero.it",
         "repubblica.it",
         "ansa.it"
       ],
       "links": [
+        "https://www.ilmessaggero.it/politica/campo_largo_armi_kiev_conte_schlein_avs_bonelli_cosa_succede-9957570.html",
         "https://www.ilmessaggero.it/politica/conte_respinge_proposta_avs_ucraina_cosa_ha_detto_cosa_succede_ora_campo_largo-9957483.html",
         "https://www.repubblica.it/politica/2026/12/17/news/armi_ucraina_m5s_conte_fratoianni_bonelli_avs-425803218/",
         "https://www.ansa.it/sito/notizie/politica/2026/12/17/il-pd-apre-alla-proposta-di-avs-sullucraina-doveroso-proteggere-i-civili_ce7841ce-bf14-49a6-8311-34c10346b08e.html",
-        "https://www.repubblica.it/politica/2026/12/17/news/fratoianni_avs_intervista_campo_largo_ucraina_aiuti-425801713/",
-        "https://www.ansa.it/sito/notizie/politica/2026/12/16/schlein-bene-che-conte-confermi-il-sostegno-a-kiev-nel-programma_21545cb7-ddcb-43fb-b112-ecea223771d8.html"
+        "https://www.repubblica.it/politica/2026/12/17/news/fratoianni_avs_intervista_campo_largo_ucraina_aiuti-425801713/"
       ]
     },
     {
       "rank": 7,
-      "title": "TikTok, multa di 1,9 miliardi di euro. Commissione Ue: “Come una slot machine, crea dipendenza”",
+      "title": "Federica Sciarelli, nuova avventura tv con un progetto originale per Sky e Tv8",
       "source_count": 4,
       "article_count": 4,
       "source_domains": [
-        "ilfattoquotidiano.it",
         "ansa.it",
-        "ilmessaggero.it",
-        "lastampa.it"
+        "ilfattoquotidiano.it",
+        "repubblica.it",
+        "news.google.com"
       ],
       "links": [
-        "https://www.ilfattoquotidiano.it/2026/12/17/tiktok-multa-miliardi-ue-notizie/8605713/",
-        "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/17/maximulta-ue-da-19-miliardi-a-tik-tok-la-piattaforma-fa-ricorso-decisione-politica_889b1460-2ce4-47e4-89dd-22fe631a7726.html",
-        "https://www.ilmessaggero.it/social/tiktok_multa_ue_1_9_miliardi_perche-9957397.html",
-        "https://www.lastampa.it/tech/2026/12/17/news/tiktok_multa_di_19_miliardi_di_euro_commissione_ue_favoriscono_i_meccanismi_della_dipendenza-15830326/"
+        "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/17/federica-sciarelli-nuova-avventura-tv-con-un-progetto-originale-per-sky-e-tv8_54ae17a7-0dd1-4c3a-9e4d-5d76f1733616.html",
+        "https://www.ilfattoquotidiano.it/2026/12/17/federica-sciarelli-dopo-chi-lha-visto-torna-sul-campo-nel-2027-senza-di-me-su-tv8-e-sky-un-viaggio-nei-casi-che-hanno-segnato-litalia/8605717/",
+        "https://www.repubblica.it/spettacoli/tv-radio/2026/12/17/news/sciarelli_a_tv_8_nuovo_programma_senza_di_me-425803017/",
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSFZ5amlMem93SmE3OWVHZ3FySzU1c09qX3ZLLWFkeTlDZnJSYUI2RmdZMHhLXzI3LTYxNEl4MzZYRndENUJBVWhONVBnSllRTDVCWUk0bFFySGRWMEJDLXc5NVJKSlp4QjZFMmI3TmVCbFkzTE44dU1ZRUQ0el81V2tB?oc=5"
       ]
     },
     {
       "rank": 8,
+      "title": "Garlasco, l’ex generale Garofano ai pm di Pavia: “Abbiamo sempre lavorato con onestà”",
+      "source_count": 3,
+      "article_count": 4,
+      "source_domains": [
+        "milano.repubblica.it",
+        "ansa.it",
+        "laverita.info"
+      ],
+      "links": [
+        "https://milano.repubblica.it/cronaca/2026/12/16/news/garlasco_generale_garofano_pm_sentito_procura_pavia_lavorato_onesta-425801593/",
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/garlasco-garofano-in-procura-io-e-miei-collaboratori-abbiamo-sempre-lavorato-onestamente_36ee7255-4d01-489d-a8fc-778506923b8a.html",
+        "https://www.laverita.info/video/cronaca-video/garlasco-garofano-attacca-giornalisti",
+        "https://www.laverita.info/cronaca/garlasco-garofano-procura-niente-interrogatorio"
+      ]
+    },
+    {
+      "rank": 9,
       "title": "\"Allegri out\", tifosi del Napoli chiedono l'esonero dopo l'eliminazione in Coppa Italia",
       "source_count": 3,
       "article_count": 4,
@@ -156,35 +177,20 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "Manovra: condono, affitti e bonus ristrutturazioni, ecco tutte le novità sulla casa",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
-        "lastampa.it",
-        "ilmanifesto.it",
-        "ilsole24ore.com"
-      ],
-      "links": [
-        "https://www.lastampa.it/economia/2026/12/17/news/manovra_condono_affitti_e_bonus_ristrutturazioni_ecco_tutte_le_novita_sulla_casa-15829887/",
-        "https://ilmanifesto.it/condono-edilizio-una-pratica-contro-il-territorio",
-        "https://www.ilsole24ore.com/art/condono-lavoro-sanatoria-campania-si-apre-nuovo-fronte-vincoli-AJDXmKoC"
-      ]
-    },
-    {
       "rank": 10,
-      "title": "La scelta per l'ex Ilva è Arvedi, al via trattativa in esclusiva",
+      "title": "Sci: Paris vince la discesa della Val Gardena, Casse terzo",
       "source_count": 3,
-      "article_count": 3,
+      "article_count": 4,
       "source_domains": [
         "ansa.it",
-        "laverita.info",
-        "ilsole24ore.com"
+        "repubblica.it",
+        "lastampa.it"
       ],
       "links": [
-        "https://www.ansa.it/sito/notizie/politica/2026/12/16/urso-per-ex-ilva-trattativa-in-esclusiva-con-arvedi-progetto-solido_e533c933-3ad5-4a13-8f91-a8bcf799045b.html",
-        "https://www.laverita.info/governo/ex-ilva-arvedi-urso",
-        "https://www.ilsole24ore.com/art/ex-ilva-parte-negoziato-esclusiva-arvedi-AJlf4snC"
+        "https://www.ansa.it/sito/notizie/sport/sci/2026/12/17/sci-paris-vince-la-discesa-della-val-gardena-casse-terzo_ef64efd5-9c3d-4f9f-834f-a931d05cbbb7.html",
+        "https://www.ansa.it/sito/notizie/flash/2026/12/17/-sci-paris-vince-la-discesa-della-val-gardena-casse-terzo-_315c0b3c-b187-44f8-b419-a589e1971fa3.html",
+        "https://www.repubblica.it/sport/sci/2026/12/17/news/paris_vince_discesa_val_gardena_battuto_odermatt_terzo_casse-425803209/",
+        "https://www.lastampa.it/sport/2026/12/17/news/sci_val_gardena_dominik_paris_vince_odermatt_casse-15830380/"
       ]
     }
   ]
