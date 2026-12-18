@@ -1,30 +1,111 @@
 {
   "date": "2026-12-18",
-  "generated_at": "Fri 18 Dec 12:25",
+  "generated_at": "Fri 18 Dec 18:08",
   "stories": [
     {
       "rank": 1,
-      "title": "Schiaffo a Trump sui file Epstein, il Congresso si ribella e annulla il veto",
-      "source_count": 6,
-      "article_count": 7,
+      "title": "Condono, ritirato emendamento Vietri sulla sanatoria del 2003. Il dietrofront dopo le proteste delle opposizioni",
+      "source_count": 7,
+      "article_count": 9,
       "source_domains": [
-        "repubblica.it",
-        "lastampa.it",
         "ansa.it",
-        "ilmanifesto.it",
+        "adnkronos.com",
+        "ilfattoquotidiano.it",
         "ilmessaggero.it",
-        "news.google.com"
+        "lastampa.it",
+        "repubblica.it",
+        "ilsole24ore.com"
       ],
       "links": [
-        "https://www.repubblica.it/esteri/2026/12/18/news/caso_epstein_trump_cosa_succede_rischi-425806613/",
-        "https://www.lastampa.it/esteri/2026/12/18/news/trump_epstein_files_pubblicazione_ricorsi_congresso-15831527/",
-        "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/epstein-via-libera-anche-al-senato-il-congresso-supera-il-veto-di-trump_2878a64e-2c82-47b7-b238-f0e139e645ca.html",
-        "https://www.repubblica.it/esteri/2026/12/18/news/congresso_cancella_veto_epstein_rivolta_contro_trump_legge_archivi-425805363/",
-        "https://ilmanifesto.it/i-parlamentari-gop-rinnegano-trump-si-allepstein-act"
+        "https://www.ansa.it/sito/notizie/politica/2026/12/18/manovra-ritirato-lemendamento-sul-condono-del-2003_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
+        "https://www.adnkronos.com/economia/manovra-tensioni-condono-proteste-opposizione-oggi_61YdCksI9moK9gBG7HpzRa",
+        "https://www.ilfattoquotidiano.it/2026/12/18/condono-politica-edilizio-opposizioni-manovra-berlusconi-ostruzionismo-notizie/8607233/",
+        "https://www.ilfattoquotidiano.it/2026/12/18/condono-edilizio-2003-berlusconi-sanatoria-riapertura-termini-notizie/8607087/",
+        "https://www.ilmessaggero.it/economia/news/condono_sanatoria_2003_ultime_notizie_cosa_cambia-9959665.html"
       ]
     },
     {
       "rank": 2,
+      "title": "Gommone con migranti a bordo contro la scogliera a Lampedusa, almeno 14 morti",
+      "source_count": 5,
+      "article_count": 7,
+      "source_domains": [
+        "ansa.it",
+        "ilmessaggero.it",
+        "palermo.repubblica.it",
+        "lastampa.it",
+        "ilsole24ore.com"
+      ],
+      "links": [
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-con-migranti-a-bordo-contro-la-scogliera-a-lampedusa-almeno-15-morti_96342136-aa0e-4895-a866-eb2905301958.html",
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-con-migranti-a-bordo-contro-la-scogliera-a-lampedusa-almeno-14-morti_96342136-aa0e-4895-a866-eb2905301958.html",
+        "https://www.ilmessaggero.it/italia/naufragio_gommone_migranti_lampedusa_morti_sogliera-9959342.html",
+        "https://palermo.repubblica.it/cronaca/2026/12/18/news/gommone_di_migranti_contro_una_scogliera_a_lampedusa_morti_in_4-425805822/",
+        "https://www.lastampa.it/cronaca/2026/12/18/news/lampedusa_gommone_migranti_scogliera_quattro_morti-15831376/"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "«Guarda dove ci siamo infilati per 5.000 euro». Intercettato Soldani, ex legale di Sempio: ha gettato il cellulare prima delle perquisizioni",
+      "source_count": 5,
+      "article_count": 6,
+      "source_domains": [
+        "laverita.info",
+        "ansa.it",
+        "ilfattoquotidiano.it",
+        "ilmessaggero.it",
+        "lastampa.it"
+      ],
+      "links": [
+        "https://www.laverita.info/cronaca/garlasco-soldani-telefono-distrutto-intercettazioni",
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/lavvocato-di-sempio-ha-gettato-il-cellulare-prima-di-essere-perquisito_775569b3-4100-4fa4-956f-9628f0489e3d.html",
+        "https://www.ilfattoquotidiano.it/2026/12/18/caso-garlasco-soldani-cellulare-perquisizione-notizie/8606885/",
+        "https://www.ilmessaggero.it/persone/garlasco_federico_soldani_cellulare_buttato_avvocato_sempio_chi_e_indagato-9959403.html",
+        "https://www.ilmessaggero.it/persone/garlasco_news_federico_soldani_simone_grassi_avvocati_sempio_intercettazioni_5_mila_euro_cellulare_buttato_chi_sono_indagato-9959403.html"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Milleproroghe: carta d’identità cartacea fino al 31 dicembre 2027, multe bloccate e assicurazioni Pa rinviate",
+      "source_count": 5,
+      "article_count": 5,
+      "source_domains": [
+        "ilfattoquotidiano.it",
+        "repubblica.it",
+        "ansa.it",
+        "ilmessaggero.it",
+        "ilsole24ore.com"
+      ],
+      "links": [
+        "https://www.ilfattoquotidiano.it/2026/12/18/milleproroghe-multe-scudo-penale-medici-notizie/8607190/",
+        "https://www.repubblica.it/economia/2026/12/18/news/carta_identita_cartacea_2027_multe_stop_aumenti_decreto_milleproroghe-425808061/",
+        "https://www.ansa.it/sito/notizie/politica/2026/12/18/bozza-decreto-milleproroghe-17-articoli-dal-pnrr-alla-carta-didentita-cartacea_ec910e5e-9088-4294-b6ef-8e41bf6fe642.html",
+        "https://www.ilmessaggero.it/italia/carta_identita_cartacea_proroga_scadenza_quando_milleproroghe-9959459.html",
+        "https://www.ilsole24ore.com/art/milleproroghe-carta-d-identita-cartacea-fino-31-dicembre-2027-multe-bloccate-e-assicurazioni-pa-rinviate-AJL7G6pC"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Schiaffo a Trump sui file Epstein, il Congresso si ribella e annulla il veto",
+      "source_count": 5,
+      "article_count": 5,
+      "source_domains": [
+        "lastampa.it",
+        "ansa.it",
+        "repubblica.it",
+        "ilmanifesto.it",
+        "ilmessaggero.it"
+      ],
+      "links": [
+        "https://www.lastampa.it/esteri/2026/12/18/news/trump_epstein_files_pubblicazione_ricorsi_congresso-15831527/",
+        "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/epstein-via-libera-anche-al-senato-il-congresso-supera-il-veto-di-trump_2878a64e-2c82-47b7-b238-f0e139e645ca.html",
+        "https://www.repubblica.it/esteri/2026/12/18/news/congresso_cancella_veto_epstein_rivolta_contro_trump_legge_archivi-425805363/",
+        "https://ilmanifesto.it/i-parlamentari-gop-rinnegano-trump-si-allepstein-act",
+        "https://www.ilmessaggero.it/mondo/epstein_trump_congresso_veto_ultime_notizie-9958045.html"
+      ]
+    },
+    {
+      "rank": 6,
       "title": "\"Devo ucciderti\", conosce ragazza online e le fa un agguato in università: arrestato 27enne a Milano",
       "source_count": 5,
       "article_count": 5,
@@ -44,25 +125,25 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "Gommone di migranti contro una scogliera a Lampedusa: 14 morti, è strage di donne e bambini",
+      "rank": 7,
+      "title": "Donna sbranata dal pitbull di famiglia nel cortile di casa muore dissanguata a Latina, aveva 50 anni",
       "source_count": 4,
       "article_count": 4,
       "source_domains": [
+        "ilfattoquotidiano.it",
         "ansa.it",
         "ilmessaggero.it",
-        "palermo.repubblica.it",
-        "lastampa.it"
+        "agi.it"
       ],
       "links": [
-        "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-con-migranti-a-bordo-contro-la-scogliera-a-lampedusa-almeno-14-morti_96342136-aa0e-4895-a866-eb2905301958.html",
-        "https://www.ilmessaggero.it/italia/naufragio_gommone_migranti_lampedusa_morti_sogliera-9959342.html",
-        "https://palermo.repubblica.it/cronaca/2026/12/18/news/gommone_di_migranti_contro_una_scogliera_a_lampedusa_morti_in_4-425805822/",
-        "https://www.lastampa.it/cronaca/2026/12/18/news/lampedusa_gommone_migranti_scogliera_quattro_morti-15831376/"
+        "https://www.ilfattoquotidiano.it/2026/12/18/aggressione-pitbull-donna-morta-latina-notizie/8607052/",
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/aggredita-dal-pitbull-di-famiglia-52enne-muore-a-latina_06d5701d-4888-42a7-9158-d552d5966733.html",
+        "https://www.ilmessaggero.it/latina/aggredita_pitbull_morta_chi_era_latina-9959515.html",
+        "https://www.agi.it/cronaca/news/2026-12-18/donna-uccisa-pitbull-latina-40497130/"
       ]
     },
     {
-      "rank": 4,
+      "rank": 8,
       "title": "Massiccio raid ucraino contro il viadotto di Kerch in Crimea, traffico sospeso",
       "source_count": 3,
       "article_count": 4,
@@ -79,23 +160,24 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "Milleproroghe: carta d’identità cartacea fino al 31 dicembre 2027, multe bloccate e assicurazioni Pa rinviate",
+      "rank": 9,
+      "title": "Stellantis dopo il minimo storico chiude in rialzo in Borsa, analisti cauti",
       "source_count": 3,
-      "article_count": 3,
+      "article_count": 4,
       "source_domains": [
         "ansa.it",
-        "ilmessaggero.it",
-        "ilsole24ore.com"
+        "ilmanifesto.it",
+        "news.google.com"
       ],
       "links": [
-        "https://www.ansa.it/sito/notizie/politica/2026/12/18/bozza-decreto-milleproroghe-17-articoli-dal-pnrr-alla-carta-didentita-cartacea_ec910e5e-9088-4294-b6ef-8e41bf6fe642.html",
-        "https://www.ilmessaggero.it/italia/carta_identita_cartacea_proroga_scadenza_quando_milleproroghe-9959459.html",
-        "https://www.ilsole24ore.com/art/milleproroghe-carta-d-identita-cartacea-fino-31-dicembre-2027-multe-bloccate-e-assicurazioni-pa-rinviate-AJL7G6pC"
+        "https://www.ansa.it/sito/notizie/economia/2026/12/18/stellantis-dopo-il-minimo-storico-chiude-in-rialzo-in-borsa-analisti-cauti_b4c7fb13-eca7-4928-8bf9-b155eae34056.html",
+        "https://www.ansa.it/sito/notizie/economia/2026/12/18/ripartono-le-vendite-in-borsa-su-stellantis-5-timori-sui-flussi-di-cassa_b4c7fb13-eca7-4928-8bf9-b155eae34056.html",
+        "https://ilmanifesto.it/crisi-stellantis-flop-del-piano-italia-i-sindacati-servono-nuovi-marchi-subito",
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RU1NqU2dyUWdLbTdQYTNia1M3MVNhS0gxS3o0czJvbnhCR0hjZ3hzSGp5YkVBbWZkaDlBcVFQZTFyRG1zVU9rLWpHUTg2VzhodHJBTFdSMXBYMU1iSHNLamZzRGQ0cEk?oc=5"
       ]
     },
     {
-      "rank": 6,
+      "rank": 10,
       "title": "Avs: 'Senza un accordo sul programma niente primarie'. Fonti Pd-M5s: 'Contatti continui Schlein-Conte per giungere a una sintesi'",
       "source_count": 3,
       "article_count": 3,
@@ -108,66 +190,6 @@
         "https://www.ilmessaggero.it/politica/primarie_campo_largo_conte_schlein_avs_programma-9959491.html",
         "https://www.ansa.it/sito/notizie/politica/2026/12/18/fonti-pd-m5s-contatti-continui-schlein-conte-per-giungere-a-una-sintesi_92a962ca-301d-4f67-b88c-e3ceaf730023.html",
         "https://www.repubblica.it/politica/2026/12/18/news/pd_m5s_schlein_conte_campo_largo_mediazione_avs-425806590/"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "«Guarda dove ci siamo infilati per 5.000 euro». Intercettato Soldani, ex legale di Sempio: ha gettato il cellulare prima delle perquisizioni",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
-        "ilfattoquotidiano.it",
-        "ilmessaggero.it",
-        "lastampa.it"
-      ],
-      "links": [
-        "https://www.ilfattoquotidiano.it/2026/12/18/caso-garlasco-soldani-cellulare-perquisizione-notizie/8606885/",
-        "https://www.ilmessaggero.it/persone/garlasco_federico_soldani_cellulare_buttato_avvocato_sempio_chi_e_indagato-9959403.html",
-        "https://www.lastampa.it/cronaca/2026/12/18/news/garlasco_avvocato_sempio_cellulare_perquisizione_intercettazione-15831581/"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "“Alberto Tomba ha donato oltre mezzo milione ai fratelli”: gli investimenti, le ville e il patrimonio del campione che compie 60 anni",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
-        "adnkronos.com",
-        "ilfattoquotidiano.it",
-        "ilmessaggero.it"
-      ],
-      "links": [
-        "https://www.adnkronos.com/sport/alberto-tomba-sci-donazione-fratelli_6Gd5YLhqu1YnOeIF6tzJFJ",
-        "https://www.ilfattoquotidiano.it/2026/12/18/alberto-tomba-eta-compleanno-donazione-fratelli-patrimonio-oggi/8606813/",
-        "https://www.ilmessaggero.it/persone/alberto_tomba_eta_fratelli_donazione_530mila_euro_patrimonio_immobiliare_dove_vive-9959319.html"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Warner Music Italy acquisisce la licenza di distribuzione del catalogo fisico di Celentano",
-      "source_count": 2,
-      "article_count": 2,
-      "source_domains": [
-        "ansa.it",
-        "ilsole24ore.com"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/18/warner-music-italy-acquisisce-licenza-distribuzione-del-catalogo-fisico-di-celentano_d8722f71-868b-4864-abb3-f9ceb782dc6d.html",
-        "https://www.ilsole24ore.com/art/warner-music-italy-acquisisce-distribuzione-catalogo-fisico-adriano-celentano-AJO0x8pC"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Reati in calo nei primi 10 mesi dell'anno, -6,3%",
-      "source_count": 2,
-      "article_count": 2,
-      "source_domains": [
-        "ilsole24ore.com",
-        "agi.it"
-      ],
-      "links": [
-        "https://www.ilsole24ore.com/art/sicurezza-viminale-rafforza-controlli-natale-piu-vigilanza-stazioni-aeroporti-e-luoghi-culto-AJDIHJpC",
-        "https://www.agi.it/cronaca/news/2026-12-18/calo-reati-dati-viminale-40474283/"
       ]
     }
   ]
