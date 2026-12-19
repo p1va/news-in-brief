@@ -1,31 +1,9 @@
 {
   "date": "2026-12-19",
-  "generated_at": "Sat 19 Dec 16:55",
+  "generated_at": "Sat 19 Dec 20:15",
   "stories": [
     {
       "rank": 1,
-      "title": "Strage di migranti a Lampedusa, riprese le ricerche dei dispersi: recuperati altri corpi, c'è anche un bimbo",
-      "source_count": 7,
-      "article_count": 10,
-      "source_domains": [
-        "ansa.it",
-        "ilfattoquotidiano.it",
-        "adnkronos.com",
-        "palermo.repubblica.it",
-        "lastampa.it",
-        "ilmanifesto.it",
-        "ilsole24ore.com"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/notte-di-sbarchi-a-lampedusa-arrivati-sullisola-133-migranti_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
-        "https://www.ilfattoquotidiano.it/2026/12/19/strage-lampedusa-cadaveri-bambina-donna-17-morti-notizie/8607701/",
-        "https://www.adnkronos.com/cronaca/lampedusa-strage-migranti-news-oggi_6lAdQwxTRhNvg5zr0pJnGn",
-        "https://palermo.repubblica.it/cronaca/2026/12/19/news/lampedusa_trovati_i_corpi_di_una_donna_e_un_bambino_sale_a_17_morti_il_bilancio_del_naufragio-425809639/",
-        "https://www.lastampa.it/cronaca/2026/12/19/news/lampedusa_altra_notte_di_sbarchi_soccorsi_quattro_gommoni_negli_hotspot_oltre_400_migranti-15832211/"
-      ]
-    },
-    {
-      "rank": 2,
       "title": "Tragedia nel Torinese, auto si ribalta alla rotonda, morti tre ragazzi tra i 16 e i 19 anni",
       "source_count": 6,
       "article_count": 8,
@@ -43,6 +21,27 @@
         "https://www.ilfattoquotidiano.it/2026/12/19/incidente-stradale-carignano-ragazzi-morti-notizie/8607691/",
         "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/tre-ragazzi-tra-i-16-e-i-19-anni-morti-in-un-incidente-stradale-nel-torinese_2afd3478-26dd-4267-ab8c-38f2b78ee6dc.html",
         "https://www.lastampa.it/torino/2026/12/19/news/pietro_fenoglio_davide_sola_irene_giacomelli_storie_ragazzi_morti_carignano-15832255/"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Lampedusa, sbarcati nella notte altri quattro gommoni. Recuperati i cadaveri di un uomo e un bambino",
+      "source_count": 6,
+      "article_count": 7,
+      "source_domains": [
+        "ansa.it",
+        "ilfattoquotidiano.it",
+        "adnkronos.com",
+        "palermo.repubblica.it",
+        "lastampa.it",
+        "ilsole24ore.com"
+      ],
+      "links": [
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-a-lampedusa-i-morti-salgono-a-19.-piantedosi-nessuna-sottovalutazione_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/notte-di-sbarchi-a-lampedusa-arrivati-sullisola-133-migranti_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
+        "https://www.ilfattoquotidiano.it/2026/12/19/strage-lampedusa-cadaveri-bambina-donna-17-morti-notizie/8607701/",
+        "https://www.adnkronos.com/cronaca/lampedusa-strage-migranti-news-oggi_6lAdQwxTRhNvg5zr0pJnGn",
+        "https://palermo.repubblica.it/cronaca/2026/12/19/news/lampedusa_trovati_i_corpi_di_una_donna_e_un_bambino_sale_a_17_morti_il_bilancio_del_naufragio-425809639/"
       ]
     },
     {
@@ -68,6 +67,64 @@
     },
     {
       "rank": 4,
+      "title": "Media, F-16 romeno abbatte un drone sul Mar Nero",
+      "source_count": 5,
+      "article_count": 6,
+      "source_domains": [
+        "repubblica.it",
+        "ilmessaggero.it",
+        "ansa.it",
+        "ilfattoquotidiano.it",
+        "lastampa.it"
+      ],
+      "links": [
+        "https://www.repubblica.it/esteri/2026/12/19/news/navi_romene_colpite_droni_russe-425811537/",
+        "https://www.ilmessaggero.it/mondo/mar_nero_guerra_russia_nato_navi_attaccate_droni_aerei_spia_cosa_succede-9961686.html",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/19/romania-ad-attaccare-le-navi-mercantili-sono-stati-droni-russi.-il-presidente-dan_3097370b-40df-4bce-926d-71a848eea9aa.html",
+        "https://www.ilfattoquotidiano.it/2026/12/19/mar-nero-drone-abbattuto-romania-notizie/8608054/",
+        "https://www.repubblica.it/esteri/2026/12/19/diretta/guerra_ucraina_russia_news_oggi-425809212/"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Ok della commissione Bilancio alla manovra, domani in Aula. Sì a Quota 64 e al silenzio-assenso sul condono. Le novità",
+      "source_count": 4,
+      "article_count": 5,
+      "source_domains": [
+        "laverita.info",
+        "ansa.it",
+        "repubblica.it",
+        "lastampa.it"
+      ],
+      "links": [
+        "https://www.laverita.info/governo/manovra-2027-emendamenti-tutte-le-novita",
+        "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-da-quota-64-al-taglio-irpef_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
+        "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-si-a-quota-64-e-al-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
+        "https://www.repubblica.it/economia/2026/12/19/news/manovra_ok_alla_camera_dopo_maratona_di_17_ore_condono_con_il_silenzio-assenso_pensioni_quota_64_da_maggio_il_testo_dom-425809321/",
+        "https://www.lastampa.it/politica/2026/12/19/news/manovra_via_libera_a_quota_64_in_via_sperimentale_da_maggio_condono_si_al_silenzio-assenso-15832159/"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Il popolo di Kimi Antonelli a Imola, festa per il campione del mondo",
+      "source_count": 4,
+      "article_count": 5,
+      "source_domains": [
+        "adnkronos.com",
+        "ansa.it",
+        "laverita.info",
+        "lastampa.it"
+      ],
+      "links": [
+        "https://www.adnkronos.com/sport/f1-aci-celebra-antonelli-a-imola-con-trofeo-kart-che-lo-laureo-campione-deuropa_5iotmG4t88z7J6Gfito0Ll",
+        "https://www.ansa.it/sito/notizie/sport/f1/2026/12/19/il-popolo-di-kimi-antonelli-a-imola-festa-per-il-campione-del-mondo_2f626818-3ccb-4464-a587-6e04913cd6b0.html",
+        "https://www.laverita.info/storie-di-sport/kimi-antonelli-imola-festa",
+        "https://www.adnkronos.com/sport/antonelli-festa-imola-mondiale-formula-1_2Y3juuq86oilHAM5gU6Rrp",
+        "https://www.lastampa.it/sport/2026/12/19/news/f1_il_popolo_di_kimi_antonelli_a_imola_festa_per_il_campione_del_mondo-15832327/"
+      ]
+    },
+    {
+      "rank": 7,
       "title": "Alberto Tomba compie 60 anni: la 'bomba' che ha fatto innamorare l'Italia dello sci",
       "source_count": 4,
       "article_count": 4,
@@ -85,7 +142,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 8,
       "title": "Luigi Mangione condannato a 35 anni di carcere",
       "source_count": 4,
       "article_count": 4,
@@ -103,25 +160,25 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "Il popolo di Kimi Antonelli a Imola, festa per il campione del mondo",
-      "source_count": 4,
-      "article_count": 4,
+      "rank": 9,
+      "title": "Serie A: Roma-Juventus 0-1 DIRETTA e FOTO",
+      "source_count": 3,
+      "article_count": 5,
       "source_domains": [
         "ansa.it",
-        "laverita.info",
         "adnkronos.com",
         "lastampa.it"
       ],
       "links": [
-        "https://www.ansa.it/sito/notizie/sport/f1/2026/12/19/il-popolo-di-kimi-antonelli-a-imola-festa-per-il-campione-del-mondo_2f626818-3ccb-4464-a587-6e04913cd6b0.html",
-        "https://www.laverita.info/storie-di-sport/kimi-antonelli-imola-festa",
-        "https://www.adnkronos.com/sport/antonelli-festa-imola-mondiale-formula-1_2Y3juuq86oilHAM5gU6Rrp",
-        "https://www.lastampa.it/sport/2026/12/19/news/f1_il_popolo_di_kimi_antonelli_a_imola_festa_per_il_campione_del_mondo-15832327/"
+        "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/serie-a-roma-juventus-0-0-diretta-e-foto_3c30e99d-b3d1-42db-bc30-31fca60a0402.html",
+        "https://www.adnkronos.com/sport/diretta-roma-juve-oggi-serie-a-live_71WV6A7Ar9gxmQk8LdxDan",
+        "https://www.lastampa.it/sport/dirette/calcio/serie-a-2026/diretta-roma-juventus-g2638278/",
+        "https://www.adnkronos.com/sport/serie-a-oggi-roma-juventus-orario-dove-vederla-tv-probabili-formazioni_39hYZunubc7GhTuxJWBBun",
+        "https://www.lastampa.it/sport/2026/12/19/news/roma-juve_gasperini_spalletti_rischia_tutto-15832104/"
       ]
     },
     {
-      "rank": 7,
+      "rank": 10,
       "title": "Livorno, scoppia incendio in una casa in centro: morti un uomo di 74 anni e una donna di 67",
       "source_count": 4,
       "article_count": 4,
@@ -136,55 +193,6 @@
         "https://www.ilfattoquotidiano.it/2026/12/19/incendio-livorno-appartamento-morti-notizie/8607657/",
         "https://www.ilmessaggero.it/italia/livorno_morti_incendio_appartamento_chi_sono_causa-9961298.html",
         "https://www.agi.it/cronaca/news/2026-12-19/livorno-incendio-morti-coniugi-40509887/"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Ok della commissione Bilancio alla manovra, domani in Aula. Sì a Quota 64 e al silenzio-assenso sul condono. Le novità",
-      "source_count": 3,
-      "article_count": 4,
-      "source_domains": [
-        "ansa.it",
-        "repubblica.it",
-        "lastampa.it"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-da-quota-64-al-taglio-irpef_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
-        "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-si-a-quota-64-e-al-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
-        "https://www.repubblica.it/economia/2026/12/19/news/manovra_ok_alla_camera_dopo_maratona_di_17_ore_condono_con_il_silenzio-assenso_pensioni_quota_64_da_maggio_il_testo_dom-425809321/",
-        "https://www.lastampa.it/politica/2026/12/19/news/manovra_via_libera_a_quota_64_in_via_sperimentale_da_maggio_condono_si_al_silenzio-assenso-15832159/"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Meloni: nessun condono per nuovi abusi, solo ordine dove altri finsero di non vedere",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
-        "ilfattoquotidiano.it",
-        "adnkronos.com",
-        "ilsole24ore.com"
-      ],
-      "links": [
-        "https://www.ilfattoquotidiano.it/2026/12/19/meloni-rivendica-il-condono-con-silenzio-assenso-non-e-una-sanatoria-per-i-nuovi-abusi-ma-riguarda-4-milioni-di-pratiche-ferme/8607750/",
-        "https://www.adnkronos.com/politica/manovra-condono-sanatoria-meloni_18JPI6zE0qgoHzjY24OyeH",
-        "https://www.ilsole24ore.com/art/meloni-nessun-condono-nuovi-abusi-solo-ordine-dove-altri-finsero-non-vedere-AJ8X0NrC"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Ponte sullo Stretto, nella manovra spuntano 630 milioni di euro in più per l’opera",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
-        "ilfattoquotidiano.it",
-        "repubblica.it",
-        "ilsole24ore.com"
-      ],
-      "links": [
-        "https://www.ilfattoquotidiano.it/2026/12/19/ponte-messina-fondi-mobilita-sostenibile-notizie/8607894/",
-        "https://www.repubblica.it/politica/2026/12/19/news/ponte_stretto_emendamento_governo_manovra_630_milioni-425809743/",
-        "https://www.ilsole24ore.com/art/manovra-ponte-stretto-fondi-rimodulati-ma-nessun-aumento-costi-AJluaSrC"
       ]
     }
   ]
