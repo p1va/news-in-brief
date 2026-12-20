@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generated_at": "Sun 20 Dec 17:10",
+  "generated_at": "Sun 20 Dec 21:26",
   "stories": [
     {
       "rank": 1,
@@ -26,6 +26,48 @@
     },
     {
       "rank": 2,
+      "title": "Mattarella e i familiari a sorpresa alla messa del Papa, breve incontro con Leone",
+      "source_count": 7,
+      "article_count": 9,
+      "source_domains": [
+        "ansa.it",
+        "ilfattoquotidiano.it",
+        "lastampa.it",
+        "roma.repubblica.it",
+        "adnkronos.com",
+        "ilmessaggero.it",
+        "ilsole24ore.com"
+      ],
+      "links": [
+        "https://www.ansa.it/sito/notizie/politica/2026/12/20/leone-messa-ai-parioli-a-roma.-mattarella-a-sorpresa-in-chiesa_5fcec0f2-fe34-4e95-a1fa-7447b5f37657.html",
+        "https://www.ilfattoquotidiano.it/2026/12/20/papa-leone-xiv-parioli-mattarella-notizie/8608822/",
+        "https://www.ansa.it/sito/notizie/politica/2026/12/20/mattarella-a-sorpresa-alla-messa-del-papa-breve-incontro-con-leone_5fcec0f2-fe34-4e95-a1fa-7447b5f37657.html",
+        "https://www.lastampa.it/politica/2026/12/20/video/papa_leone_xiv_mattarella_incontro_messa_san_bellarmino_roma-15833305/",
+        "https://roma.repubblica.it/cronaca/2026/12/20/news/papa_leone_parrocchia_san_bellarmino_presidente_mattarella-425813118/"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Mosca: 'Nuovo attacco ucraino al ponte di Kerch in Crimea'. Tre morti a Zaporizhzhia nei raid russi",
+      "source_count": 5,
+      "article_count": 6,
+      "source_domains": [
+        "repubblica.it",
+        "laverita.info",
+        "ilfattoquotidiano.it",
+        "ansa.it",
+        "lastampa.it"
+      ],
+      "links": [
+        "https://www.repubblica.it/esteri/2026/12/20/news/ucraina_attacca_ancora_colpito_ponte_kerch_crimea_isolata_e_al_buio-425813667/",
+        "https://www.laverita.info/video/mondo-video/ponte-kerch-nuovo-attacco",
+        "https://www.ilfattoquotidiano.it/2026/12/20/ponte-kerch-attacco-ucraino-oggi/8608712/",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/20/mosca-nuovo-attacco-ucraino-al-ponte-di-kerch-in-crimea.-tre-morti-a-zaporizhzhia_ca74d820-52a3-4a4c-9aef-e4a6f02d7e35.html",
+        "https://www.ilfattoquotidiano.it/2026/12/20/guerra-ucraina-russia-ponte-crimea-oggi/8608434/"
+      ]
+    },
+    {
+      "rank": 4,
       "title": "Ragazzo di 17 anni accoltellato davanti a una discoteca nel Varesotto, è grave",
       "source_count": 5,
       "article_count": 5,
@@ -45,7 +87,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 5,
       "title": "Bienno, ubriaco e alla guida di una 500 d’epoca centra un’altra auto e uccide una donna di 28 anni",
       "source_count": 5,
       "article_count": 5,
@@ -65,27 +107,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "Roma, Mattarella a sorpresa alla messa di Papa Leone a San Bellarmino. Il Pontefice: \"Il benessere non è privilegio da difendere\"",
-      "source_count": 5,
-      "article_count": 5,
-      "source_domains": [
-        "ansa.it",
-        "roma.repubblica.it",
-        "adnkronos.com",
-        "ilmessaggero.it",
-        "ilsole24ore.com"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/politica/2026/12/20/mattarella-a-sorpresa-alla-messa-del-papa-breve-incontro-con-leone_5fcec0f2-fe34-4e95-a1fa-7447b5f37657.html",
-        "https://roma.repubblica.it/cronaca/2026/12/20/news/papa_leone_parrocchia_san_bellarmino_presidente_mattarella-425813118/",
-        "https://www.adnkronos.com/cronaca/papa-messa-san-bellarmino-sorpresa-mattarella_72UrL12ZhXLrboNlRWVI2p",
-        "https://www.ilmessaggero.it/vaticano/papa_leone_messa_parioli_mattarella_ucraina_roma_san_roberto_bellarmino-9963307.html",
-        "https://www.ilsole24ore.com/art/mattarella-sorpresa-messa-papa-AJVlKSsC"
-      ]
-    },
-    {
-      "rank": 5,
+      "rank": 6,
       "title": "Ballando con le stelle, vince Noemi Bocchi, seconda Aurora Ramazzotti",
       "source_count": 4,
       "article_count": 5,
@@ -104,7 +126,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "Tragedia sull’A4 a Brescia, scontro tra un furgone e un Tir: tre morti e nove feriti",
       "source_count": 4,
       "article_count": 4,
@@ -122,7 +144,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "Il Bologna rimonta la Fiorentina e vince 3-1 al Franchi: viola sempre più in crisi",
       "source_count": 4,
       "article_count": 4,
@@ -140,53 +162,38 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "Migranti, pronta una missione dell'Italia in Ruanda",
-      "source_count": 3,
-      "article_count": 4,
-      "source_domains": [
-        "ansa.it",
-        "ilfattoquotidiano.it",
-        "repubblica.it"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/politica/2026/12/20/migranti-litalia-accelera-sullhub-in-ruanda-missione-del-viminale_cc4f792a-b0ec-41b2-af8f-ad340b3159be.html",
-        "https://www.ilfattoquotidiano.it/2026/12/20/migranti-hub-rimpatrio-ruanda-notizie/8608669/",
-        "https://www.ansa.it/sito/notizie/politica/2026/12/20/migranti-pronta-una-missione-dellitalia-in-ruanda_cc4f792a-b0ec-41b2-af8f-ad340b3159be.html",
-        "https://www.repubblica.it/politica/2026/12/20/news/cpr_ruanda_roma_pronta_missione-425811608/"
-      ]
-    },
-    {
       "rank": 9,
-      "title": "Manovra, il testo torna in commissione Bilancio: errore su un emendamento. Poi il governo chiederà la fiducia",
-      "source_count": 3,
+      "title": "Iran, a 13 anni sfida il regime e invade il campo a volto scoperto",
+      "source_count": 4,
       "article_count": 4,
       "source_domains": [
-        "ilfattoquotidiano.it",
-        "adnkronos.com",
-        "lastampa.it"
+        "ilmessaggero.it",
+        "lastampa.it",
+        "ansa.it",
+        "ilsole24ore.com"
       ],
       "links": [
-        "https://www.ilfattoquotidiano.it/2026/12/20/manovra-commissione-bilancio-emendamento-notizie/8608783/",
-        "https://www.adnkronos.com/economia/manovra-commissione-bilancio-camera-esame-ddl_3Zya3te6JHsS4VNMI25eAv",
-        "https://www.ilfattoquotidiano.it/2026/12/20/legge-bilancio-camera-discussione-diretta/8608774/",
-        "https://www.lastampa.it/economia/2026/12/20/news/manovra_al_via_il_dibattito_alla_camera_ma_il_testo_torna_in_commissione_ecco_perche-15833174/"
+        "https://www.ilmessaggero.it/mondo/ragazzina_senza_velo_campo_iran_chi_e_cosa_e_successo-9963350.html",
+        "https://www.lastampa.it/esteri/2026/12/20/news/iran_la_foto_simbolo_della_tifosa_di_calcio_di_13_anni_che_invade_il_campo_e_sfida_il_regime-15833158/",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/20/iran-a-13-anni-sfida-il-regime-e-invade-il-campo-a-volto-scoperto_e42476fd-35cb-476d-b465-bb1736920c0f.html",
+        "https://www.ilsole24ore.com/art/ragazzi-13enne-bangladesh-si-ribella-nozze-combinate-ora-e-comunita-protetta-AJDfFRsC"
       ]
     },
     {
       "rank": 10,
-      "title": "Perde il controllo dell'auto e finisce contro gli alberi, 19enne morto e 4 feriti a Ravenna",
-      "source_count": 3,
-      "article_count": 3,
+      "title": "Atalanta-Napoli, oggi Serie A: orario, probabili formazioni e dove vederla in tv e streaming",
+      "source_count": 2,
+      "article_count": 6,
       "source_domains": [
-        "adnkronos.com",
-        "ilfattoquotidiano.it",
-        "bologna.repubblica.it"
+        "ansa.it",
+        "adnkronos.com"
       ],
       "links": [
-        "https://www.adnkronos.com/cronaca/ravenna-marina-auto-alberi-morto-feriti_3ntuEcbntb6d8leFLxdUl9",
-        "https://www.ilfattoquotidiano.it/2026/12/20/incidente-marina-ravenna-19enne-morto-notizie/8608449/",
-        "https://bologna.repubblica.it/cronaca/2026/12/20/news/ravenna_incidente_morto_diciannovenne_tre_giovani_feriti-425812244/"
+        "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-atalanta-napoli-2-2-diretta-e-foto_1160cd80-ce72-40e5-bcdd-6fa9430b726a.html",
+        "https://www.adnkronos.com/sport/diretta-atalanta-napoli-oggi-serie-a-live_4dpm6yXZqHQoXYxvZH5niD",
+        "https://www.adnkronos.com/sport/atalanta-napoli-oggi-serie-a-orario-formazioni-dove-vederla_7h2ft9L6mcgaqcuGS1Pjv1",
+        "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-genoa-udinese-diretta-e-foto_ee8fcf89-e337-4c2a-896b-da8943442550.html",
+        "https://www.adnkronos.com/sport/genoa-udinese-oggi-serie-a-orario-formazioni-ufficiali-dove-vederla_26tSpTsFlRFoE7kBIAUh27"
       ]
     }
   ]
