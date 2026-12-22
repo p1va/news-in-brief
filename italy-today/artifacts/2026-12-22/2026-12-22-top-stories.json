@@ -1,25 +1,25 @@
 {
   "date": "2026-12-22",
-  "generated_at": "Tue 22 Dec 20:25",
+  "generated_at": "Tue 22 Dec 23:03",
   "stories": [
     {
       "rank": 1,
-      "title": "Dal sostegno (debole) a Kiev alla patrimoniale, ecco i punti dell’accordo nel campo largo. Schlein: “Ora battiamo Meloni”",
+      "title": "Trump accoglie Eisenkot: “Netanyahu sta cercando di sabotare il nuovo governo di Israele”",
       "source_count": 5,
-      "article_count": 9,
+      "article_count": 7,
       "source_domains": [
+        "adnkronos.com",
         "ansa.it",
-        "ilmessaggero.it",
+        "ilfattoquotidiano.it",
         "lastampa.it",
-        "repubblica.it",
         "laverita.info"
       ],
       "links": [
-        "https://www.ansa.it/sito/notizie/politica/2026/12/22/kiev-incrina-lintesa-nel-campo-largo-europa-minaccia-di-sfilarsi_9c8d3a70-3295-47a0-ac40-a5d7a9e63129.html",
-        "https://www.ansa.it/sito/notizie/politica/2026/12/22/accordo-nel-campo-largo-ma-europa-si-smarca-inaccettabile-rinvio-su-kiev_9c8d3a70-3295-47a0-ac40-a5d7a9e63129.html",
-        "https://www.ilmessaggero.it/politica/campo_largo_chi_vince_e_chi_perde_programma_schlein_conte_guerra_ucraina_cosa_e_successo-9966664.html",
-        "https://www.lastampa.it/politica/2026/12/22/news/campo_largo_piu_europa_non_firma_accordo_ucraina-15834534/",
-        "https://www.repubblica.it/politica/2026/12/22/news/piu_europa_campo_largo_accordo_inaccettabile_kiev-425817339/"
+        "https://www.adnkronos.com/internazionale/esteri/israele-usa-incontro-trump-eisenkot_4R2U31123ALJcgy3irX030",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/22/trump-credo-che-con-eisenkot-andremo-molto-daccordo_7cfa161c-6f5b-4cf6-8cf0-232a2f541d03.html",
+        "https://www.ilfattoquotidiano.it/2026/12/22/eisenkot-trump-mar-a-lago-israele-notizie/8611049/",
+        "https://www.adnkronos.com/internazionale/esteri/israele-usa-incontro-trump-eisenkot-netanyahu_2rGGDclYFnckQRXzEOkx7s",
+        "https://www.lastampa.it/esteri/2026/12/22/news/trump_accoglie_eisenkot_netanyahu_sta_cercando_di_sabotare_il_nuovo_governo_di_israele-15835059/"
       ]
     },
     {
@@ -66,6 +66,65 @@
     },
     {
       "rank": 4,
+      "title": "Lazio inarrestabile, batte 2-1 l'Inter con una doppietta di Isaksen e si prende la Supercoppa",
+      "source_count": 6,
+      "article_count": 6,
+      "source_domains": [
+        "repubblica.it",
+        "ansa.it",
+        "laverita.info",
+        "ilmessaggero.it",
+        "ilfattoquotidiano.it",
+        "lastampa.it"
+      ],
+      "links": [
+        "https://www.repubblica.it/sport/calcio/serie-a/inter/2026/12/22/news/inter_lazio_gol_supercoppa-425819881/",
+        "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/22/la-lazio-di-gattuso-trionfa-in-casa-inter-prova-di-forza-ed-e-supercoppa_965ed1ad-9d99-4b8f-8b10-06996bbdd477.html",
+        "https://www.laverita.info/storie-di-sport/lazio-supercoppa-gattuso-inter",
+        "https://www.ilmessaggero.it/sport/schede/inter_lazio_pagelle_supercoppa_isaksen_spence_gattuso_cosa_e_successo-9967369.html",
+        "https://www.ilfattoquotidiano.it/2026/12/22/inter-lazio-supercoppa-italiana-risultato-analisi-commento/8611231/"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Campo largo, l’ultimo braccio di ferro su Kiev, +Europa rompe. Conte esulta: “E’ un no alle armi”",
+      "source_count": 4,
+      "article_count": 7,
+      "source_domains": [
+        "ansa.it",
+        "ilmessaggero.it",
+        "lastampa.it",
+        "repubblica.it"
+      ],
+      "links": [
+        "https://www.ansa.it/sito/notizie/politica/2026/12/22/kiev-incrina-lintesa-nel-campo-largo-europa-minaccia-di-sfilarsi_9c8d3a70-3295-47a0-ac40-a5d7a9e63129.html",
+        "https://www.ansa.it/sito/notizie/politica/2026/12/22/accordo-nel-campo-largo-ma-europa-si-smarca-inaccettabile-rinvio-su-kiev_9c8d3a70-3295-47a0-ac40-a5d7a9e63129.html",
+        "https://www.ilmessaggero.it/politica/campo_largo_chi_vince_e_chi_perde_programma_schlein_conte_guerra_ucraina_cosa_e_successo-9966664.html",
+        "https://www.lastampa.it/politica/2026/12/22/news/campo_largo_piu_europa_non_firma_accordo_ucraina-15834534/",
+        "https://www.repubblica.it/politica/2026/12/22/news/piu_europa_campo_largo_accordo_inaccettabile_kiev-425817339/"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Supercoppa Italiana, oggi finale Inter-Lazio 0-0: a San Siro big match tra Chivu e Gattuso - Diretta",
+      "source_count": 4,
+      "article_count": 7,
+      "source_domains": [
+        "adnkronos.com",
+        "ansa.it",
+        "ilmessaggero.it",
+        "repubblica.it"
+      ],
+      "links": [
+        "https://www.adnkronos.com/sport/inter-lazio-rissa-finale-supercoppa-italiana-video_17f60JmtjJZdXQUSxrPFZM",
+        "https://www.adnkronos.com/sport/inter-lazio-gol-isaksen-var-proteste-cosa-e-successo_3IifmABCFzwXQ4yjjraZ9M",
+        "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/22/supercoppa-inter-lazio-in-campo-0-0-diretta_965ed1ad-9d99-4b8f-8b10-06996bbdd477.html",
+        "https://www.adnkronos.com/sport/inter-lazio-oggi-finale-supercoppa-italiana-live_6oU1uC3JYHIYfmCOs5q7qG",
+        "https://www.adnkronos.com/sport/supercoppa-italiana-oggi-finale-inter-lazio-orario-formazioni-dove-vederla-chiaro_LE9MsaCaDOIALfQlmo2Y2"
+      ]
+    },
+    {
+      "rank": 7,
       "title": "Morte Maradona, sei condanne: 10 anni al neurochirurgo Luque, 9 alla psichiatra Cosachov",
       "source_count": 5,
       "article_count": 6,
@@ -85,7 +144,26 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 8,
+      "title": "Via libera della Camera alla manovra. Dall’Irpef alle pensioni: le principali novità",
+      "source_count": 4,
+      "article_count": 6,
+      "source_domains": [
+        "repubblica.it",
+        "adnkronos.com",
+        "lastampa.it",
+        "ilsole24ore.com"
+      ],
+      "links": [
+        "https://www.repubblica.it/economia/2026/12/22/news/manovra_misure_famiglie_lavoratori_pensionati-425819757/",
+        "https://www.adnkronos.com/economia/manovra-2027-voto-finale-camera_2OpjQv24ZLHMCDrDQSWzK5",
+        "https://www.repubblica.it/economia/2026/12/22/news/manovra_approvazione_camera_opposizioni-425819455/",
+        "https://www.lastampa.it/economia/2026/12/22/news/via_libera_della_camera_alla_manovra_dall_irpef_alle_pensioni_le_principali_novita-15835093/",
+        "https://www.adnkronos.com/politica/manovra-governo-fiducia-camera-misure_1gIlbmROC2DoFIpae5rkVN"
+      ]
+    },
+    {
+      "rank": 9,
       "title": "Lampedusa, recuperato il corpo di un bambino: si aggrava il bilancio del naufragio",
       "source_count": 5,
       "article_count": 5,
@@ -105,7 +183,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 10,
       "title": "Bce, in caso di cyberattacchi meglio tenere i soldi sotto il materasso",
       "source_count": 5,
       "article_count": 5,
@@ -122,81 +200,6 @@
         "https://www.laverita.info/europa-a-pezzi/bce-hacker-contanti",
         "https://www.ansa.it/sito/notizie/economia/2026/12/22/bce-raddoppiati-cyberattacchi-a-banche-tenere-piccola-riserva-contanti_c87e8b7e-559c-4061-801b-3a623433e6ca.html",
         "https://www.repubblica.it/economia/2026/12/22/news/bce_in_caso_di_cyberattacchi_meglio_tenere_i_soldi_sotto_il_materasso-425817580/"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Campo largo, accordo sul programma: sostegno a Kiev e contributo super ricchi",
-      "source_count": 4,
-      "article_count": 5,
-      "source_domains": [
-        "ilmessaggero.it",
-        "repubblica.it",
-        "news.google.com",
-        "ilsole24ore.com"
-      ],
-      "links": [
-        "https://www.ilmessaggero.it/politica/campo_largo_chi_sono_leader_partiti_cosa_cambia_dopo_programma_chi_entra_chi_esce-9966715.html",
-        "https://www.ilmessaggero.it/politica/campo_largo_programma_centrosinistra_pd_m5s_ucraina-9965396.html",
-        "https://www.repubblica.it/politica/2026/12/22/news/tassa_super_ricchi_cannabis_cosa_c_e_accordo_programma_campo_largo-425816710/",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOS1IMnpnN1RSM0hKTWFmLUc5Q09ZWWkyUnUzSG1BTllMN3piaHRfOHhUQUc5X29OMmZyNk5HOUU3QjN1bUZ2cTdBeVRMOGN5dXJSSjhJend5NjlIV0hjLUo5UlhSOEtsb3MwVjYzLTRKMXFEN3BuSjdZQTV1dU51X3lJaUZrRS1adnFJRldzcVo?oc=5",
-        "https://www.ilsole24ore.com/art/campo-largo-accordo-programma-sostegno-kiev-e-contributo-super-ricchi-AJGH7wtC"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Trump accoglie Eisenkot: “Netanyahu sta cercando di sabotare il nuovo governo di Israele”",
-      "source_count": 4,
-      "article_count": 5,
-      "source_domains": [
-        "ilfattoquotidiano.it",
-        "adnkronos.com",
-        "lastampa.it",
-        "laverita.info"
-      ],
-      "links": [
-        "https://www.ilfattoquotidiano.it/2026/12/22/eisenkot-trump-mar-a-lago-israele-notizie/8611049/",
-        "https://www.adnkronos.com/internazionale/esteri/israele-usa-incontro-trump-eisenkot-netanyahu_2rGGDclYFnckQRXzEOkx7s",
-        "https://www.lastampa.it/esteri/2026/12/22/news/trump_accoglie_eisenkot_netanyahu_sta_cercando_di_sabotare_il_nuovo_governo_di_israele-15835059/",
-        "https://www.laverita.info/geopolitica/eisenkot-stati-uniti-trump",
-        "https://www.adnkronos.com/internazionale/esteri/israele-usa-trump-eisenkot-primo-incontro_2RkweIBQq5f2yl4dT3vLff"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Supercoppa Italiana, oggi finale Inter-Lazio 0-0: a San Siro big match tra Chivu e Gattuso - Diretta",
-      "source_count": 4,
-      "article_count": 5,
-      "source_domains": [
-        "ansa.it",
-        "adnkronos.com",
-        "ilmessaggero.it",
-        "repubblica.it"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/22/supercoppa-inter-lazio-in-campo-0-0-diretta_965ed1ad-9d99-4b8f-8b10-06996bbdd477.html",
-        "https://www.adnkronos.com/sport/inter-lazio-oggi-finale-supercoppa-italiana-live_6oU1uC3JYHIYfmCOs5q7qG",
-        "https://www.adnkronos.com/sport/supercoppa-italiana-oggi-finale-inter-lazio-orario-formazioni-dove-vederla-chiaro_LE9MsaCaDOIALfQlmo2Y2",
-        "https://www.ilmessaggero.it/schede/inter_lazio_dove_vedere_supercoppa-9966580.html",
-        "https://www.repubblica.it/sport/calcio/serie-a/inter/2026/12/22/news/inter_lazio_supercoppa_numeri-425816587/"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Ucraina, dall'Italia 12 Eurofighter in dismissione per Kiev: l'ultimo pacchetto di aiuti militari vale 2 miliardi. La Difesa smentisce: «Non inclusi nel pacchetto»",
-      "source_count": 4,
-      "article_count": 4,
-      "source_domains": [
-        "ilfattoquotidiano.it",
-        "ilmessaggero.it",
-        "lastampa.it",
-        "repubblica.it"
-      ],
-      "links": [
-        "https://www.ilfattoquotidiano.it/2026/12/22/aiuti-militari-ucraina-eurofighter-pacchetto-notizie/8610932/",
-        "https://www.ilmessaggero.it/italia/ucraina_eurofighter_italiani_dismissione_aiuti_militari_kiev_valore_ultime_notizie-9967000.html",
-        "https://www.lastampa.it/esteri/2026/12/22/news/l_italia_mandera_12_eurofighter_all_ucraina_l_ultimo_pacchetto_di_aiuti_vale_2_miliardi_di_euro-15834836/",
-        "https://www.repubblica.it/esteri/2026/12/22/diretta/guerra_ucraina_russia_news_oggi-425816814/"
       ]
     }
   ]
