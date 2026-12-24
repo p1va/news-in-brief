@@ -1,120 +1,40 @@
 {
   "date": "2026-12-24",
-  "generated_at": "Thu 24 Dec 00:11",
+  "generated_at": "Thu 24 Dec 13:39",
   "stories": [
     {
       "rank": 1,
-      "title": "Scatta la tregua di Natale di 48 ore. Prima, missili e sangue in Ucraina. Il Papa sente Zelensky",
+      "title": "Famiglia nel bosco, i bambini a casa per Natale: sei giorni con i genitori per le feste",
       "source_count": 6,
-      "article_count": 8,
+      "article_count": 7,
       "source_domains": [
-        "ilmanifesto.it",
-        "repubblica.it",
-        "lastampa.it",
         "ilmessaggero.it",
+        "adnkronos.com",
         "ansa.it",
-        "adnkronos.com"
+        "ilfattoquotidiano.it",
+        "lastampa.it",
+        "agi.it"
       ],
       "links": [
-        "https://ilmanifesto.it/raid-alla-vigilia-della-tregua-di-natale-uccisi-16-ucraini",
-        "https://www.repubblica.it/esteri/2026/12/24/diretta/guerra_ucraina_russia_news_oggi-425823206/",
-        "https://www.lastampa.it/esteri/2026/12/24/diretta/guerra_russia_ucraina_news_oggi-15836019/",
-        "https://www.ilmessaggero.it/mondo/guerra_ucraina_tregua_raid_russia_cosa_e_successo-9969404.html",
-        "https://www.ansa.it/sito/notizie/mondo/2026/12/23/scatta-la-tregua-di-natale-di-48-ore.-prima-missili-e-sangue-in-ucraina.-il-papa-sente_82994d48-e6a9-429e-b652-5c7d024d4189.html"
+        "https://www.ilmessaggero.it/abruzzo/famiglia_bosco_accusa_giudici_genitori_visite_dimezzate_perche_cosa_e_successo-9969491.html",
+        "https://www.adnkronos.com/cronaca/famiglia-bosco-figli-natale_74vOYdRKJglifLVkSzMdGC",
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/pillon-i-bimbi-del-bosco-a-casa-a-natale-ma-incontri-rimodulati_82055530-61c0-4ca6-b93c-668b35c21cb1.html",
+        "https://www.ilfattoquotidiano.it/2026/12/23/famiglia-nel-bosco-sei-giorni-a-natale-con-i-genitori-ma-gli-incontri-diventano-quindicinali-pillon-annuncia-il-reclamo/8612044/",
+        "https://www.ilmessaggero.it/abruzzo/famiglia_nel_bosco_natale_bambini_casa_oggi_polemiche-9969154.html"
       ]
     },
     {
       "rank": 2,
-      "title": "Addio a Clint Eastwood, gigante del cinema",
-      "source_count": 5,
-      "article_count": 7,
-      "source_domains": [
-        "ansa.it",
-        "repubblica.it",
-        "ilmessaggero.it",
-        "lastampa.it",
-        "news.google.com"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/cultura/2026/12/23/addio-a-clint-eastwood.-hollywood-listata-a-lutto-da-schwarzy-a-spielberg_15499491-d14a-467a-b72f-b7974d055f8d.html",
-        "https://www.repubblica.it/spettacoli/cinema/2026/12/23/news/clint_eastwood_morto_attore_premio_oscar-425821522/",
-        "https://www.ilmessaggero.it/persone/clint_eastwood_patrimonio_400_milioni_eredita_otto_figli_proprieta-9968749.html",
-        "https://www.ilmessaggero.it/persone/clint_eastwood_come_e_morto_malattia_figlia_stava_bene_ultime_parole-9968470.html",
-        "https://www.repubblica.it/spettacoli/2026/12/23/diretta/morte_clint_eastwood_le_reazioni-425820012/"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Famiglia nel bosco, i bambini a casa per Natale: sei giorni con i genitori per le feste",
+      "title": "L’ultimo TgLa7 di Mentana: “Grazie per la libertà che mi è stata garantita in questi 16 anni”",
       "source_count": 6,
       "article_count": 6,
       "source_domains": [
-        "adnkronos.com",
         "ansa.it",
         "ilfattoquotidiano.it",
-        "ilmessaggero.it",
-        "lastampa.it",
-        "agi.it"
-      ],
-      "links": [
-        "https://www.adnkronos.com/cronaca/famiglia-bosco-figli-natale_74vOYdRKJglifLVkSzMdGC",
-        "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/pillon-i-bimbi-del-bosco-a-casa-a-natale-ma-incontri-rimodulati_82055530-61c0-4ca6-b93c-668b35c21cb1.html",
-        "https://www.ilfattoquotidiano.it/2026/12/23/famiglia-nel-bosco-sei-giorni-a-natale-con-i-genitori-ma-gli-incontri-diventano-quindicinali-pillon-annuncia-il-reclamo/8612044/",
-        "https://www.ilmessaggero.it/abruzzo/famiglia_nel_bosco_natale_bambini_casa_oggi_polemiche-9969154.html",
-        "https://www.lastampa.it/cronaca/2026/12/23/news/famiglia_nel_bosco_i_bambini_resteranno_a_casa_con_i_genitori_per_6_giorni_durante_le_feste-15835683/"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Uccide la moglie a La Spezia poi va a Città Sant'Angelo e ammazza la figlia: lo avevano denunciato per maltrattamenti",
-      "source_count": 5,
-      "article_count": 6,
-      "source_domains": [
-        "ansa.it",
-        "lastampa.it",
+        "adnkronos.com",
         "repubblica.it",
-        "ilsole24ore.com",
+        "lastampa.it",
         "news.google.com"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/ammazza-la-moglie-in-liguria-poi-va-fino-in-abruzzo-e-uccide-la-figlia-22enne_5461ce06-7856-46e8-afa9-259e27fc67eb.html",
-        "https://www.lastampa.it/cronaca/2026/12/23/news/omicidio_moglie_figlia_la_spezia_pescarese_liti_violenze_viaggio-15835515/",
-        "https://www.repubblica.it/cronaca/2026/12/23/news/femminicidio_pescara_ventenne_uccisa_strada_compagno-425820382/",
-        "https://www.lastampa.it/cronaca/2026/12/23/news/femminicidio_nel_pescarese_ragazza_muore_accoltellata_in_strada-15835376/",
-        "https://www.ilsole24ore.com/art/la-spezia-trovato-cadavere-moglie-dell-uomo-che-ha-ucciso-figlia-pescara-AJBS9JvC"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Mattarella chiama Bebe Vio dopo la laurea honoris causa bocciata: “Visiterò la tua Academy”",
-      "source_count": 5,
-      "article_count": 6,
-      "source_domains": [
-        "ansa.it",
-        "ilfattoquotidiano.it",
-        "lastampa.it",
-        "firenze.repubblica.it",
-        "agi.it"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/politica/2026/12/23/mattarella-chiama-bebe-vio-gli-auguri-e-la-promessa-di-visitare-la-sua-academy_b00af4f8-71b8-4663-907e-0904e536bd68.html",
-        "https://www.ilfattoquotidiano.it/2026/12/23/bebe-vio-laurea-honoris-causa-pisa-mattarella-chiamata/8611986/",
-        "https://www.lastampa.it/cronaca/2026/12/23/news/mattarella_chiama_bebe_vio_laurea_honoris_causa_bocciata-15835518/",
-        "https://firenze.repubblica.it/cronaca/2026/12/23/news/mattarella_bebe_vio_polemiche_laurea_pisa_salento-425821261/",
-        "https://bari.repubblica.it/cronaca/2026/12/23/news/laurea_honoris_causa_bebe_vio_udu_lecce_no_retorica_eroina-425819569/"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "L’ultimo TgLa7 di Mentana: “Grazie per la libertà che mi è stata garantita in questi 16 anni”",
-      "source_count": 5,
-      "article_count": 5,
-      "source_domains": [
-        "ansa.it",
-        "ilfattoquotidiano.it",
-        "adnkronos.com",
-        "repubblica.it",
-        "lastampa.it"
       ],
       "links": [
         "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/23/mentana-conduce-il-suo-ultimo-tgla7-fiero-della-nostra-liberta_0b002654-7187-41d2-a0d8-ae29a40aede4.html",
@@ -125,27 +45,127 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "L'Italia ha la prima legge sui caregiver, opposizione vota contro",
-      "source_count": 5,
-      "article_count": 5,
+      "rank": 3,
+      "title": "Scatta la tregua di Natale di 48 ore. Prima, missili e sangue in Ucraina. Il Papa sente Zelensky",
+      "source_count": 6,
+      "article_count": 6,
       "source_domains": [
         "ilmanifesto.it",
+        "lastampa.it",
+        "ilmessaggero.it",
         "ansa.it",
-        "ilfattoquotidiano.it",
-        "laverita.info",
+        "repubblica.it",
+        "news.google.com"
+      ],
+      "links": [
+        "https://ilmanifesto.it/raid-alla-vigilia-della-tregua-di-natale-uccisi-16-ucraini",
+        "https://www.lastampa.it/esteri/2026/12/24/diretta/guerra_russia_ucraina_news_oggi-15836019/",
+        "https://www.ilmessaggero.it/mondo/guerra_ucraina_tregua_raid_russia_cosa_e_successo-9969404.html",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/23/scatta-la-tregua-di-natale-di-48-ore.-prima-missili-e-sangue-in-ucraina.-il-papa-sente_82994d48-e6a9-429e-b652-5c7d024d4189.html",
+        "https://www.repubblica.it/esteri/2026/12/23/news/strage_ucraina_prima_della_tregua_a_kiev_colpita_croce_rossa-425822633/"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Meloni in Bosnia-Erzegovina in visita al contingente italiano: «La pace si difende anche con la forza»",
+      "source_count": 6,
+      "article_count": 6,
+      "source_domains": [
+        "ansa.it",
+        "adnkronos.com",
+        "governo.it",
+        "repubblica.it",
+        "ilmessaggero.it",
         "lastampa.it"
       ],
       "links": [
+        "https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_894160c6-6980-47aa-a4f8-ad8f0b42c060.html",
+        "https://www.adnkronos.com/politica/meloni-bosnia-militari-missioni-internazionali_3lNZJDbAT7OG1KeOnQXLG6",
+        "https://www.governo.it/it/articolo/visita-del-presidente-meloni-bosnia-ed-erzegovina/33365",
+        "https://www.repubblica.it/politica/2026/12/24/news/meloni_a_sarajevo_visita_lampo_ai_militari_impegnati_in_bosnia-425824150/",
+        "https://www.ilmessaggero.it/politica/meloni_visita_contingente_italiano_bosnia_pace_si_difende_con_forza_cosa_ha_detto-9970788.html"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Clint Eastwood, un monumento del cinema che resterà per sempre",
+      "source_count": 4,
+      "article_count": 6,
+      "source_domains": [
+        "lastampa.it",
+        "ilmanifesto.it",
+        "ansa.it",
+        "repubblica.it"
+      ],
+      "links": [
+        "https://www.lastampa.it/spettacoli/2026/12/24/news/mystic_eastwood-15835904/",
+        "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/24/news/clint_eastwood_sergio_leone-15835976/",
+        "https://ilmanifesto.it/clint-eastwood-narratore-indocile-di-frontiere",
+        "https://www.ansa.it/sito/notizie/cultura/2026/12/23/addio-a-clint-eastwood.-hollywood-listata-a-lutto-da-schwarzy-a-spielberg_15499491-d14a-467a-b72f-b7974d055f8d.html",
+        "https://www.repubblica.it/spettacoli/cinema/2026/12/23/news/clint_eastwood_addio_amori_donne_figli_mogli-425822284/"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Le liti e le violenze in casa, l’udienza già fissata e il viaggio per andare a uccidere la figlia",
+      "source_count": 4,
+      "article_count": 6,
+      "source_domains": [
+        "ansa.it",
+        "lastampa.it",
+        "repubblica.it",
+        "news.google.com"
+      ],
+      "links": [
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-la-figlia-ripeteva-voglio-stare-lontana-da-lui_01f926d1-f7b8-4cd0-98f2-6f422c7bc0c2.html",
+        "https://www.lastampa.it/cronaca/2026/12/24/news/attraversa_l_italia_per_uccidere_moglie_e_figlia_lo_avevano_denunciato_per_maltrattamenti-15836034/",
+        "https://www.repubblica.it/cronaca/2026/12/24/news/il_doppio_femminicidio_l_uomo_confessa_mi_sono_vendicato_perche_mi_hanno_rovinato_la_vita-425822615/",
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/ammazza-la-moglie-in-liguria-poi-va-fino-in-abruzzo-e-uccide-la-figlia-22enne_5461ce06-7856-46e8-afa9-259e27fc67eb.html",
+        "https://www.lastampa.it/cronaca/2026/12/23/news/omicidio_moglie_figlia_la_spezia_pescarese_liti_violenze_viaggio-15835515/"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Caregiver, la riforma è legge: un euro all’ora di assistenza e solo per pochi",
+      "source_count": 5,
+      "article_count": 5,
+      "source_domains": [
+        "repubblica.it",
+        "ilmanifesto.it",
+        "ansa.it",
+        "ilfattoquotidiano.it",
+        "laverita.info"
+      ],
+      "links": [
+        "https://www.repubblica.it/economia/2026/12/24/news/caregiver_legge_familiare_2026_novita-425823685/",
         "https://ilmanifesto.it/caregiver-una-legge-senza-risorse-la-cura-resta-un-costo-privato",
         "https://www.ansa.it/sito/notizie/politica/2026/12/23/locatelli-legge-sui-caregiver-e-una-svolta-da-fondi-certi-e-risposte_cf32189d-d4f7-456e-a53d-edf2a570ea51.html",
         "https://www.ilfattoquotidiano.it/2026/12/23/ddl-caregiver-approvato-senato-notizie/8612094/",
-        "https://www.laverita.info/governo/ddl-caregiver-approvato-senato",
-        "https://www.lastampa.it/politica/2026/12/23/news/legge_caregiver_contributi_requisiti_isee_beneficiari-15835462/"
+        "https://www.laverita.info/governo/ddl-caregiver-approvato-senato"
       ]
     },
     {
       "rank": 8,
+      "title": "Parigi, getta dalla finestra le gemelle di 3 mesi della ex: una muore. Linciato dalla folla, è grave",
+      "source_count": 5,
+      "article_count": 5,
+      "source_domains": [
+        "ilfattoquotidiano.it",
+        "ilmessaggero.it",
+        "ansa.it",
+        "lastampa.it",
+        "adnkronos.com"
+      ],
+      "links": [
+        "https://www.ilfattoquotidiano.it/2026/12/24/gemelline-pantin-terzo-piano-morte-notizie/8612556/",
+        "https://www.ilmessaggero.it/mondo/getta_gemelline_palazzo_parigi_pantin_cosa_e_successo-9970724.html",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/23/francia-uomo-getta-dalla-finestra-le-gemelline-di-3-mesi-della-sua-ex-compagna_f9cd0adb-45f9-4e82-8ab3-625b9feaa56b.html",
+        "https://www.lastampa.it/esteri/2026/12/24/news/parigi_pantin_getta_finestra_gemelle_tre_mesi_linciato-15836157/",
+        "https://www.adnkronos.com/internazionale/esteri/francia-gemelline-ex-finestra_6e1edTq8V83knAiF8ByMbr"
+      ]
+    },
+    {
+      "rank": 9,
       "title": "Morto in carcere il boss della ’ndrangheta Pino Piromalli",
       "source_count": 4,
       "article_count": 4,
@@ -163,36 +183,21 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "Clint Eastwood spiegato ai ragazzi in cinque film (e cinque generi)",
-      "source_count": 3,
+      "rank": 10,
+      "title": "Ucraina-Russia, tregua di Natale in vigore. Telefonata tra Papa Leone XIV e Zelensky: \"Sia l'inizio della de-escalation\"",
+      "source_count": 4,
       "article_count": 4,
       "source_domains": [
-        "lastampa.it",
+        "ansa.it",
         "repubblica.it",
-        "news.google.com"
+        "adnkronos.com",
+        "lastampa.it"
       ],
       "links": [
-        "https://www.lastampa.it/spettacoli/2026/12/23/news/clint_eastwood_film_piu_belli_sondaggio_vota_preferito-15835598/",
-        "https://www.repubblica.it/spettacoli/cinema/2026/12/23/news/addio_clint_eastwood_migliori_film-425821318/",
-        "https://www.repubblica.it/spettacoli/cinema/2026/12/23/news/clint_eastwood_morto_musica_jazz_bird-425820440/",
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tdlNSa05HakFieHhqZFBDODQwbXNESTd5YUNVUUhiT0l0Uk1PdFVHUzNXcnZodEN4NG80X1llcWtRNHY2Y2phTzZlcEdzZzRWNkc1YnpwRVo0S3UyemFrS0VQdG1id3dycHc?oc=5"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "È stato recuperato il corpo della 21esima persona morta nel naufragio a Lampedusa",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
-        "ilmanifesto.it",
-        "ilsole24ore.com",
-        "news.google.com"
-      ],
-      "links": [
-        "https://ilmanifesto.it/recuperato-un-altro-corpo-a-lampedusa-due-i-dispersi",
-        "https://www.ilsole24ore.com/art/naufragio-lampedusa-ritrovato-cadavere-e-21esima-vittima-AJC0qDvC",
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQnlVc044bkxPS0ZzS0w0RHJFN29wNExWZ0R3ZkxoX3BWd1NFVUE4VVdhdVZpNWE2WUk1QTBMTThJWFNLSWo0WW44NXRDRGxiMTVZUXA4X28zV3dET2QwcDkwQ2NJME5rSkFBMGhxb0FJYlg4ZDhNbld1S3NiSGg0cUl6NS1INkM5dTZtVkVTZw?oc=5"
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/24/zelensky-la-tregua-sia-estesa-ininterrottamente-per-due-settimane_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
+        "https://www.repubblica.it/esteri/2026/12/24/diretta/guerra_ucraina_russia_news_oggi-425823206/",
+        "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-tregua-natale_8ZmIx8TTQVYxERvvaW3fD",
+        "https://www.lastampa.it/cronaca/2026/12/23/news/telefonata_leone-zelensky_la_tregua_di_natale_sia_l_inizio_della_pace-15835938/"
       ]
     }
   ]
