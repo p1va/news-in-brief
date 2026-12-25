@@ -1,40 +1,18 @@
 {
   "date": "2026-12-25",
-  "generated_at": "Fri 25 Dec 19:47",
+  "generated_at": "Fri 25 Dec 22:51",
   "stories": [
     {
       "rank": 1,
-      "title": "Papa Leone XIV, la messa di Natale: «Le guerre non sono un destino ineluttabile. L'umanità impotente a guarire le ferite causate da sola»",
-      "source_count": 8,
-      "article_count": 9,
-      "source_domains": [
-        "adnkronos.com",
-        "ilfattoquotidiano.it",
-        "ansa.it",
-        "repubblica.it",
-        "ilmessaggero.it",
-        "lastampa.it",
-        "laverita.info",
-        "agi.it"
-      ],
-      "links": [
-        "https://www.adnkronos.com/cronaca/papa-leone-xiv-omelia-natale_1WDxZ37Sk9BwIDlA8YfxQx",
-        "https://www.ilfattoquotidiano.it/2026/12/25/papa-leone-xiv-omelia-natale-pace-notizie/8612862/",
-        "https://www.ansa.it/vaticano/notizie/2026/12/24/il-papa-alla-messa-di-natale-a-san-pietro-servire-lumanita-dove-e-ferita_d41bd0d7-768b-43ea-b5c8-b65bdaea948d.html",
-        "https://www.repubblica.it/cronaca/2026/12/24/news/messa_natale_2026_papa_leone_san_pietro-425824920/",
-        "https://www.adnkronos.com/cronaca/santa-messa-notte-natale-papa-leone-san-pietro_3mt3lAHMp556OfJtJ6mmAL"
-      ]
-    },
-    {
-      "rank": 2,
       "title": "Il Papa scuote il mondo a Natale: “Il buio dei bambini tra guerre, fame e violenze”",
-      "source_count": 7,
-      "article_count": 7,
+      "source_count": 8,
+      "article_count": 8,
       "source_domains": [
         "ilfattoquotidiano.it",
         "ansa.it",
         "laverita.info",
         "ilmessaggero.it",
+        "adnkronos.com",
         "lastampa.it",
         "repubblica.it",
         "ilsole24ore.com"
@@ -44,11 +22,11 @@
         "https://www.ansa.it/vaticano/notizie/2026/12/25/il-papa-guerre-ingiustizie-e-tecnologie-disprezzano-il-volto-umano-_58e2e95f-65c4-4d2a-962b-619938cca9a3.html",
         "https://www.laverita.info/chiesa-e-fede/leone-xiv-natale-urbi-orbi",
         "https://www.ilmessaggero.it/vaticano/papa_leone_urbi_orbi_natale_gaza_ucraina_putin_trump_guerra-9971167.html",
-        "https://www.lastampa.it/esteri/2026/12/25/news/leone_in_ucraina_gaza_e_sudan_i_bambini_soffrono_per_guerre_interminabili_e_crisi_umanitarie-15836437/"
+        "https://www.adnkronos.com/cronaca/papa-leone-xiv-omelia-natale_1WDxZ37Sk9BwIDlA8YfxQx"
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "Nexi, attacco hacker: rubati dati delle carte e codici di sicurezza. Ecco quali",
       "source_count": 7,
       "article_count": 7,
@@ -70,48 +48,28 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "Stubb: 'Il drone abbattuto la notte del 23 dicembre era un missile russo'",
       "source_count": 6,
-      "article_count": 6,
+      "article_count": 7,
       "source_domains": [
+        "adnkronos.com",
         "ilfattoquotidiano.it",
         "ansa.it",
-        "adnkronos.com",
         "ilmessaggero.it",
         "lastampa.it",
         "news.google.com"
       ],
       "links": [
+        "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-tregua-natale-guerra-news_6wjnbGB3FTwxj4KJ8pmSoK",
         "https://www.ilfattoquotidiano.it/2026/12/25/in-finlandia-abbattuto-un-missile-da-crociera-russo-helsinki-grave-ma-non-e-minaccia-militare-nato-e-ue-parlano-di-provocazione-sconsiderata/8612931/",
         "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html",
         "https://www.adnkronos.com/internazionale/esteri/finlandia-missile-russia-abbattuto_4m4HmPcyCthaX9qbMA9M2h",
-        "https://www.ilmessaggero.it/mondo/finlandia_missile_russo_drone_obiettivo_dove_era_diretto_abbattuto_210_secondi_prima_impatto-9971161.html",
-        "https://www.lastampa.it/esteri/2026/12/25/diretta/guerra_russia_ucraina_news_oggi-15836350/"
+        "https://www.ilmessaggero.it/mondo/finlandia_missile_russo_drone_obiettivo_dove_era_diretto_abbattuto_210_secondi_prima_impatto-9971161.html"
       ]
     },
     {
-      "rank": 5,
-      "title": "Kiev: cessate il fuoco violato, ci sono morti. Putin: Zelensky non è legittimato a firmare una pace",
-      "source_count": 5,
-      "article_count": 6,
-      "source_domains": [
-        "ansa.it",
-        "repubblica.it",
-        "lastampa.it",
-        "laverita.info",
-        "news.google.com"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/mondo/2026/12/25/trump-ho-sentito-putin-e-zelensky-speriamo-che-laccordo-regga_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
-        "https://www.repubblica.it/esteri/2026/12/25/diretta/guerra_ucraina_russia_news_oggi-425824945/",
-        "https://www.ansa.it/sito/notizie/mondo/2026/12/24/putin-nessuno-ci-ha-chiesto-di-prolungare-la-tregua.-e-mette-in-dubbio-la-legittimita-di-zelensky-per_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
-        "https://www.lastampa.it/esteri/2026/12/24/diretta/guerra_russia_ucraina_news_oggi-15836019/",
-        "https://www.laverita.info/mondo/putin-pace-tregua-ucraina"
-      ]
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "title": "Pechino agli Usa: 'Cessino le minacce di ricorso alla forza contro Cuba'",
       "source_count": 5,
       "article_count": 6,
@@ -131,25 +89,7 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "Trump dice che deciderà nelle prossime settimane se attaccare Cuba",
-      "source_count": 4,
-      "article_count": 4,
-      "source_domains": [
-        "repubblica.it",
-        "ilmessaggero.it",
-        "ansa.it",
-        "news.google.com"
-      ],
-      "links": [
-        "https://www.repubblica.it/esteri/2026/12/25/news/alta_tensione_su_cuba_cina_e_russia_ammoniscono_trump_ci_saranno_conseguenze_a_un_attacco_usa-425825089/",
-        "https://www.ilmessaggero.it/mondo/cuba_attacco_usa_trump_cosa_ha_detto-9971025.html",
-        "https://www.ansa.it/sito/notizie/mondo/2026/12/24/trump-valuteremo-se-agire-su-cuba-nelle-prossime-settimane_9b455e6f-26c6-4cb6-9b84-aa3520ee0d60.html",
-        "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qTzRUQzB4MnJJT2dyX1hrUlVpZER0aDZMR3Zia0xUcHl5MGltLW9DTDBYbXo2SkZYYkVOcUJkMmJ4ZFR2XzdpQkNkSzlubE5UcHQxbGdvdS04NGJuZVEyTDZCS0xRcjNrQVBwdWY1SQ?oc=5"
-      ]
-    },
-    {
-      "rank": 8,
+      "rank": 5,
       "title": "Soffocato da un boccone, muore durante la cena di Natale a 49 anni",
       "source_count": 4,
       "article_count": 4,
@@ -167,7 +107,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
       "title": "Re Carlo e i pericoli dell'IA: \"La tecnologia non deve spegnere la luce dell'uomo\"",
       "source_count": 4,
       "article_count": 4,
@@ -185,19 +125,68 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "Il video in cui l’amministratrice delegata di Gucci dice: «Abbiamo fregato il consumatore»",
+      "rank": 7,
+      "title": "Ultime ore di tregua per il Natale tra Russia e Ucraina. Mosca denuncia violazioni",
       "source_count": 3,
-      "article_count": 3,
+      "article_count": 4,
       "source_domains": [
-        "repubblica.it",
         "ansa.it",
+        "repubblica.it",
         "news.google.com"
       ],
       "links": [
-        "https://www.repubblica.it/economia/2026/12/25/news/gucci_gaffe_manager_aziende-425825319/",
-        "https://www.ansa.it/sito/notizie/economia/2026/12/24/esposto-del-codacons-allantitrust-sul-caso-gucci-marmont_83a479ff-0682-4aa6-a46b-b40ae909c00c.html",
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOenViaDVDR0hsdEdtbDZOSzJ0aF9VUFUyUHdobzdYOVBCVG14ajExQ2lxeGpoTU5kQ3EtdmstZVpXck9uLWRxY25NbTlYQmgtZnFmZlVlMjdnaHZMVVVtLVJ4YTJSX0tBdkFGSGJqd2o5MEI4d0pzanI2RHJkV2tiQ0R6T0dJcE9IRDctMlRzVQ?oc=5"
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/25/kiev-raid-russo-in-zaporizhzhia-nonostante-le-tregua-una-donna-uccisa_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/25/trump-ho-sentito-putin-e-zelensky-speriamo-che-laccordo-regga_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
+        "https://www.repubblica.it/esteri/2026/12/25/diretta/guerra_ucraina_russia_news_oggi-425824945/",
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmYVJ5cVJDc05rVVZYUFV1YUttbGp0czFkOF83dWtZU3hHVUtiSVd4VGdRdF9yYm9VS0VQQjY3ZFFScG13QjF5ak9BVHV6Y29wVmItSzVfd1FmTmduRG12TldZUl9vMVlvZXJlODB2RlhlT05QdGlj?oc=5"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Cervino, salvato l’alpinista bloccato a 3.700 metri: “Non avrebbe resistito a un’altra notte”",
+      "source_count": 3,
+      "article_count": 3,
+      "source_domains": [
+        "adnkronos.com",
+        "torino.repubblica.it",
+        "lastampa.it"
+      ],
+      "links": [
+        "https://www.adnkronos.com/cronaca/cervino-alpinista-salvataggio-elicottero_2opjaSbVkhT1K5WBaOCVSt",
+        "https://torino.repubblica.it/cronaca/2026/12/25/news/cervino-alpinista-bloccato-cresta-leone-425825445/",
+        "https://www.lastampa.it/aosta/2026/12/25/news/bloccato_a_3700_metri_sul_cervino_chiede_aiuto_la_notte_di_natale_forte_vento_difficili_soccorsi-15836482/"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Mobili, elettrodomestici e musica: tutti i bonus in Manovra per il 2027",
+      "source_count": 3,
+      "article_count": 3,
+      "source_domains": [
+        "adnkronos.com",
+        "lastampa.it",
+        "ilsole24ore.com"
+      ],
+      "links": [
+        "https://www.adnkronos.com/economia/bonus-manovra-2027-mobili-elettrodomestici-musica_58rVB8YeGQcHfbT1gCveiW",
+        "https://www.lastampa.it/tuttosoldi/2026/12/25/news/casa_2027_bonus_edilizi-15836284/",
+        "https://www.ilsole24ore.com/art/dagli-incentivi-nuovo-bonus-mamme-ecco-come-cambia-lavoro-AJ8NuovC"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Riccardo Pizzuti è morto, addio al \"cattivo\" dei film di Bud Spencer e Terence Hill: aveva 91 anni",
+      "source_count": 3,
+      "article_count": 3,
+      "source_domains": [
+        "ilfattoquotidiano.it",
+        "adnkronos.com",
+        "ilmessaggero.it"
+      ],
+      "links": [
+        "https://www.ilfattoquotidiano.it/2026/12/25/e-morto-riccardo-pizzuti-lo-storico-cattivo-di-bud-spencer-e-terence-hill-invento-il-pugno-a-martello/8612936/",
+        "https://www.adnkronos.com/spettacoli/riccardo-pizzuti-terecnde-hill-bud-spencer_5pEQyRHiehlEeORiTn66XQ",
+        "https://www.ilmessaggero.it/spettacoli/cinema/riccardo_pizzuti_morto_attore_bud_spencer_terence_hill-9971174.html"
       ]
     }
   ]
