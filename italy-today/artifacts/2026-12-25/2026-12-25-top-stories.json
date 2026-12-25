@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "generated_at": "Fri 25 Dec 22:51",
+  "generated_at": "Fri 25 Dec 23:56",
   "stories": [
     {
       "rank": 1,
@@ -49,27 +49,6 @@
     },
     {
       "rank": 3,
-      "title": "Stubb: 'Il drone abbattuto la notte del 23 dicembre era un missile russo'",
-      "source_count": 6,
-      "article_count": 7,
-      "source_domains": [
-        "adnkronos.com",
-        "ilfattoquotidiano.it",
-        "ansa.it",
-        "ilmessaggero.it",
-        "lastampa.it",
-        "news.google.com"
-      ],
-      "links": [
-        "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-tregua-natale-guerra-news_6wjnbGB3FTwxj4KJ8pmSoK",
-        "https://www.ilfattoquotidiano.it/2026/12/25/in-finlandia-abbattuto-un-missile-da-crociera-russo-helsinki-grave-ma-non-e-minaccia-militare-nato-e-ue-parlano-di-provocazione-sconsiderata/8612931/",
-        "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html",
-        "https://www.adnkronos.com/internazionale/esteri/finlandia-missile-russia-abbattuto_4m4HmPcyCthaX9qbMA9M2h",
-        "https://www.ilmessaggero.it/mondo/finlandia_missile_russo_drone_obiettivo_dove_era_diretto_abbattuto_210_secondi_prima_impatto-9971161.html"
-      ]
-    },
-    {
-      "rank": 4,
       "title": "Pechino agli Usa: 'Cessino le minacce di ricorso alla forza contro Cuba'",
       "source_count": 5,
       "article_count": 6,
@@ -89,7 +68,47 @@
       ]
     },
     {
+      "rank": 4,
+      "title": "Ultime ore di tregua per il Natale tra Russia e Ucraina. Mosca denuncia violazioni",
+      "source_count": 5,
+      "article_count": 6,
+      "source_domains": [
+        "repubblica.it",
+        "lastampa.it",
+        "adnkronos.com",
+        "ansa.it",
+        "news.google.com"
+      ],
+      "links": [
+        "https://www.repubblica.it/esteri/2026/12/26/diretta/guerra_ucraina_russia_news_oggi-425826150/",
+        "https://www.lastampa.it/esteri/2026/12/26/diretta/guerra_russia_ucraina_news_oggi-15836615/",
+        "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-tregua-natale-guerra-news_6wjnbGB3FTwxj4KJ8pmSoK",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/25/kiev-raid-russo-in-zaporizhzhia-nonostante-le-tregua-una-donna-uccisa_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/25/trump-ho-sentito-putin-e-zelensky-speriamo-che-laccordo-regga_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html"
+      ]
+    },
+    {
       "rank": 5,
+      "title": "Stubb: 'Il drone abbattuto la notte del 23 dicembre era un missile russo'",
+      "source_count": 5,
+      "article_count": 5,
+      "source_domains": [
+        "ilfattoquotidiano.it",
+        "ansa.it",
+        "adnkronos.com",
+        "ilmessaggero.it",
+        "news.google.com"
+      ],
+      "links": [
+        "https://www.ilfattoquotidiano.it/2026/12/25/in-finlandia-abbattuto-un-missile-da-crociera-russo-helsinki-grave-ma-non-e-minaccia-militare-nato-e-ue-parlano-di-provocazione-sconsiderata/8612931/",
+        "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html",
+        "https://www.adnkronos.com/internazionale/esteri/finlandia-missile-russia-abbattuto_4m4HmPcyCthaX9qbMA9M2h",
+        "https://www.ilmessaggero.it/mondo/finlandia_missile_russo_drone_obiettivo_dove_era_diretto_abbattuto_210_secondi_prima_impatto-9971161.html",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc21oVzdFakxSVzRxdFdGS3Y0RGNlOGRXN0VOWmZNdXdNQTd3R25mclMzdFliaUJaUjdFQlVhTmo2eE56bWRRTDVIVUpPYmRWRnVIWUY0NWNkVDREX3pHWTRIUWhJRUJPRlVSamgxa2wyZHg5OElfOXQxNElMeXllekR4c3ozS3JTZWRxeQ?oc=5"
+      ]
+    },
+    {
+      "rank": 6,
       "title": "Soffocato da un boccone, muore durante la cena di Natale a 49 anni",
       "source_count": 4,
       "article_count": 4,
@@ -107,7 +126,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "Re Carlo e i pericoli dell'IA: \"La tecnologia non deve spegnere la luce dell'uomo\"",
       "source_count": 4,
       "article_count": 4,
@@ -122,23 +141,6 @@
         "https://www.lastampa.it/esteri/2026/12/25/news/il_messaggio_di_re_carlo_per_natale_l_intelligenza_artificiale_non_eclissi_l_umanita-15836583/",
         "https://www.ansa.it/sito/notizie/mondo/2026/12/25/re-carlo-iii-le-nuove-tecnologie-non-devono-eclissare-la-nostra-umanita_5e22eaaa-9622-4f23-95b3-ebe80f1560ed.html",
         "https://www.repubblica.it/esteri/2026/12/25/news/il_discorso_di_natale_di_carlo_iii_la_tecnologia_non_eclissi_la_luce_della_nostra_umanita-425825813/"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Ultime ore di tregua per il Natale tra Russia e Ucraina. Mosca denuncia violazioni",
-      "source_count": 3,
-      "article_count": 4,
-      "source_domains": [
-        "ansa.it",
-        "repubblica.it",
-        "news.google.com"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/mondo/2026/12/25/kiev-raid-russo-in-zaporizhzhia-nonostante-le-tregua-una-donna-uccisa_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
-        "https://www.ansa.it/sito/notizie/mondo/2026/12/25/trump-ho-sentito-putin-e-zelensky-speriamo-che-laccordo-regga_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
-        "https://www.repubblica.it/esteri/2026/12/25/diretta/guerra_ucraina_russia_news_oggi-425824945/",
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmYVJ5cVJDc05rVVZYUFV1YUttbGp0czFkOF83dWtZU3hHVUtiSVd4VGdRdF9yYm9VS0VQQjY3ZFFScG13QjF5ak9BVHV6Y29wVmItSzVfd1FmTmduRG12TldZUl9vMVlvZXJlODB2RlhlT05QdGlj?oc=5"
       ]
     },
     {
