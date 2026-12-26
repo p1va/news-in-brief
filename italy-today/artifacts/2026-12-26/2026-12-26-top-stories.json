@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated_at": "Sat 26 Dec 18:05",
+  "generated_at": "Sat 26 Dec 21:46",
   "stories": [
     {
       "rank": 1,
@@ -29,8 +29,8 @@
     {
       "rank": 2,
       "title": "Padre, madre e figlio di 8 anni morti intossicati nel Cagliaritano",
-      "source_count": 7,
-      "article_count": 7,
+      "source_count": 8,
+      "article_count": 8,
       "source_domains": [
         "ansa.it",
         "adnkronos.com",
@@ -38,7 +38,8 @@
         "ilmessaggero.it",
         "lastampa.it",
         "ilsole24ore.com",
-        "agi.it"
+        "agi.it",
+        "news.google.com"
       ],
       "links": [
         "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/padre-madre-e-figlio-di-8-anni-morti-intossicati-nel-cagliaritano_8839a765-3e80-47c6-a22e-9856f0753d61.html",
@@ -50,9 +51,9 @@
     },
     {
       "rank": 3,
-      "title": "Roma, ​studente di 19 anni palestinese rapinato e accoltellato da una banda di 10 ragazzi a Termini: era con la fidanzata, ricoverato in codice rosso",
+      "title": "Roma, studente 19enne rapinato e accoltellato da 10 giovani a Termini",
       "source_count": 7,
-      "article_count": 7,
+      "article_count": 8,
       "source_domains": [
         "ansa.it",
         "lastampa.it",
@@ -63,15 +64,35 @@
         "agi.it"
       ],
       "links": [
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/studente-19enne-accoltellato-dal-branco-alla-stazione-termini-fermate-due_766687a2-cc42-4194-9115-2901e1d70590.html",
         "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/studente-19enne-rapinato-e-accoltellato-da-una-banda-di-ragazzi-a-termini_766687a2-cc42-4194-9115-2901e1d70590.html",
         "https://www.lastampa.it/cronaca/2026/12/26/news/roma_termini_studente_palestinese_derubato_accoltellato-15836750/",
         "https://www.adnkronos.com/cronaca/roma-19-accoltellato-banda_7EgTxDmGy7Jqzc2syN1v7f",
-        "https://www.ilfattoquotidiano.it/2026/12/26/accerchiato-e-accoltellato-vicino-alla-stazione-termini-di-roma-19enne-rapinato-di-orologio-e-cellulare/8613089/",
-        "https://roma.repubblica.it/cronaca/2026/12/26/news/aggressione_rapina_davanti_stazione_termini_grave_studente_palestinese-425826579/"
+        "https://www.ilfattoquotidiano.it/2026/12/26/accerchiato-e-accoltellato-vicino-alla-stazione-termini-di-roma-19enne-rapinato-di-orologio-e-cellulare/8613089/"
       ]
     },
     {
       "rank": 4,
+      "title": "Allarme a Cuba, avvistata nave da guerra Usa. L’Avana: “Se fanno un passo falso ci sarà l’inferno”",
+      "source_count": 5,
+      "article_count": 6,
+      "source_domains": [
+        "laverita.info",
+        "ilmessaggero.it",
+        "lastampa.it",
+        "repubblica.it",
+        "news.google.com"
+      ],
+      "links": [
+        "https://www.laverita.info/mondo/nave-usa-cuba-trump",
+        "https://www.ilmessaggero.it/mondo/cuba_guerra_usa_nave_aerei_americani_attacco_imminente_cosa_succede-9971404.html",
+        "https://www.ilmessaggero.it/mondo/cuba_nave_guerra_usa_aerei_americani_attacco_cosa_succede-9971404.html",
+        "https://www.lastampa.it/esteri/2026/12/26/news/cuba_avvistata_nave_guerra_americana_uss_hershel_woody_williams-15836630/",
+        "https://www.repubblica.it/esteri/2026/12/26/news/cuba_nave_guerra_usa-425826176/"
+      ]
+    },
+    {
+      "rank": 5,
       "title": "Tregua finita, subito una notte di attacchi russi: un morto, 13 feriti e mezza Kiev è senz’acqua",
       "source_count": 5,
       "article_count": 5,
@@ -91,7 +112,27 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "title": "Missile russo in Finlandia, il mistero della rotta e quei 210 secondi dalla guerra con la Nato: le due ipotesi e il nodo dell'orario",
+      "source_count": 5,
+      "article_count": 5,
+      "source_domains": [
+        "repubblica.it",
+        "laverita.info",
+        "ilmessaggero.it",
+        "ansa.it",
+        "news.google.com"
+      ],
+      "links": [
+        "https://www.repubblica.it/esteri/2026/12/26/news/missile_russo_putin_finlandia_abbattuto_ue_nato_europa_intenzionale_elezioni-425826954/",
+        "https://www.laverita.info/mondo/missile-kh101-finlandia",
+        "https://www.ilmessaggero.it/mondo/missile_russo_finlandia_cosa_non_torna_mistero_rotta_orario_guerra_nato-9971410.html",
+        "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html",
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Vd3hlS01QeFlmUS1DNjNUcmpiOGY3NlVFQmlsaVAyUTJHVk56THdsREt1bDB6M2Fra2x0VFRZdDJ4OHV3NXIzNU5iU1hObGF6aXptU3VoNUdrU1hhVzhFc3JiWHlILUl4UjNCTzZjazF5NkUtVGR3OWVn?oc=5"
+      ]
+    },
+    {
+      "rank": 7,
       "title": "Duplice femminicidio, convalidato l'arresto del 49enne",
       "source_count": 4,
       "article_count": 5,
@@ -110,26 +151,7 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "Allarme a Cuba, avvistata nave da guerra Usa. L’Avana: “Se fanno un passo falso ci sarà l’inferno”",
-      "source_count": 4,
-      "article_count": 5,
-      "source_domains": [
-        "laverita.info",
-        "ilmessaggero.it",
-        "lastampa.it",
-        "repubblica.it"
-      ],
-      "links": [
-        "https://www.laverita.info/mondo/nave-usa-cuba-trump",
-        "https://www.ilmessaggero.it/mondo/cuba_guerra_usa_nave_aerei_americani_attacco_imminente_cosa_succede-9971404.html",
-        "https://www.ilmessaggero.it/mondo/cuba_nave_guerra_usa_aerei_americani_attacco_cosa_succede-9971404.html",
-        "https://www.lastampa.it/esteri/2026/12/26/news/cuba_avvistata_nave_guerra_americana_uss_hershel_woody_williams-15836630/",
-        "https://www.repubblica.it/esteri/2026/12/26/news/cuba_nave_guerra_usa-425826176/"
-      ]
-    },
-    {
-      "rank": 7,
+      "rank": 8,
       "title": "Si rompe il ghiaccio, turisti italiani finiscono nel lago di St. Moritz",
       "source_count": 4,
       "article_count": 4,
@@ -144,24 +166,6 @@
         "https://www.ilmessaggero.it/mondo/st_moritz_cede_ghiaccio_italiani_feriti_acque_gelide_cosa_e_successo-9971437.html",
         "https://www.lastampa.it/cronaca/2026/12/26/news/st_moritz_ghiaccio_lago_italiani_feriti-15836618/",
         "https://www.ilsole24ore.com/art/cede-ghiaccio-lago-st-moritz-feriti-lievi-un-gruppo-italiani-AJPGrMxC"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Missile russo in Finlandia, il mistero della rotta e quei 210 secondi dalla guerra con la Nato: le due ipotesi e il nodo dell'orario",
-      "source_count": 4,
-      "article_count": 4,
-      "source_domains": [
-        "repubblica.it",
-        "laverita.info",
-        "ilmessaggero.it",
-        "ansa.it"
-      ],
-      "links": [
-        "https://www.repubblica.it/esteri/2026/12/26/news/missile_russo_putin_finlandia_abbattuto_ue_nato_europa_intenzionale_elezioni-425826954/",
-        "https://www.laverita.info/mondo/missile-kh101-finlandia",
-        "https://www.ilmessaggero.it/mondo/missile_russo_finlandia_cosa_non_torna_mistero_rotta_orario_guerra_nato-9971410.html",
-        "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html"
       ]
     },
     {
@@ -184,18 +188,20 @@
     },
     {
       "rank": 10,
-      "title": "'Bentornati al Sud' è il film più visto del 25 dicembre",
-      "source_count": 3,
-      "article_count": 3,
+      "title": "Incidente in parapendio, Camilla Leoni muore a 24 anni: è precipitata durante un volo in tandem, illeso l'istruttore",
+      "source_count": 4,
+      "article_count": 4,
       "source_domains": [
+        "adnkronos.com",
+        "ilmessaggero.it",
         "ilfattoquotidiano.it",
-        "repubblica.it",
-        "adnkronos.com"
+        "lastampa.it"
       ],
       "links": [
-        "https://www.ilfattoquotidiano.it/2026/12/26/bentornati-al-sud-box-office-natale-notizie/8613258/",
-        "https://www.repubblica.it/spettacoli/cinema/2026/12/26/news/cinema_natale_boxoffice_benvenuti_al_sud_avengers_doomsday_jumanji-425826663/",
-        "https://www.adnkronos.com/spettacoli/box-office-natale-bentornati-sud_4zrryASswzjpGuLIz0Wu57"
+        "https://www.adnkronos.com/cronaca/camilla-leoni-morta-parapendio-cittiglio-varese_4JJP3Njxz301Ni27yE6HXM",
+        "https://www.ilmessaggero.it/italia/camilla_leoni_morta_parapendio_tandem_varese-9971911.html",
+        "https://www.ilfattoquotidiano.it/2026/12/26/incidente-parapendio-cittiglio-varese-notizie/8613214/",
+        "https://www.lastampa.it/cronaca/2026/12/26/news/precipita_con_il_parapendio_nel_varesotto_morta_una_ragazza_di_24_anni-15836781/"
       ]
     }
   ]
