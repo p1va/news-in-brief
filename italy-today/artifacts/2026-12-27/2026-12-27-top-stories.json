@@ -1,29 +1,51 @@
 {
   "date": "2026-12-27",
-  "generated_at": "Sun 27 Dec 22:10",
+  "generated_at": "Sun 27 Dec 22:57",
   "stories": [
     {
       "rank": 1,
       "title": "Urne aperte in Serbia per eleggere il nuovo presidente, verso una nuova vittoria degli studenti",
-      "source_count": 5,
-      "article_count": 7,
+      "source_count": 7,
+      "article_count": 9,
       "source_domains": [
         "ansa.it",
+        "repubblica.it",
         "ilfattoquotidiano.it",
+        "lastampa.it",
         "laverita.info",
         "adnkronos.com",
         "news.google.com"
       ],
       "links": [
         "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-della-lista-studenti-eletto-presidente-della-serbia_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
+        "https://www.repubblica.it/esteri/2026/12/27/news/serbia_nuovo_presidente_radomir_saicic_vincono_gli_studenti_crolla_affluenza-425829309/",
         "https://www.ilfattoquotidiano.it/2026/12/27/elezioni-serbia-saicic-presidente-notizie/8613858/",
-        "https://www.laverita.info/video/mondo-video/elezioni-presidenziali-serbia",
-        "https://www.ansa.it/sito/notizie/mondo/2026/12/26/la-serbia-elegge-il-nuovo-presidente-verso-una-nuova-vittoria-degli-studenti_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
-        "https://www.adnkronos.com/internazionale/esteri/serbia-elezioni-2026-news-oggi_F4cZrFnlZqQutsOuOZaZv"
+        "https://www.lastampa.it/esteri/2026/12/27/news/radomir_saicic_della_lista_studentesca_eletto_presidente_della_serbia_con_l_837_dei_voti-15837518/",
+        "https://www.laverita.info/video/mondo-video/elezioni-presidenziali-serbia"
       ]
     },
     {
       "rank": 2,
+      "title": "Six Kings Slam, Musetti liquida Medvedev in 2 set: ora c’è Alcaraz. Bene anche Zverev",
+      "source_count": 5,
+      "article_count": 7,
+      "source_domains": [
+        "adnkronos.com",
+        "repubblica.it",
+        "ansa.it",
+        "ilmessaggero.it",
+        "lastampa.it"
+      ],
+      "links": [
+        "https://www.adnkronos.com/internazionale/esteri/six-kings-slam-zverev-batte-ruud_1Gx4GToviE9SMSx6761T6K",
+        "https://www.repubblica.it/sport/tennis/2026/12/27/news/musetti_medvedev_alcaraz_six_kings_slam-425829244/",
+        "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/tennis-six-kings-slam-musetti-batte-medvedev-e-va-in-semifinale-con-alcaraz_160daab4-73d8-443d-8607-385b828ba633.html",
+        "https://www.adnkronos.com/sport/six-kings-slam-musetti-batte-medvedev_24cRQ3VOiZzIY7aiNljFdk",
+        "https://www.ilmessaggero.it/sport/schede/musetti_alcaraz_quando_giocano_dove_vedere_semifinale_six_kings_slam_in_tv-9973575.html"
+      ]
+    },
+    {
+      "rank": 3,
       "title": "Ucraina: Putin non ferma i raid ma evoca la pace, 'mi fido di Trump'",
       "source_count": 5,
       "article_count": 6,
@@ -43,7 +65,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "Cremona, lite tra giovani in piazza: accoltellato ragazzo di 23 anni, è gravissimo",
       "source_count": 5,
       "article_count": 6,
@@ -60,25 +82,6 @@
         "https://milano.repubblica.it/cronaca/2026/12/27/news/cremona_lite_giovani_accoltellato_ragazzo_gravissimo-425828415/",
         "https://www.ilmessaggero.it/italia/ragazzo_ferito_gravissimo_martignana_di_po_come_sta_lite_giovani_oggi-9973298.html",
         "https://www.ansa.it/sito/notizie/flash/2026/12/27/-lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo-_4889ca72-ea7e-4770-bf4c-68f7884159b2.html"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Musetti batte Medvedev e vola in semifinale al Six Kings Slam",
-      "source_count": 4,
-      "article_count": 5,
-      "source_domains": [
-        "adnkronos.com",
-        "ansa.it",
-        "ilmessaggero.it",
-        "repubblica.it"
-      ],
-      "links": [
-        "https://www.adnkronos.com/internazionale/esteri/six-kings-slam-zverev-batte-ruud_1Gx4GToviE9SMSx6761T6K",
-        "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/tennis-six-kings-slam-musetti-batte-medvedev-e-va-in-semifinale-con-alcaraz_160daab4-73d8-443d-8607-385b828ba633.html",
-        "https://www.adnkronos.com/sport/six-kings-slam-musetti-batte-medvedev_24cRQ3VOiZzIY7aiNljFdk",
-        "https://www.ilmessaggero.it/sport/schede/musetti_alcaraz_quando_giocano_dove_vedere_semifinale_six_kings_slam_in_tv-9973575.html",
-        "https://www.repubblica.it/sport/tennis/2026/12/27/diretta/diretta_musetti_medvedev_six_kings_slam-425828739/"
       ]
     },
     {
@@ -173,18 +176,20 @@
     },
     {
       "rank": 10,
-      "title": "Lo spettro del blitz su Cuba, nave Usa avvistata al largo dell'isola",
-      "source_count": 3,
-      "article_count": 3,
+      "title": "Anche il Papa ha un cane, si chiama Max ed è un cucciolo di chow chow",
+      "source_count": 4,
+      "article_count": 4,
       "source_domains": [
-        "adnkronos.com",
         "ansa.it",
-        "repubblica.it"
+        "repubblica.it",
+        "ilmessaggero.it",
+        "adnkronos.com"
       ],
       "links": [
-        "https://www.adnkronos.com/internazionale/esteri/cuba-usa-ultime-news-oggi-27-dicembre_XHAnmGCJ0jrcGkOqNXRUq",
-        "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html",
-        "https://www.repubblica.it/esteri/2026/12/27/news/navi_da_guerra_esercitazioni_usa_cuba_alta_tensione-425827576/"
+        "https://www.ansa.it/vaticano/notizie/2026/12/27/un-cane-in-dono-a-leone-arriva-max-nellappartamento-del-papa_f04d7baa-c803-461f-bf82-14b015d6f688.html",
+        "https://www.repubblica.it/vaticano/2026/12/27/news/papa_leone_cane_max_bianco_chow_chow-425829034/",
+        "https://www.ilmessaggero.it/vaticano/papa_leone_xvi_cane_max-9973535.html",
+        "https://www.adnkronos.com/cronaca/papa-ha-un-cane-si-chiama-max_1TswKNC66aFJjDx27vsoe2"
       ]
     }
   ]
