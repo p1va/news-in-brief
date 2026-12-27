@@ -1,9 +1,29 @@
 {
   "date": "2026-12-27",
-  "generated_at": "Sun 27 Dec 18:33",
+  "generated_at": "Sun 27 Dec 22:10",
   "stories": [
     {
       "rank": 1,
+      "title": "Urne aperte in Serbia per eleggere il nuovo presidente, verso una nuova vittoria degli studenti",
+      "source_count": 5,
+      "article_count": 7,
+      "source_domains": [
+        "ansa.it",
+        "ilfattoquotidiano.it",
+        "laverita.info",
+        "adnkronos.com",
+        "news.google.com"
+      ],
+      "links": [
+        "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-della-lista-studenti-eletto-presidente-della-serbia_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
+        "https://www.ilfattoquotidiano.it/2026/12/27/elezioni-serbia-saicic-presidente-notizie/8613858/",
+        "https://www.laverita.info/video/mondo-video/elezioni-presidenziali-serbia",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/26/la-serbia-elegge-il-nuovo-presidente-verso-una-nuova-vittoria-degli-studenti_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
+        "https://www.adnkronos.com/internazionale/esteri/serbia-elezioni-2026-news-oggi_F4cZrFnlZqQutsOuOZaZv"
+      ]
+    },
+    {
+      "rank": 2,
       "title": "Ucraina: Putin non ferma i raid ma evoca la pace, 'mi fido di Trump'",
       "source_count": 5,
       "article_count": 6,
@@ -23,7 +43,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "Cremona, lite tra giovani in piazza: accoltellato ragazzo di 23 anni, è gravissimo",
       "source_count": 5,
       "article_count": 6,
@@ -43,7 +63,26 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "title": "Musetti batte Medvedev e vola in semifinale al Six Kings Slam",
+      "source_count": 4,
+      "article_count": 5,
+      "source_domains": [
+        "adnkronos.com",
+        "ansa.it",
+        "ilmessaggero.it",
+        "repubblica.it"
+      ],
+      "links": [
+        "https://www.adnkronos.com/internazionale/esteri/six-kings-slam-zverev-batte-ruud_1Gx4GToviE9SMSx6761T6K",
+        "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/tennis-six-kings-slam-musetti-batte-medvedev-e-va-in-semifinale-con-alcaraz_160daab4-73d8-443d-8607-385b828ba633.html",
+        "https://www.adnkronos.com/sport/six-kings-slam-musetti-batte-medvedev_24cRQ3VOiZzIY7aiNljFdk",
+        "https://www.ilmessaggero.it/sport/schede/musetti_alcaraz_quando_giocano_dove_vedere_semifinale_six_kings_slam_in_tv-9973575.html",
+        "https://www.repubblica.it/sport/tennis/2026/12/27/diretta/diretta_musetti_medvedev_six_kings_slam-425828739/"
+      ]
+    },
+    {
+      "rank": 5,
       "title": "Donnarumma, un'altra papera e ora rischia il posto al City",
       "source_count": 4,
       "article_count": 4,
@@ -61,7 +100,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 6,
       "title": "Don Enrico, il parroco in crociera da Natale a metà aprile: “Viaggio per i 70 anni”",
       "source_count": 4,
       "article_count": 4,
@@ -79,7 +118,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "Morto a 29 anni al fronte l’ostacolista ucraino Viktor Solianov: “Ha sacrificato la sua vita”",
       "source_count": 4,
       "article_count": 4,
@@ -97,7 +136,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "Polizia di Israele, 100 arrestati e 31 poliziotti feriti nelle rivolte antigovernative",
       "source_count": 4,
       "article_count": 4,
@@ -115,67 +154,37 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "Kiev: decreto sì, armi forse. Imbarazzo del Pd sul voto",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
-        "repubblica.it",
-        "ilmanifesto.it",
-        "ilsole24ore.com"
-      ],
-      "links": [
-        "https://www.repubblica.it/politica/2026/12/27/news/armi_kiev_scontro_lite_salvini_fi-425827655/",
-        "https://ilmanifesto.it/meloni-lo-scoglio-del-decreto-ucraina-la-lega-cede-ma-nessun-nuovo-invio",
-        "https://www.ilsole24ore.com/art/kiev-decreto-si-armi-forse-imbarazzo-pd-voto-AJbhmkxC"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Lo spettro del blitz su Cuba, nave Usa avvistata al largo dell'isola",
-      "source_count": 3,
-      "article_count": 3,
+      "rank": 9,
+      "title": "Raid israeliano sul Libano: ucciso il capo di stato maggiore di Hezbollah",
+      "source_count": 4,
+      "article_count": 4,
       "source_domains": [
         "ansa.it",
-        "repubblica.it",
-        "ilmessaggero.it"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html",
-        "https://www.repubblica.it/esteri/2026/12/27/news/navi_da_guerra_esercitazioni_usa_cuba_alta_tensione-425827576/",
-        "https://www.ilmessaggero.it/mondo/cuba_attacco_usa_piano_trump_cosa_sta_succedendo-9972023.html"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Attacco Usa a Cuba: come potrebbe avvenire e quali sono i piani di Trump",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
         "lastampa.it",
         "repubblica.it",
-        "ilmanifesto.it"
+        "news.google.com"
       ],
       "links": [
-        "https://www.lastampa.it/esteri/2026/12/27/news/attacco_usa_a_cuba_come_potrebbe_avvenire_e_quali_sono_i_piani_di_trump-15837286/",
-        "https://www.repubblica.it/esteri/2026/12/27/news/naim_intervista_usa_cuba_trump_raid-425827412/",
-        "https://ilmanifesto.it/cuba-linvasione-militare-usa-e-un-investimento-capitalistico"
+        "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
+        "https://www.lastampa.it/esteri/2026/12/27/news/missili_di_israele_sul_libano_ucciso_il_capo_di_stato_maggiore_di_hezbollah-15837324/",
+        "https://www.repubblica.it/esteri/2026/12/27/news/israele_uccide_capo_stato_maggiore_hezbollah_bilal_abu_issa_libano-425828218/",
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE1acUJNbmJtWmd4a0s2VFhianZleHAzOG1ySV9uR0E2MW9QOGdBRndoSjZ3RDlqdFFaRFZVOWlIQ3VHeWdIVl95VHlQLTFmVlRfV3FydTctM1JPaXBqaEh4MHV0UHRMbzNUN1JFWHdxOTJ2cnV3dm96bXREcWs?oc=5"
       ]
     },
     {
       "rank": 10,
-      "title": "Simone Inzaghi operato d'urgenza, la moglie rassicura: “Sta benissimo, tra pochi giorni in Arabia”",
+      "title": "Lo spettro del blitz su Cuba, nave Usa avvistata al largo dell'isola",
       "source_count": 3,
       "article_count": 3,
       "source_domains": [
+        "adnkronos.com",
         "ansa.it",
-        "repubblica.it",
-        "ilmessaggero.it"
+        "repubblica.it"
       ],
       "links": [
-        "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/simone-inzaghi-operato-durgenza_88805412-601d-463b-a164-f114a0901e4a.html",
-        "https://www.repubblica.it/sport/calcio/2026/12/26/news/simone_inzaghi_operato_al_hilal-425827731/",
-        "https://www.ilmessaggero.it/persone/simone_inzaghi_operato_d_urgenza_come_sta_cosa_ha_ultime_notizie-9972048.html"
+        "https://www.adnkronos.com/internazionale/esteri/cuba-usa-ultime-news-oggi-27-dicembre_XHAnmGCJ0jrcGkOqNXRUq",
+        "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html",
+        "https://www.repubblica.it/esteri/2026/12/27/news/navi_da_guerra_esercitazioni_usa_cuba_alta_tensione-425827576/"
       ]
     }
   ]
