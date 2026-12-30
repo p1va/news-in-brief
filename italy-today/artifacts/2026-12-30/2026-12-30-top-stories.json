@@ -1,53 +1,64 @@
 {
   "date": "2026-12-30",
-  "generated_at": "Wed 30 Dec 14:02",
+  "generated_at": "Wed 30 Dec 23:52",
   "stories": [
     {
       "rank": 1,
-      "title": "Diogenes, morto in mare il portiere del Santos insieme al figlio di 11 mesi, madre e tata: il corpo ritrovato dopo 12 ore di ricerche",
-      "source_count": 4,
-      "article_count": 4,
+      "title": "Tennis: Musetti piega Djokovic e vince il Six Kings Slam",
+      "source_count": 6,
+      "article_count": 10,
       "source_domains": [
-        "ilfattoquotidiano.it",
-        "ilmessaggero.it",
         "ansa.it",
-        "lastampa.it"
+        "laverita.info",
+        "lastampa.it",
+        "repubblica.it",
+        "ilfattoquotidiano.it",
+        "adnkronos.com"
       ],
       "links": [
-        "https://www.ilfattoquotidiano.it/2026/12/30/morto-diogenes-vinicius-corpo-del-portiere-25enne-ritrovato-senza-vita-raggiunge-madre-figlio-santos-lutto/8616109/",
-        "https://www.ilmessaggero.it/persone/diogenes_portiere_santors_morto_brasile_ultime_notizie-9978511.html",
-        "https://www.ansa.it/sito/notizie/sport/2026/12/30/brasile-morto-il-portiere-del-santos-diogenes-il-corpo-ritrovato-dopo-la-tragedia_e63ffdfd-80dd-44ff-88db-fd37c25663ea.html",
-        "https://www.lastampa.it/esteri/2026/12/30/news/brasile_incidente_portiere_santos_diogenes_vinicius-15839233/"
+        "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-musetti-batte-djokovic-e-vince-il-six-kings-slam_194202da-b0e2-4e17-8725-35c00b149a09.html",
+        "https://www.laverita.info/storie-di-sport/musetti-djokivic-six-kings-slam",
+        "https://www.lastampa.it/sport/2026/12/31/news/musetti_vittoria_six_kings_slam_premio-15839880/",
+        "https://www.repubblica.it/sport/tennis/2026/12/30/news/musetti_vince_six_kings_slam_battuto_djokovic_6_milioni-425837119/",
+        "https://www.repubblica.it/sport/tennis/2026/12/30/news/valore_racchetta_oro_six_kings_slam_musetti-425837081/"
       ]
     },
     {
       "rank": 2,
-      "title": "Six Kings Slam, oggi la finale Musetti-Djokovic: orario e dove vederla in tv",
-      "source_count": 3,
-      "article_count": 4,
+      "title": "Bombe prima della tregua. Trump sente Putin: “Nuovo round di colloqui a gennaio”",
+      "source_count": 6,
+      "article_count": 6,
       "source_domains": [
+        "ansa.it",
+        "ilmanifesto.it",
+        "ilmessaggero.it",
+        "lastampa.it",
         "adnkronos.com",
-        "repubblica.it",
-        "lastampa.it"
+        "repubblica.it"
       ],
       "links": [
-        "https://www.adnkronos.com/sport/six-kings-slam-oggi-finale-musetti-djokovic-orario-dove-vederla-tv_uN5OimpDCcFfsfFV5Q2xi",
-        "https://www.adnkronos.com/sport/six-kings-slam-alcaraz-zverev-oggi-dove-vederla-tv-orario_5Xc5XtX9OWA32Ypb1PRJo3",
-        "https://www.repubblica.it/sport/tennis/2026/12/30/news/djokovic_sinner_ginocchio_difficile_rientro-425835035/",
-        "https://www.lastampa.it/sport/2026/12/30/news/il_giorno_di_musetti_in_finale_con_djokovic_nel_torneo_milionario_a_riad-15839057/"
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/30/ucraina-bombe-prima-della-tregua.-trump-sente-putin-nuovo-round_d349c7be-9b49-461c-b05e-a16477fa78b5.html",
+        "https://ilmanifesto.it/putin-ringrazia-trump-trilaterale-a-gennaio",
+        "https://www.ilmessaggero.it/mondo/guerra_ucraina_russia_ultime_notizie-9979026.html",
+        "https://www.lastampa.it/esteri/2026/12/31/diretta/guerra_russia_ucraina_news_oggi-15839859/",
+        "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-tregua-capodanno_7riYVQFEcaLOzhLhIM04Zp"
       ]
     },
     {
       "rank": 3,
-      "title": "Meta rinuncia a proseguire la causa contro il Garante Privacy: pagherà 25 milioni per i dati raccolti prima delle elezioni 2022",
-      "source_count": 3,
-      "article_count": 3,
+      "title": "Meta rinuncia alla causa sulla privacy, scatta la multa da 25 milioni per i dati raccolti prima del voto 2022",
+      "source_count": 5,
+      "article_count": 5,
       "source_domains": [
+        "ilmanifesto.it",
+        "ansa.it",
         "ilfattoquotidiano.it",
         "ilsole24ore.com",
         "agi.it"
       ],
       "links": [
+        "https://ilmanifesto.it/meta-si-arrende-definitiva-la-multa-del-garante",
+        "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/30/a-meta-una-sanzione-di-25-milioni-di-euro-gruppo-rinuncia-a-causa-con-garante_ddf5aad3-bbf4-445f-a02b-643fae8a2084.html",
         "https://www.ilfattoquotidiano.it/2026/12/30/meta-multa-garante-privacy-25-milioni-notizie/8616042/",
         "https://www.ilsole24ore.com/art/meta-rinuncia-causa-privacy-scatta-multa-25-milioni-i-dati-raccolti-prima-voto-2022-AJm7Tk0C",
         "https://www.agi.it/cronaca/news/2026-12-30/garante-privacy-sanzione-meta-40731917/"
@@ -55,109 +66,136 @@
     },
     {
       "rank": 4,
-      "title": "Putin augura buon anno a Trump, Xi, Castro, il Papa e Prodi. L'ex premier: 'Io spero che nel 2027 torni la pace'",
-      "source_count": 3,
-      "article_count": 3,
+      "title": "Brasile, morto il portiere del Santos Diogenes, il corpo ritrovato dopo la tragedia in mare",
+      "source_count": 5,
+      "article_count": 5,
       "source_domains": [
-        "adnkronos.com",
+        "ilfattoquotidiano.it",
+        "ilmessaggero.it",
         "repubblica.it",
-        "ansa.it"
+        "ansa.it",
+        "lastampa.it"
       ],
       "links": [
-        "https://www.adnkronos.com/internazionale/esteri/lista-auguri-capodanno-ue-putin_QBbmlP7YnvWRtLkKR9bPq",
-        "https://www.repubblica.it/politica/2026/12/30/news/putin_auguri_buon_anno_prodi_2027_pace-425835596/",
-        "https://www.ansa.it/sito/notizie/mondo/2026/12/30/putin-augura-buon-anno-a-trump-xi-castro-il-papa-e-prodi.-lex-premier_fb882e56-366c-4e5c-9477-fd752b65cccb.html"
+        "https://www.ilfattoquotidiano.it/2026/12/30/morto-diogenes-vinicius-corpo-del-portiere-25enne-ritrovato-senza-vita-raggiunge-madre-figlio-santos-lutto/8616109/",
+        "https://www.ilmessaggero.it/persone/diogenes_portiere_santors_morto_brasile_ultime_notizie-9978511.html",
+        "https://www.repubblica.it/sport/calcio/esteri/2026/12/30/news/brasile_diogenes_morto_portiere_santos-425835688/",
+        "https://www.ansa.it/sito/notizie/sport/2026/12/30/brasile-morto-il-portiere-del-santos-diogenes-il-corpo-ritrovato-dopo-la-tragedia_e63ffdfd-80dd-44ff-88db-fd37c25663ea.html",
+        "https://www.lastampa.it/esteri/2026/12/30/news/brasile_incidente_portiere_santos_diogenes_vinicius-15839233/"
       ]
     },
     {
       "rank": 5,
-      "title": "Abu Omar, arresto lampo in Egitto ma la pena è prescritta",
-      "source_count": 3,
-      "article_count": 3,
+      "title": "Italiano 32enne muore a Berlino dopo gli spari della polizia",
+      "source_count": 5,
+      "article_count": 5,
       "source_domains": [
         "ansa.it",
+        "laverita.info",
+        "adnkronos.com",
         "milano.repubblica.it",
         "lastampa.it"
       ],
       "links": [
-        "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/abu-omar-arresto-lampo-in-egitto-ma-la-pena-e-prescritta_780bee56-6768-4009-860c-d77a7000d6f4.html",
-        "https://milano.repubblica.it/cronaca/2026/12/30/news/abu_omar_fermato_egitto_imam_rapito_milano_cia-425834185/",
-        "https://www.lastampa.it/cronaca/2026/12/30/news/abu_omar_arrestato_in_egitto_la_prescrizione_lo_salva_dal_carcere-15839066/"
+        "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/italiano-32enne-muore-a-berlino-dopo-gli-spari-della-polizia_062fcac2-52bf-4fbc-93f6-7b50b52ccf25.html",
+        "https://www.laverita.info/cronaca/italiano-morto-berlino-polizia",
+        "https://www.adnkronos.com/internazionale/esteri/germania-berlino-vittima-bergamasco-ipotesi_1U6YHgzgXAHmuypEa2Sc5p",
+        "https://milano.repubblica.it/cronaca/2026/12/30/news/italiano_32_anni_ucciso_polizia_berlino_bergamo_minacciato_agenti_arma_matteo_schiavi-425836716/",
+        "https://www.lastampa.it/cronaca/2026/12/30/news/berlino-italiano-32-anni-bergamo-ucciso-polizia-15839685/"
       ]
     },
     {
       "rank": 6,
-      "title": "Nuovo avviso agli americani a Cuba: 'State al riparo'. Pechino: 'L'uso della forza rischia di aprire un vaso di Pandora' - IL LIVEBLOG",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
-        "ansa.it",
-        "lastampa.it",
-        "repubblica.it"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/mondo/2026/12/30/nuovo-avviso-agli-americani-a-cuba-state-al-riparo.-pechino-luso-della_eda35ac6-2463-4754-b6a3-34d5d3a9cf49.html",
-        "https://www.lastampa.it/esteri/2026/12/30/diretta/cuba_attacco_usa_trump_news_oggi-15839156/",
-        "https://www.repubblica.it/esteri/2026/12/30/diretta/cuba_usa_attacco_news_oggi-425834483/"
-      ]
-    },
-    {
-      "rank": 7,
       "title": "Bologna, Lethicia Aline Willians “picchiata a morte”: s’indaga sulle ultime conversazioni della 22enne",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 5,
       "source_domains": [
         "ansa.it",
+        "bologna.repubblica.it",
         "adnkronos.com",
         "lastampa.it"
       ],
       "links": [
         "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/giovane-uccisa-a-bologna-probabilmente-e-stata-picchiata-a-morte_05b6a238-7cfc-4d1b-93d0-c466c0c3afc8.html",
+        "https://bologna.repubblica.it/cronaca/2026/12/30/news/omicidio_lethicia_aline_willians_indagini_causa_morte-425835628/",
         "https://www.adnkronos.com/cronaca/bologna-22enne-scomparsa-corpo-carbinizzato_1b8SmJg8cqRP1y7geEv6gl",
-        "https://www.lastampa.it/cronaca/2026/12/30/news/omicidio_bologna_lethicia_aline_willians_indagini_conversazioni-15839326/"
+        "https://www.lastampa.it/cronaca/2026/12/30/news/omicidio_bologna_lethicia_aline_willians_indagini_conversazioni-15839326/",
+        "https://bologna.repubblica.it/cronaca/2026/12/30/news/lethicia_aline_willians_chi_era_la_ragazza_brasiliana_uccisa_nel_centro_di_bologna-425834948/"
       ]
     },
     {
-      "rank": 8,
-      "title": "Ecco le 10 notizie più lette del 2026 su ANSA.it",
-      "source_count": 2,
-      "article_count": 3,
-      "source_domains": [
-        "adnkronos.com",
-        "ansa.it"
-      ],
-      "links": [
-        "https://www.adnkronos.com/economia/fake-news-ai-fake-2026-socialcom-adnkronos-fine-mondo-meloni-sanremo_3w2RwCd1wNEmrsHShoyT9e",
-        "https://www.ansa.it/sito/notizie/speciali/2026/12/26/ecco-le-10-notizie-piu-lette-del-2026-su-ansa.it_1d68896f-7130-4392-ac23-865a9d00f791.html",
-        "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/ecco-i-video-piu-visti-nel-2026-di-ansa.it_2217d110-0d8a-4bdf-aa8e-8aafe6712b9d.html"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Pensioni, tutte le novità dell'Inps per il 2027: aumenti, conguagli, calendario pagamenti e come cambiano le soglie",
-      "source_count": 2,
-      "article_count": 2,
+      "rank": 7,
+      "title": "Cuba, Trump: «Pronti a nuovi raid se necessario». Il giallo dei droni dall’Iran per colpire Washington",
+      "source_count": 4,
+      "article_count": 5,
       "source_domains": [
         "ilmessaggero.it",
-        "ilsole24ore.com"
-      ],
-      "links": [
-        "https://www.ilmessaggero.it/economia/schede/pensioni_2027_aumenti_conguagli_quali_sono_novita-9978371.html",
-        "https://www.ilsole24ore.com/art/pensioni-2027-aumenti-ridotti-gennaio-27-milioni-pensionati-conguagli-entro-marzo-AJA394zC"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Bombe e diplomazia, il doppio gioco di Trump su Cuba: Rubio apre un negoziato segreto",
-      "source_count": 2,
-      "article_count": 2,
-      "source_domains": [
+        "ansa.it",
         "repubblica.it",
         "lastampa.it"
       ],
       "links": [
-        "https://www.repubblica.it/esteri/2026/12/30/news/cuba_usa_rubio_trattative_strada_in_salita-425835577/",
-        "https://www.lastampa.it/esteri/2026/12/30/news/bombe_e_diplomazia_il_doppio_gioco_di_trump_su_cuba_rubio_apre_un_negoziato_segreto-15839390/"
+        "https://www.ilmessaggero.it/mondo/cuba_usa_nuovi_attacchi_droni_iran-9979014.html",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/30/trump-non-molla-su-cuba-pronto-a-nuovi-raid-se-servira_eda35ac6-2463-4754-b6a3-34d5d3a9cf49.html",
+        "https://www.repubblica.it/esteri/2026/12/30/news/cuba_trump_colpiremo_ancora_ma_raid_non_urgenti-425836700/",
+        "https://www.ansa.it/sito/notizie/mondo/2026/12/30/nuovo-avviso-agli-americani-a-cuba-state-al-riparo.-pechino-luso-della_eda35ac6-2463-4754-b6a3-34d5d3a9cf49.html",
+        "https://www.lastampa.it/esteri/2026/12/30/diretta/cuba_attacco_usa_trump_news_oggi-15839156/"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Dall’Italia una candidatura per la gara Ue sulle grandi Gigafactory dell’Ia",
+      "source_count": 4,
+      "article_count": 5,
+      "source_domains": [
+        "ilmanifesto.it",
+        "adnkronos.com",
+        "ilfattoquotidiano.it",
+        "ilsole24ore.com"
+      ],
+      "links": [
+        "https://ilmanifesto.it/il-progetto-ue-di-gigafactory-ai-litalia-rinuncia-alla-gara",
+        "https://www.adnkronos.com/internazionale/esteri/ai-gigafactoru-offerta-italia_5EVuBhwX2p8gRjmQHG2MlF",
+        "https://www.ilfattoquotidiano.it/2026/12/30/gigafactory-intelligenza-artificiale-italia-candidatura-notizie/8616512/",
+        "https://www.adnkronos.com/economia/gigafactory-ai-gigafactory-ue-intelligenza-artificiale_2wm0UMMhaas0RX0ERMWnZg",
+        "https://www.ilsole24ore.com/art/l-italia-invia-candidatura-la-gara-ue-grandi-gigafactory-dell-ia-AJ3gmE1C"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Fiducia, pace e giovani nel messaggio di fine anno di Mattarella",
+      "source_count": 4,
+      "article_count": 5,
+      "source_domains": [
+        "ilmanifesto.it",
+        "ilmessaggero.it",
+        "repubblica.it",
+        "ilsole24ore.com"
+      ],
+      "links": [
+        "https://ilmanifesto.it/mattarella-giovani-e-futuro-nel-discorso-di-fine-danno",
+        "https://www.ilmessaggero.it/politica/mattarella_discorso_fine_anno_anticipazioni_parole-9978974.html",
+        "https://www.repubblica.it/politica/2026/12/30/news/discorso_mattarella_fine_anno_temi-425836344/",
+        "https://www.ilsole24ore.com/art/il-discorso-presidente-mattarella-diretta-sole-24-ore-tv-AJPZ440C",
+        "https://www.ilsole24ore.com/art/fiducia-pace-e-giovani-messaggio-fine-anno-mattarella-AJa7Hy0C"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "'Gli umani sono stupidi', bufera sull'audio del capo dell'IA di Meta. Poi le scuse",
+      "source_count": 4,
+      "article_count": 4,
+      "source_domains": [
+        "adnkronos.com",
+        "ansa.it",
+        "lastampa.it",
+        "laverita.info"
+      ],
+      "links": [
+        "https://www.adnkronos.com/internazionale/esteri/ai-meta-wang-zuckerberg-ny-times_Zo2ORpQsPcd1PBVpXuhjG",
+        "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/30/gli-umani-sono-stupidi-bufera-sullaudio-del-capo-dellia-di-meta._5b86e3e5-9dac-46c2-8ae2-38a0fb06fd15.html",
+        "https://www.lastampa.it/esteri/2026/12/30/news/alexander_wang_capo_ai_meta_frasi_choc_umani_ritardati-15839381/",
+        "https://www.laverita.info/mondo/ia-meta-umani"
       ]
     }
   ]
