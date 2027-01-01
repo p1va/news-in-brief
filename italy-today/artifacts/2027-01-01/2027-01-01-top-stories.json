@@ -1,13 +1,14 @@
 {
   "date": "2027-01-01",
-  "generated_at": "Fri 01 Jan 21:45",
+  "generated_at": "Fri 01 Jan 23:35",
   "stories": [
     {
       "rank": 1,
       "title": "Scatta l'aumento dei pedaggi autostradali, da oggi +2,1%",
-      "source_count": 6,
-      "article_count": 7,
+      "source_count": 7,
+      "article_count": 8,
       "source_domains": [
+        "ilmanifesto.it",
         "ilmessaggero.it",
         "adnkronos.com",
         "ilfattoquotidiano.it",
@@ -16,56 +17,36 @@
         "ilsole24ore.com"
       ],
       "links": [
+        "https://ilmanifesto.it/il-mit-aumenta-i-pedaggi-autostradali-del-21",
         "https://www.ilmessaggero.it/economia/news/aumenti_2027_sigarette_elettroniche_pedaggi_internet_tutti_i_rincari-9981067.html",
         "https://www.adnkronos.com/economia/autostrade-aumento-pedaggi-scatta-oggi-ultime-notizie_5W8KsUeAldvClfGWAo97JK",
         "https://www.ilfattoquotidiano.it/2027/01/01/aumento-pedaggi-autostradali-rincari-2027-notizie/8617281/",
-        "https://www.ilmessaggero.it/economia/schede/pedaggi_autostradali_aumenti_oggi_tratte_quali_sono-9980862.html",
-        "https://www.lastampa.it/economia/2027/01/01/news/aumenti_2027_pedaggi_sigarette_telefono_bollette-15840412/"
+        "https://www.ilmessaggero.it/economia/schede/pedaggi_autostradali_aumenti_oggi_tratte_quali_sono-9980862.html"
       ]
     },
     {
       "rank": 2,
-      "title": "Crans-Montana, il ricordo un anno dopo. Il padre di una ferita: 'Il Comune si vergogni, si dimettano'",
-      "source_count": 5,
-      "article_count": 7,
-      "source_domains": [
-        "ansa.it",
-        "ilfattoquotidiano.it",
-        "milano.repubblica.it",
-        "lastampa.it",
-        "ilmessaggero.it"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/vite-calpestate-da-piedi-stolti-milano-ricorda-le-vittime-di-crans_4ef95038-d6dc-4784-9704-5cd4bf8b750d.html",
-        "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-il-ricordo-un-anno-dopo.-il-padre-di-una-ferita-il-comune-si-vergogni_deff658f-e7f6-4f1a-9e63-556438928e87.html",
-        "https://www.ilfattoquotidiano.it/2027/01/01/incendio-crans-montana-anniversario-giustizia-notizie/8617256/",
-        "https://milano.repubblica.it/cronaca/2027/01/01/news/crans_commemorazione_ufficiale_morti_constellation_grone-425839237/",
-        "https://www.lastampa.it/esteri/2027/01/01/video/crans-montana-veglia-anniversario-strage-constellation-15840331/"
-      ]
-    },
-    {
-      "rank": 3,
       "title": "Botti di Capodanno: 300 feriti. Braccio amputato a un 21enne, 17enne colpito alla testa da un proiettile",
       "source_count": 6,
-      "article_count": 6,
+      "article_count": 7,
       "source_domains": [
         "laverita.info",
         "ansa.it",
+        "napoli.repubblica.it",
         "ilfattoquotidiano.it",
         "ilmessaggero.it",
-        "repubblica.it",
         "lastampa.it"
       ],
       "links": [
         "https://www.laverita.info/cronaca/botti-di-capodanno-incendi",
         "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/trecento-i-feriti-nella-notte-di-capodanno.-boom-di-armi-da-sparo-sequestrate_04db9ebf-42a9-42cb-9514-2fbe500033f4.html",
+        "https://napoli.repubblica.it/cronaca/2027/01/01/news/napoli_bambina_ferita_prioiettile-425839325/",
         "https://www.ilfattoquotidiano.it/2027/01/01/botti-capodanno-feriti-napoli-notizie/8617221/",
-        "https://www.ilmessaggero.it/italia/capodanno_napoli_feriti_bilancio_bambina_proiettile_petardi_ultime_notizie-9980654.html",
-        "https://www.repubblica.it/cronaca/2027/01/01/news/botti_di_capodanno_feriti_ustionati_proiettili_napoli_italia_bilancio-425839068/"
+        "https://www.ilmessaggero.it/italia/capodanno_napoli_feriti_bilancio_bambina_proiettile_petardi_ultime_notizie-9980654.html"
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "Spara contro un ristorante etnico, si barrica in casa e poi si suicida",
       "source_count": 6,
       "article_count": 6,
@@ -86,7 +67,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "Strage di migranti a Capodanno al largo della Tunisia, donne e bambini tra i 25 morti",
       "source_count": 5,
       "article_count": 6,
@@ -106,95 +87,122 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "Giornata mondiale della pace, Papa Leone: \"Chi vuole sovrastare si allontana dalla giustizia\"",
-      "source_count": 4,
-      "article_count": 5,
+      "rank": 5,
+      "title": "Crans-Montana, campane e lacrime a un anno dalla strage. L'ambasciatore: «Spero in sentenza entro il 2028»",
+      "source_count": 5,
+      "article_count": 6,
       "source_domains": [
-        "repubblica.it",
         "ansa.it",
-        "adnkronos.com",
-        "ilsole24ore.com"
+        "ilfattoquotidiano.it",
+        "milano.repubblica.it",
+        "lastampa.it",
+        "ilmessaggero.it"
       ],
       "links": [
-        "https://www.repubblica.it/cronaca/2027/01/01/news/papa_leone_angelus_pace_mattarella_ia-425839562/",
-        "https://www.ansa.it/sito/notizie/politica/2027/01/01/mattarella-conflitti-di-inusitata-drammaticita-e-minacce-nucleari_f1a5ef3a-8fca-4823-9d61-75e37a9dc1b9.html",
-        "https://www.ansa.it/vaticano/notizie/2027/01/01/il-papa-tante-guerre-dimenticate-superare-i-conflitti-con-il-dialogo_795ee946-99f8-47cd-aa45-09b83ac8f3fc.html",
-        "https://www.adnkronos.com/cronaca/giornata-mondiale-della-pace-papa-mattarella_1J4SWOfaf7DkC4NxdBPrT",
-        "https://www.ilsole24ore.com/art/il-papa-richiama-responsabilita-non-si-facciano-scelte-morte-AJuGXE2C"
+        "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-il-ricordo-un-anno-dopo.-il-padre-di-una-ferita-il-comune-si-vergogni_deff658f-e7f6-4f1a-9e63-556438928e87.html",
+        "https://www.ilfattoquotidiano.it/2027/01/01/incendio-crans-montana-anniversario-giustizia-notizie/8617256/",
+        "https://milano.repubblica.it/cronaca/2027/01/01/news/crans_commemorazione_ufficiale_morti_constellation_grone-425839237/",
+        "https://www.lastampa.it/esteri/2027/01/01/video/crans-montana-veglia-anniversario-strage-constellation-15840331/",
+        "https://www.lastampa.it/cronaca/2027/01/01/news/crans-montana_un_anno_dopo_veglia_dei_familiari_e_campane_a_lutto_all_ora_della_tragedia-15840306/"
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "Riparte la guerra commerciale, nuovi dazi Usa contro il Canada. E Pechino risponde a Trump",
-      "source_count": 4,
-      "article_count": 5,
+      "source_count": 5,
+      "article_count": 6,
       "source_domains": [
+        "ilmanifesto.it",
         "ansa.it",
         "ilfattoquotidiano.it",
         "repubblica.it",
         "ilmessaggero.it"
       ],
       "links": [
+        "https://ilmanifesto.it/nuovo-anno-nuovi-dazi-fuori-le-auto-cinesi-e-tariffe-del-35-al-canada",
         "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/nuovo-affondo-di-trump-blocca-le-auto-cinesi-e-porta-al-35-i-dazi-al-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html",
         "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/carney-ingiustificati-i-dazi-usa-al-35-su-auto-e-componenti-dal-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html",
         "https://www.ilfattoquotidiano.it/2027/01/01/dazi-auto-cinesi-trump-ritorsioni-notizie/8617310/",
-        "https://www.repubblica.it/economia/2027/01/01/news/auto_cinesi_usa_cina_dazi_canada_guerra_commerciale-425839203/",
-        "https://www.ilmessaggero.it/economia/news/auto_cinesi_vietate_usa-9980730.html"
+        "https://www.repubblica.it/economia/2027/01/01/news/auto_cinesi_usa_cina_dazi_canada_guerra_commerciale-425839203/"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "'Vite calpestate da piedi stolti', Milano ricorda le vittime di Crans",
+      "source_count": 4,
+      "article_count": 6,
+      "source_domains": [
+        "ilmessaggero.it",
+        "ansa.it",
+        "milano.repubblica.it",
+        "lastampa.it"
+      ],
+      "links": [
+        "https://www.ilmessaggero.it/italia/crans_montana_lettera_famiglie_vittime_italiane_giustizia_verita_risarcimenti-9981358.html",
+        "https://www.ilmessaggero.it/mondo/crans_rmontana_anniversario_vittime_famiglie_ultime_notizie_oggi-9981348.html",
+        "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/vite-calpestate-da-piedi-stolti-milano-ricorda-le-vittime-di-crans_4ef95038-d6dc-4784-9704-5cd4bf8b750d.html",
+        "https://milano.repubblica.it/cronaca/2027/01/01/news/concerto_milano_vittime_crans_commemorazione_famiglie_vittime_feriti-425839987/",
+        "https://www.lastampa.it/milano/2027/01/01/news/crans_montana_milano_concerto_vittime_testimonianze-15840554/"
       ]
     },
     {
       "rank": 8,
-      "title": "Molestata tra la folla vicino a piazza Duomo: la denuncia di una ragazza irlandese a Capodanno",
-      "source_count": 4,
-      "article_count": 4,
-      "source_domains": [
-        "ilmessaggero.it",
-        "adnkronos.com",
-        "lastampa.it",
-        "milano.repubblica.it"
-      ],
-      "links": [
-        "https://www.ilmessaggero.it/italia/ragazza_irlandese_molestata_milano-9981075.html",
-        "https://www.adnkronos.com/cronaca/milano-ragazza-irlandese-denuncia-molestie-capodanno_7k0I5xbus6zrI6iSfHRx9e",
-        "https://www.lastampa.it/cronaca/2027/01/01/news/milano_ragazza_irlandese_circondata_e_molestata_da_tre_uomini_nella_folla_di_capodanno-15840547/",
-        "https://milano.repubblica.it/cronaca/2027/01/01/news/molestata_tra_la_folla_vicino_a_piazza_duomo-425839617/"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Trump rispolvera una legge del 1954 contro il comunismo: ecco cosa prevede",
-      "source_count": 4,
-      "article_count": 4,
-      "source_domains": [
-        "laverita.info",
-        "lastampa.it",
-        "ilfattoquotidiano.it",
-        "repubblica.it"
-      ],
-      "links": [
-        "https://www.laverita.info/mondo/trump-cuba-comunismo-legge",
-        "https://www.lastampa.it/esteri/2027/01/01/news/trump_legge_comunisti_maccartismo-15840522/",
-        "https://www.ilfattoquotidiano.it/2027/01/01/communist-control-act-trump-cuba-notizie/8617235/",
-        "https://www.repubblica.it/esteri/2027/01/01/news/trump_legge_anticomunista_70_anni_fa_cuba-425839008/"
-      ]
-    },
-    {
-      "rank": 10,
       "title": "Ettore Salvini, morto il padre di Matteo. Il vicepremier: «Ti voglio bene più di quanto ti abbia detto in questi 53 anni»",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "source_domains": [
         "laverita.info",
         "ansa.it",
         "ilfattoquotidiano.it",
+        "repubblica.it",
         "ilmessaggero.it"
       ],
       "links": [
         "https://www.laverita.info/politica-e-affari/matteo-salvini-padre-morto",
         "https://www.ansa.it/sito/notizie/politica/2027/01/01/e-morto-ettore-salvini-il-padre-del-leader-della-lega-_28e5b102-a154-4cf5-bb64-6eef19ce0a53.html",
         "https://www.ilfattoquotidiano.it/2027/01/01/morte-ettore-salvini-padre-notizie/8617345/",
+        "https://www.repubblica.it/politica/2027/01/01/news/ettore_salvini_morto_padre_matteo_lega_milano-425839296/",
         "https://www.ilmessaggero.it/persone/ettore_salvini_morto_padre_matteo_salvini_ultime_notizie-9980745.html"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Cagliari, ammazza la moglie, poi chiama il 112: “L’ho uccisa al culmine di una lite”. Fermato 48enne",
+      "source_count": 5,
+      "article_count": 5,
+      "source_domains": [
+        "adnkronos.com",
+        "ilmessaggero.it",
+        "repubblica.it",
+        "lastampa.it",
+        "agi.it"
+      ],
+      "links": [
+        "https://www.adnkronos.com/cronaca/femminicidio-cagliari-oggi-marito-moglie_A5CAtlzWrv2wMOilRa0Gz",
+        "https://www.ilmessaggero.it/italia/uccide_moglie_dopo_lite_chiama_polizia_confessa_cagliari_ultime_notizie-9981342.html",
+        "https://www.repubblica.it/cronaca/2027/01/01/news/femminicidio_cagliari_marito_uccide_moglie-425840588/",
+        "https://www.lastampa.it/cronaca/2027/01/01/news/femminicidio_cagliari_uccide_moglie_chiama_112_fermato-15840922/",
+        "https://www.agi.it/cronaca/news/2027-01-01/femminicidio-cagliari-40777868/"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Trump: 'Abbiamo attaccato l'Iran'. Nel mirino la guida suprema Mojtaba Khamenei",
+      "source_count": 5,
+      "article_count": 5,
+      "source_domains": [
+        "ansa.it",
+        "laverita.info",
+        "lastampa.it",
+        "repubblica.it",
+        "adnkronos.com"
+      ],
+      "links": [
+        "https://www.ansa.it/sito/notizie/mondo/2027/01/02/trump-abbiamo-attaccato-liran.-nel-mirino-la-guida-suprema-mojtaba-khamenei_2b47a11f-84c8-426a-a446-0a3c81645f10.html",
+        "https://www.laverita.info/mondo/attacco-iran-trump-raid-israele",
+        "https://www.lastampa.it/esteri/2027/01/01/news/iran_trump_ordina_attacco_esplosioni_mashhad_israele_guerra-15840935/",
+        "https://www.repubblica.it/esteri/2027/01/01/diretta/iran_stati_uniti_news_oggi-425840535/",
+        "https://www.adnkronos.com/internazionale/esteri/iran-londra-ritira-diplomatici-teheran-allarme-oggi-news-ultime-notizie_1KAepqKdNAP3by3p8dEkIw"
       ]
     }
   ]
