@@ -1,30 +1,50 @@
 {
   "date": "2027-01-01",
-  "generated_at": "Fri 01 Jan 14:54",
+  "generated_at": "Fri 01 Jan 21:45",
   "stories": [
     {
       "rank": 1,
       "title": "Scatta l'aumento dei pedaggi autostradali, da oggi +2,1%",
       "source_count": 6,
-      "article_count": 6,
+      "article_count": 7,
       "source_domains": [
+        "ilmessaggero.it",
         "adnkronos.com",
         "ilfattoquotidiano.it",
-        "ilmessaggero.it",
         "lastampa.it",
         "ansa.it",
         "ilsole24ore.com"
       ],
       "links": [
+        "https://www.ilmessaggero.it/economia/news/aumenti_2027_sigarette_elettroniche_pedaggi_internet_tutti_i_rincari-9981067.html",
         "https://www.adnkronos.com/economia/autostrade-aumento-pedaggi-scatta-oggi-ultime-notizie_5W8KsUeAldvClfGWAo97JK",
         "https://www.ilfattoquotidiano.it/2027/01/01/aumento-pedaggi-autostradali-rincari-2027-notizie/8617281/",
         "https://www.ilmessaggero.it/economia/schede/pedaggi_autostradali_aumenti_oggi_tratte_quali_sono-9980862.html",
-        "https://www.lastampa.it/economia/2027/01/01/news/aumenti_2027_pedaggi_sigarette_telefono_bollette-15840412/",
-        "https://www.ansa.it/sito/notizie/economia/aziende/2027/01/01/scatta-laumento-dei-pedaggi-autostradali-da-oggi-21-_f7f7b832-7224-4113-a576-a0719ea62d9e.html"
+        "https://www.lastampa.it/economia/2027/01/01/news/aumenti_2027_pedaggi_sigarette_telefono_bollette-15840412/"
       ]
     },
     {
       "rank": 2,
+      "title": "Crans-Montana, il ricordo un anno dopo. Il padre di una ferita: 'Il Comune si vergogni, si dimettano'",
+      "source_count": 5,
+      "article_count": 7,
+      "source_domains": [
+        "ansa.it",
+        "ilfattoquotidiano.it",
+        "milano.repubblica.it",
+        "lastampa.it",
+        "ilmessaggero.it"
+      ],
+      "links": [
+        "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/vite-calpestate-da-piedi-stolti-milano-ricorda-le-vittime-di-crans_4ef95038-d6dc-4784-9704-5cd4bf8b750d.html",
+        "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-il-ricordo-un-anno-dopo.-il-padre-di-una-ferita-il-comune-si-vergogni_deff658f-e7f6-4f1a-9e63-556438928e87.html",
+        "https://www.ilfattoquotidiano.it/2027/01/01/incendio-crans-montana-anniversario-giustizia-notizie/8617256/",
+        "https://milano.repubblica.it/cronaca/2027/01/01/news/crans_commemorazione_ufficiale_morti_constellation_grone-425839237/",
+        "https://www.lastampa.it/esteri/2027/01/01/video/crans-montana-veglia-anniversario-strage-constellation-15840331/"
+      ]
+    },
+    {
+      "rank": 3,
       "title": "Botti di Capodanno: 300 feriti. Braccio amputato a un 21enne, 17enne colpito alla testa da un proiettile",
       "source_count": 6,
       "article_count": 6,
@@ -45,7 +65,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "Spara contro un ristorante etnico, si barrica in casa e poi si suicida",
       "source_count": 6,
       "article_count": 6,
@@ -66,50 +86,10 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "Crans-Montana, campane e lacrime a un anno dalla strage. L'ambasciatore: «Spero in sentenza entro il 2028»",
-      "source_count": 5,
-      "article_count": 6,
-      "source_domains": [
-        "ansa.it",
-        "ilfattoquotidiano.it",
-        "milano.repubblica.it",
-        "lastampa.it",
-        "ilmessaggero.it"
-      ],
-      "links": [
-        "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-il-ricordo-un-anno-dopo.-il-padre-di-una-ferita-il-comune-si-vergogni_deff658f-e7f6-4f1a-9e63-556438928e87.html",
-        "https://www.ilfattoquotidiano.it/2027/01/01/incendio-crans-montana-anniversario-giustizia-notizie/8617256/",
-        "https://milano.repubblica.it/cronaca/2027/01/01/news/crans_commemorazione_ufficiale_morti_constellation_grone-425839237/",
-        "https://www.lastampa.it/esteri/2027/01/01/video/crans-montana-veglia-anniversario-strage-constellation-15840331/",
-        "https://www.lastampa.it/cronaca/2027/01/01/news/crans-montana_un_anno_dopo_veglia_dei_familiari_e_campane_a_lutto_all_ora_della_tragedia-15840306/"
-      ]
-    },
-    {
       "rank": 5,
-      "title": "Il Papa richiama alla responsabilità: «Non si facciano scelte di morte»",
-      "source_count": 5,
-      "article_count": 5,
-      "source_domains": [
-        "repubblica.it",
-        "ansa.it",
-        "adnkronos.com",
-        "ilmessaggero.it",
-        "ilsole24ore.com"
-      ],
-      "links": [
-        "https://www.repubblica.it/cronaca/2027/01/01/news/papa_leone_angelus_pace_mattarella_ia-425839562/",
-        "https://www.ansa.it/vaticano/notizie/2027/01/01/il-papa-tante-guerre-dimenticate-superare-i-conflitti-con-il-dialogo_795ee946-99f8-47cd-aa45-09b83ac8f3fc.html",
-        "https://www.adnkronos.com/cronaca/giornata-mondiale-della-pace-papa-mattarella_1J4SWOfaf7DkC4NxdBPrT",
-        "https://www.ilmessaggero.it/vaticano/papa_leone_messa_di_capodanno_pace_san_pietro_vaticano-9980784.html",
-        "https://www.ilsole24ore.com/art/il-papa-richiama-responsabilita-non-si-facciano-scelte-morte-AJuGXE2C"
-      ]
-    },
-    {
-      "rank": 6,
       "title": "Strage di migranti a Capodanno al largo della Tunisia, donne e bambini tra i 25 morti",
       "source_count": 5,
-      "article_count": 5,
+      "article_count": 6,
       "source_domains": [
         "ansa.it",
         "ilfattoquotidiano.it",
@@ -118,35 +98,71 @@
         "repubblica.it"
       ],
       "links": [
+        "https://www.ansa.it/sito/notizie/mondo/2027/01/01/la-tragedia-di-capodanno-almeno-25-migranti-morti-al-largo-della-tunisia_699e3732-5cd6-4122-89e7-369e49f1fe41.html",
         "https://www.ansa.it/sito/notizie/mondo/2027/01/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti_699e3732-5cd6-4122-89e7-369e49f1fe41.html",
         "https://www.ilfattoquotidiano.it/2027/01/01/migranti-starge-meditrraneo-notizie/8617300/",
         "https://www.adnkronos.com/cronaca/migranti-altro-naufragio-vittime_ghZ0g4gDR3ANdT6DaM17V",
-        "https://www.lastampa.it/cronaca/2027/01/01/news/strage_di_migranti_a_capodanno_al_largo_della_tunisia_donne_e_bambini_tra_i_25_morti-15840383/",
-        "https://www.repubblica.it/cronaca/2027/01/01/news/naufragio_migranti_strage_capodanno-425839284/"
+        "https://www.lastampa.it/cronaca/2027/01/01/news/strage_di_migranti_a_capodanno_al_largo_della_tunisia_donne_e_bambini_tra_i_25_morti-15840383/"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Giornata mondiale della pace, Papa Leone: \"Chi vuole sovrastare si allontana dalla giustizia\"",
+      "source_count": 4,
+      "article_count": 5,
+      "source_domains": [
+        "repubblica.it",
+        "ansa.it",
+        "adnkronos.com",
+        "ilsole24ore.com"
+      ],
+      "links": [
+        "https://www.repubblica.it/cronaca/2027/01/01/news/papa_leone_angelus_pace_mattarella_ia-425839562/",
+        "https://www.ansa.it/sito/notizie/politica/2027/01/01/mattarella-conflitti-di-inusitata-drammaticita-e-minacce-nucleari_f1a5ef3a-8fca-4823-9d61-75e37a9dc1b9.html",
+        "https://www.ansa.it/vaticano/notizie/2027/01/01/il-papa-tante-guerre-dimenticate-superare-i-conflitti-con-il-dialogo_795ee946-99f8-47cd-aa45-09b83ac8f3fc.html",
+        "https://www.adnkronos.com/cronaca/giornata-mondiale-della-pace-papa-mattarella_1J4SWOfaf7DkC4NxdBPrT",
+        "https://www.ilsole24ore.com/art/il-papa-richiama-responsabilita-non-si-facciano-scelte-morte-AJuGXE2C"
       ]
     },
     {
       "rank": 7,
-      "title": "Dazi Usa al 35% su auto e componenti dal Canada. Pechino: 'Ritorsioni dopo il no alle nostre auto'",
-      "source_count": 5,
+      "title": "Riparte la guerra commerciale, nuovi dazi Usa contro il Canada. E Pechino risponde a Trump",
+      "source_count": 4,
       "article_count": 5,
       "source_domains": [
         "ansa.it",
         "ilfattoquotidiano.it",
         "repubblica.it",
-        "ilmessaggero.it",
-        "lastampa.it"
+        "ilmessaggero.it"
       ],
       "links": [
+        "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/nuovo-affondo-di-trump-blocca-le-auto-cinesi-e-porta-al-35-i-dazi-al-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html",
         "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/carney-ingiustificati-i-dazi-usa-al-35-su-auto-e-componenti-dal-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html",
         "https://www.ilfattoquotidiano.it/2027/01/01/dazi-auto-cinesi-trump-ritorsioni-notizie/8617310/",
         "https://www.repubblica.it/economia/2027/01/01/news/auto_cinesi_usa_cina_dazi_canada_guerra_commerciale-425839203/",
-        "https://www.ilmessaggero.it/economia/news/auto_cinesi_vietate_usa-9980730.html",
-        "https://www.lastampa.it/esteri/2026/12/31/news/trump_35_dazi_canada-15840241/"
+        "https://www.ilmessaggero.it/economia/news/auto_cinesi_vietate_usa-9980730.html"
       ]
     },
     {
       "rank": 8,
+      "title": "Molestata tra la folla vicino a piazza Duomo: la denuncia di una ragazza irlandese a Capodanno",
+      "source_count": 4,
+      "article_count": 4,
+      "source_domains": [
+        "ilmessaggero.it",
+        "adnkronos.com",
+        "lastampa.it",
+        "milano.repubblica.it"
+      ],
+      "links": [
+        "https://www.ilmessaggero.it/italia/ragazza_irlandese_molestata_milano-9981075.html",
+        "https://www.adnkronos.com/cronaca/milano-ragazza-irlandese-denuncia-molestie-capodanno_7k0I5xbus6zrI6iSfHRx9e",
+        "https://www.lastampa.it/cronaca/2027/01/01/news/milano_ragazza_irlandese_circondata_e_molestata_da_tre_uomini_nella_folla_di_capodanno-15840547/",
+        "https://milano.repubblica.it/cronaca/2027/01/01/news/molestata_tra_la_folla_vicino_a_piazza_duomo-425839617/"
+      ]
+    },
+    {
+      "rank": 9,
       "title": "Trump rispolvera una legge del 1954 contro il comunismo: ecco cosa prevede",
       "source_count": 4,
       "article_count": 4,
@@ -164,35 +180,21 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "Mattarella, il testo integrale del discorso: fiducia, giovani, pace, coraggio e speranza. Ecco le parole chiave",
-      "source_count": 3,
-      "article_count": 3,
-      "source_domains": [
-        "lastampa.it",
-        "ilmessaggero.it",
-        "ilsole24ore.com"
-      ],
-      "links": [
-        "https://www.lastampa.it/politica/2027/01/01/news/mattarella_le_parole_piu_ricorrenti_del_discorso_di_fine_anno-15840322/",
-        "https://www.ilmessaggero.it/politica/sergio_mattarella_giovani_discorso_fine_anno_cosa_ha_detto-9980573.html",
-        "https://www.ilsole24ore.com/art/meloni-mattarella-lavoriamo-ordine-mondiale-basato-pace-e-diritto-schlein-il-discorso-e-bussola-il-nuovo-anno-AJG2o71C"
-      ]
-    },
-    {
       "rank": 10,
-      "title": "Milano, ragazza irlandese circondata e molestata da tre uomini nella folla di Capodanno",
-      "source_count": 3,
-      "article_count": 3,
+      "title": "Ettore Salvini, morto il padre di Matteo. Il vicepremier: «Ti voglio bene più di quanto ti abbia detto in questi 53 anni»",
+      "source_count": 4,
+      "article_count": 4,
       "source_domains": [
-        "adnkronos.com",
-        "lastampa.it",
-        "milano.repubblica.it"
+        "laverita.info",
+        "ansa.it",
+        "ilfattoquotidiano.it",
+        "ilmessaggero.it"
       ],
       "links": [
-        "https://www.adnkronos.com/cronaca/milano-ragazza-irlandese-denuncia-molestie-capodanno_7k0I5xbus6zrI6iSfHRx9e",
-        "https://www.lastampa.it/cronaca/2027/01/01/news/milano_ragazza_irlandese_circondata_e_molestata_da_tre_uomini_nella_folla_di_capodanno-15840547/",
-        "https://milano.repubblica.it/cronaca/2027/01/01/news/molestata_tra_la_folla_vicino_a_piazza_duomo-425839617/"
+        "https://www.laverita.info/politica-e-affari/matteo-salvini-padre-morto",
+        "https://www.ansa.it/sito/notizie/politica/2027/01/01/e-morto-ettore-salvini-il-padre-del-leader-della-lega-_28e5b102-a154-4cf5-bb64-6eef19ce0a53.html",
+        "https://www.ilfattoquotidiano.it/2027/01/01/morte-ettore-salvini-padre-notizie/8617345/",
+        "https://www.ilmessaggero.it/persone/ettore_salvini_morto_padre_matteo_salvini_ultime_notizie-9980745.html"
       ]
     }
   ]
